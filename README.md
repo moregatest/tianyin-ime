@@ -1,0 +1,176 @@
+# 天音輸入法（Tianyin IME）
+
+> **大客製時代已經來臨。**  
+> 過去我們只能被動忍受大廠輸入法的「最大公約數」——台灣注音缺字、沒有四字成語簡拼、按語音就強制跳離鍵盤、大千鍵位歪斜、刪除鍵不在順手的位置。  
+> **天音輸入法**用短短不到三天的實戰證明：透過開源原生骨幹加上 AI 代理協作與實機驗證迴圈，個人專屬的原生 Android 輸入法已能做到「**說出手感痛點 → 分鐘級改碼、跑測試、上機驗收、推上雲端**」。
+
+---
+
+## 為什麼打造天音？大客製時代的軟體範式轉移
+
+在傳統軟體時代，輸入法這種高頻日常工具幾乎不可能為個人習慣客製：從零開發引擎成本太高，向大廠提需求往往石沉大海。
+
+天音採用 **「Fork `fcitx5-android` 原生 Kotlin 前端（零改動 C++ 核心）＋ 白名單載入官方 `fcitx5-android-rime` 外掛 ＋ 台灣專屬 RIME 詞庫與開箱精靈」** 架構：
+
+- **零改動 C++ 底層**：避免維護龐大原生編譯泥沼，增量編譯只需 7–20 秒，同時保留日後跟進上游更新的彈性。
+- **把每一次真實試打抱怨，在十幾分鐘內變成穩定程式碼**：每輪改動皆配套純 Kotlin 單元測試（累計 **25/25 JUnit 4 全過**）、獨立程式碼審查（提前攔截 7 項高風險缺陷）與實機真觸控驗證。
+- **開箱即用、免接電腦**：10 份台灣詞庫與設定檔於建置時自動打包進 APK，裝上新手機照著四步精靈點 4 下，立刻擁有專屬的台灣大千注音與內嵌語音體驗。
+
+---
+
+## 實戰展示短片
+
+由 Codex（`ty-video`）剪輯製作的 **48 秒直式實戰短片**（`1080×1920`、30fps、`H.264` `yuv420p`＋`AAC` 48 kHz 雙聲道原創合成節拍與按鍵音效，約 `20.7 MiB`），全片僅使用白名單實機截圖與去隱私純鍵盤對照圖，完整呈現天音五大特色與大客製時代的分鐘級演進。
+
+| 實戰短片封面預覽 | 6 段章節時間軸 |
+| :---: | :--- |
+| <img src="docs/demo/tianyin-showcase-cover.png" width="260" alt="天音輸入法實戰短片直式封面" /> | **00:00–00:06｜開場**：天音輸入法、41 鍵大千注音、35,303 筆萌典成語與 4,698 筆台灣雙讀音<br>**00:06–00:15｜成語簡拼與記憶**：`ㄅㄓㄅㄐ` 首位「不知不覺」；`ㄕㄅㄍㄅ` 選一次「事倍功半」後重打即翻轉躍升首位<br>**00:15–00:23｜台灣雙讀音**：「綜」字 `ㄗㄨㄥˋ` 四聲首位與 `ㄗㄨㄥˉ` 一聲同頁並存，「綜合，研究，危險，」零選字連打<br>**00:23–00:31｜不跳鍵盤語音**：點右上麥克風即刻於原位開啟外層紅點聆聽列＋系統綠燈，內建 `VoiceEngine` 介面隔離與四類密碼防護<br>**00:31–00:40｜6 輪鍵盤大客製**：垂直參考線對比改前錯位與改後 4×12 嚴格對齊、第 6 輪右側標點改預設半形，以及 Chrome 網址列自由中英切換<br>**00:40–00:48｜四步開箱與收尾**：四步完成啟用、預設、詞庫與試打（主程式內建詞庫＋另裝 RIME 外掛），最後以 `ㄊㄧㄢㄧㄣ` 逐鍵亮燈「大客製時代來了・你的輸入法，由你定義」收尾 |
+
+- 影片檔案：[docs/demo/tianyin-showcase-vertical.mp4](docs/demo/tianyin-showcase-vertical.mp4)
+- 封面圖：[docs/demo/tianyin-showcase-cover.png](docs/demo/tianyin-showcase-cover.png)
+- 20 格成片抽幀檢驗表：[docs/demo/storyboard-check.png](docs/demo/storyboard-check.png)
+- 可重現剪輯腳本：[scripts/render_showcase_video.py](scripts/render_showcase_video.py)（內建 17 張素材 SHA-256 與尺寸防呆鎖，可執行 `UV_PYTHON_PREFERENCE=only-managed uv run --script scripts/render_showcase_video.py` 一鍵重渲）
+
+---
+
+## 五大核心特色與實機驗證
+
+### 1. 四字成語四聲母簡拼 × `userdb` 動態慣用字記憶
+
+由台灣教育部萌典（`g0v/moedict-data`）自動轉檔匯入 **35,303 筆標準四字成語／熟語**，補齊零聲母介音簡拼規則（`ㄧ/ㄨ/ㄩ` 首碼亦可簡拼），並預設開啟 RIME `userdb` 動態學習（詞庫升級永不覆蓋個人記憶）。
+
+| 選前：輸入 `ㄕㄅㄍㄅ`（`g1e1`） | 選後：點用一次 `事倍功半` 重打即躍升首位 |
+| :---: | :---: |
+| <img src="docs/m1-evidence/idiom_04_shibangongbei.png" width="300" alt="選字前事半功倍排第1位、事倍功半排第2位" /> | <img src="docs/m1-evidence/userdb_after_commit.png" width="300" alt="選用事倍功半上屏後再打即躍升第1位" /> |
+
+### 2. 兼顧台灣教育部正音 × 日常口語雙讀音
+
+底層 `terra_pinyin` 採大陸普通話審音，常漏收台灣慣用讀音（如 `綜 zong4`、`危 wei2`、`究 jiu4`、`偽 wei4`）。天音透過 [build_taiwan_moedict_chars.py](rime_config/build_taiwan_moedict_chars.py) 在**完全不刪除原有讀音**的前提下疊加 **4,698 筆**萌典台灣單字正音與異讀常用詞，40/40 台灣高頻雙讀音交叉核對零缺漏。
+
+| `ㄗㄨㄥˋ` 首位即出「綜」 | 同頁實證 `ㄗㄨㄥˋ` 與 `ㄗㄨㄥˉ` 雙讀音並存 | 台灣異讀詞零選字連打上屏 |
+| :---: | :---: | :---: |
+| <img src="docs/m4-evidence/m4_07_zong4_fixed.png" width="240" alt="輸入ㄗㄨㄥˋ第一候選即為綜" /> | <img src="docs/m4-evidence/m4_09_zong_dual_readings.png" width="240" alt="上屏綜字同時輸入一聲ㄗㄨㄥˉ候選列也找得到綜" /> | <img src="docs/m4-evidence/m4_08_taiwan_readings_fixed.png" width="240" alt="連續打出綜合研究危險並維持不知不覺簡拼首位" /> |
+
+### 3. 不跳離鍵盤的一鍵內嵌語音
+
+工具列右側常駐 🎤 麥克風鈕，點擊後**全程留在天音鍵盤不切換系統輸入法**，於 `KawaiiBarComponent` 最外層置頂顯示紅點 `● 聆聽中…` 覆蓋列（附「停止」與「取消」鍵，不被候選列或符號頁遮擋）。底層採介面隔離 `VoiceEngine`（現接 `AndroidSpeechVoiceEngine` `zh-TW`，預留日後無縫抽換離線 `SherpaOnnxVoiceEngine`），並具備輪次隔離防串音、8 秒逾時保護與四類密碼欄守門。
+
+| 工具列常駐麥克風鍵 | 點擊即錄、不跳離 41 鍵大千注音 |
+| :---: | :---: |
+| <img src="docs/m4-evidence/m4_01_daqian_portrait.png" width="300" alt="工具列右側常駐麥克風鍵與收起鍵盤鍵並存" /> | <img src="docs/m4-evidence/m4_04_voice_with_daqian.png" width="300" alt="41鍵大千注音上點按麥克風顯示外層紅色聆聽覆蓋列與系統綠燈" /> |
+
+### 4. 41 鍵標準大千注音 × 4×12 嚴格直向對齊
+
+原生 Kotlin 實作 37 個注音符號＋4 個聲調鍵，依輸入法與受限欄位自動切換／安全回退（四類密碼與強制英文欄同步附加欄位限定 `CapabilityFlag.Disable` 防注音攔截），底列中文標點走 RIME 原生 `<`／`>` 鍵碼確保在 `fluency_editor` 下絕不丟失尚未上屏的組字。
+
+### 5. APK 內建台灣詞庫 × 四步開箱導引精靈
+
+建置期透過 Gradle `syncTianyinRimeAssets` 自動打包 10 份台灣詞庫 YAML 至 `assets/tianyin_rime/`，啟動後由 `TianyinRimeBootstrapper` 落地至 App 專屬外部目錄（徹底避開 Android 16 擁有者權限問題且永不動 `userdb`）；搭配四步開箱精靈與首頁頂部「天音快速設定」，裝上任何新手機都能零指令完成設定。
+
+| 步驟 1：系統啟用導引 | 步驟 3：台灣注音與詞庫一鍵就緒 | 主頁頂部「天音快速設定」 |
+| :---: | :---: | :---: |
+| <img src="docs/m4-evidence/m4_10_setup_step1_enable.png" width="240" alt="開箱精靈步驟一啟用天音輸入法" /> | <img src="docs/m4-evidence/m4_12_setup_step3_rime.png" width="240" alt="開箱精靈步驟三三項台灣注音狀態全亮綠勾" /> | <img src="docs/m4-evidence/m4_14_main_quick_setup.png" width="240" alt="設定主頁頂端常駐天音快速設定狀態與重開導引入口" /> |
+
+---
+
+## 大客製時代實錄：這幾天的 6 輪實機微調演進（2026-12-26 ～ 2026-12-28）
+
+最能體現「大客製時代」威力的，不是第一版做出來，而是**親自拿著手機試打、隨時講出一句直覺回饋，十幾分鐘內就完成根因排查、程式修補、單元測試、真機驗證與雲端更新**：
+
+| 輪次與時間 | 使用者實機原話回饋 | 查明根因與結構修補 | 交付與驗證 |
+| :--- | :--- | :--- | :--- |
+| **微調 #1**<br>12-26 21:46（12 分鐘） | 「我輸入注音但沒有『綜』可以選」「我希望兼顧讀音與台灣教育部版本注音」 | `terra_pinyin` 採大陸審音漏收 `綜 zong4` 等整批台灣正音；撰寫萌典全庫轉檔腳本，疊加 4,698 筆雙讀音不覆蓋舊音 | `53b8eb2`／`1cb8e52`：40/40 雙讀音全命中，實測 `ㄗㄨㄥˋ` 首位出「綜」且 `ㄗㄨㄥˉ` 同頁可選 |
+| **微調 #2**<br>12-26 23:08（13 分鐘） | 「安裝沒有導引輸入法」 | 原生 `SetupActivity` 僅 2 步且 `shown` 擋重跳、主頁缺入口、APK 未內建詞庫；升級四步精靈＋Gradle 自動打包詞庫＋主頁快速設定 | `adbb1c6a`／`6b98563`：模擬停用全新開箱 5 張截圖驗收全過，單元測試升至 24/24 |
+| **微調 #3**<br>12-26 23:59（15 分鐘） | 「移除第一排注音的下標數字鍵；刪除按鍵移到右上」 | 清除首排 `AltText` 與滑動數字，將 `BackspaceKey` 移至第 1 排最右，第 2–4 排還原純淨排面 | `6ee2d03d`／`6948aed`：真觸控驗證已上屏刪字（`不知不覺`→`不知不`）與組字退格雙情境，25/25 通過 |
+| **微調 #4**<br>12-27 00:40（10 分鐘） | 「在 Chrome 網址列切換中英文鍵盤只會顯示英文」 | 實機 `dumpsys` 證實 Chrome Omnibox 為 `TYPE_TEXT_VARIATION_URI`；解除網址列硬封鎖，保留四類密碼與 Email 保護 | `752cc870`／`083cb4f`：真實 Chrome 網址列實測 `ㄅㄓㄅㄐ` 上屏搜尋並一鍵切換中英 |
+| **微調 #5**<br>12-28 14:09（視覺選型拍板） | 「沒有對齊，請給我 UI 修正方案供我選擇；我覺得上下間距還很有調整的餘裕」 | 排 1（12 欄 `8.2%`）對排 2–4（10 欄 `10%`）錯位；產出互動選型報告頁，拍板 **方案 C2（4×12 嚴格直向對齊）＋ V1（26% 緊湊行距＋21sp／聲調 22sp）＋ D3（底列純淨逗號）** | `a0bf60a1`／`d053528`：4 排 12 欄 0 誤差對齊，上下留白收緊 13%，底列笑臉重疊徹底消除 |
+| **微調 #6**<br>12-28 16:06（7 秒增量重編） | 「右側標點符號預設用半形」 | 將第 2–4 排右側 6 鍵預設改為半形 `/` `?` `:` `!` `(` `)`（視覺重心居中、直接輸出半形不丟組字），並於長按選單保留對應全形 `、` `？` `：` `！` `「` `」` | `29f5c27c`／`f948aeb`：25/25 單元測試全過，即時上傳新版 APK 至雲端 |
+
+### 視覺進化前後對照（微調 #3 ～ #6）
+
+#### A. 從「12 欄對 10 欄錯位」進化到「4×12 嚴格直向對齊 ＋ V1 緊湊 21sp ＋ 底列純淨逗號」
+
+| 修正前（排 1 與排 2–4 錯位、行距鬆散、底列逗號重疊） | 修正後（4×12 嚴格垂直對齊、26% 緊湊行距、21sp 字級、底列純淨） |
+| :---: | :---: |
+| <img src="docs/readme-assets/keyboard_before_misaligned.png" width="360" alt="修正前第1排12鍵與第2至4排10鍵直向錯位" /> | <img src="docs/readme-assets/keyboard_after_c2_aligned.png" width="360" alt="修正後4x12嚴格直向對齊與緊湊飽滿字級" /> |
+
+> 微調 #6（`29f5c27c`）進一步將右側 6 顆標點由全形改為預設半形 `/` `?` `:` `!` `(` `)`（長按保留對應全形），讓右側兩欄的視覺重心也完全居中。
+
+#### B. 右上角刪除鍵真觸控驗收 × Chrome 網址列中英自由切換
+
+| 右上 `⌫` 同步驗證已上屏刪字與組字退格 | Chrome 網址列直接切出 41 鍵大千輸入中文 | Chrome 網址列一鍵切回英文 QWERTY |
+| :---: | :---: | :---: |
+| <img src="docs/m4-evidence/m4_16_daqian_top_right_bksp_tap_test.png" width="240" alt="右上角刪除鍵同時驗證已上屏刪字與組字退格" /> | <img src="docs/m4-evidence/m4_18_chrome_url_daqian.png" width="240" alt="Chrome網址列直接顯示41鍵大千注音輸入不知不覺" /> | <img src="docs/m4-evidence/m4_19_chrome_url_switch_en.png" width="240" alt="Chrome網址列上屏中文後一鍵切回英文QWERTY" /> |
+
+---
+
+## 與同文（Trime）／官方 `fcitx5-android` 定位對照
+
+| 比較維度 | 同文輸入法（Trime） | 官方 `fcitx5-android` | 天音輸入法（`tianyin-ime`） |
+| :--- | :--- | :--- | :--- |
+| 安裝套件數 | 單一 APK 內含 `librime` | 2 支 APK（主程式＋RIME 外掛） | 2 支 APK（天音主程式＋官方 RIME 外掛） |
+| 台灣注音開箱 | 需自行下載方案與調校鍵盤 YAML | 預設無台灣注音，易缺 `綜 zong4` 等字 | **APK 內建 10 份詞庫＋四步導引開箱即用** |
+| 台灣雙讀音與成語簡拼 | 依使用者自選詞庫 | 無內建台灣四字成語與雙讀音補遺 | **35,303 筆萌典成語＋4,698 筆雙讀音並存** |
+| 41 鍵大千注音鍵盤 | 依社群 YAML 主題適配 | 僅 26 鍵 QWERTY 英文鍵帽 | **原生 Kotlin 4×12 嚴格直向對齊大千鍵盤** |
+| 語音輸入體驗 | `VOICE_ASSIST` 新系統易失靈 | 點麥克風會跳離鍵盤切換外部輸入法 | **不跳離鍵盤、外層紅點覆蓋列一鍵上屏** |
+
+---
+
+## 專案結構與常用開發指令
+
+```text
+tianyin-ime/
+├── README.md                  # 本文件（特色總覽與大客製演進實錄）
+├── AGENTS.md                  # 專案開發指引與實機測試硬體紅線
+├── rime_config/               # 台灣注音方案、萌典成語／雙讀音轉檔腳本（PEP 723）與 10 份 YAML
+├── scripts/                   # 硬鎖目標機之 ADB 守門腳本、RIME 推送腳本與影片剪輯腳本
+├── fcitx5-android/            # Fork 主程式 Git 子模組（https://github.com/moregatest/fcitx5-android，零改動 C++ 核心）
+└── docs/
+    ├── wiki/                  # 專案架構文件與 7 大實機踩坑紀錄
+    ├── m1-evidence/           # M1 成語簡拼與 userdb 動態記憶實機證據
+    ├── m2-evidence/           # M2 外掛載入與內嵌語音實機證據
+    ├── m4-evidence/           # M4 41 鍵大千、雙讀音、四步導引、Chrome 網址列實機證據
+    ├── readme-assets/         # 裁切去隱私之純鍵盤前後進化對照圖
+    └── demo/                  # 實戰展示短片、封面與分鏡抽驗圖
+```
+
+### 取得完整程式碼（含 `fcitx5-android` 子模組，不含預編譯 APK）
+
+```bash
+git clone --recursive https://github.com/moregatest/tianyin-ime.git
+```
+
+### 執行全部自寫單元測試（25/25）
+
+```bash
+cd fcitx5-android && \
+JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home" \
+ANDROID_HOME="$HOME/Library/Android/sdk" \
+PATH="/opt/homebrew/opt/gettext/bin:/opt/homebrew/bin:$PATH" \
+./gradlew :app:testDebugUnitTest \
+  --tests "org.fcitx.fcitx5.android.input.voice.*" \
+  --tests "org.fcitx.fcitx5.android.input.keyboard.*" \
+  --tests "org.fcitx.fcitx5.android.ui.setup.*"
+```
+
+### 編譯 `arm64-v8a` Debug APK（自動內建 `rime_config/*.yaml`）
+
+```bash
+cd fcitx5-android && \
+JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home" \
+ANDROID_HOME="$HOME/Library/Android/sdk" \
+PATH="/opt/homebrew/opt/gettext/bin:/opt/homebrew/bin:$PATH" \
+./gradlew :app:assembleDebug -PbuildABI=arm64-v8a
+```
+
+### 重建萌典台灣四字成語與雙讀音詞庫
+
+```bash
+UV_PYTHON_PREFERENCE=only-managed uv run --script rime_config/build_taiwan_idioms.py
+UV_PYTHON_PREFERENCE=only-managed uv run --script rime_config/build_taiwan_moedict_chars.py
+```
+
+### 延伸閱讀
+- 專案知識庫索引：[docs/wiki/index.md](docs/wiki/index.md)
+- 系統架構與模組細節：[docs/wiki/architecture.md](docs/wiki/architecture.md)
+- 7 大實機開發踩坑與對策：[docs/wiki/pitfalls.md](docs/wiki/pitfalls.md)

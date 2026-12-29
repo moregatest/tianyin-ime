@@ -1,0 +1,22 @@
+# 作業系統與暫存檔
+.DS_Store
+*.tmp
+*.log
+.cache/
+
+# 下載或編譯產出的 APK 檔（嚴禁納入版控）
+*.apk
+*.apks
+downloads/
+
+# 敏感資訊、簽章密鑰與本機實機設定（嚴禁提交）
+*.keystore
+*.jks
+local.properties
+.env
+.env.*
+!.env.local.example
+AGENTS.local.md
+
+# 本機內部開發／審閱報告（不納入公開倉庫）
+docs/reports/

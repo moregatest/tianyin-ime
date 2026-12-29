@@ -1,0 +1,15 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 天音輸入法整合詞庫：整合地球拼音、萌典台灣教育部正音補全與萌典台灣四字成語
+
+---
+name: bopomofo_tw_custom
+version: "2026.12.26.2"
+sort: by_weight
+use_preset_vocabulary: true
+import_tables:
+  - terra_pinyin
+  - taiwan_moedict_chars
+  - taiwan_idioms
+...

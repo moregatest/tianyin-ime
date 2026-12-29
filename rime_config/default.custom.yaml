@@ -1,0 +1,13 @@
+# 天音輸入法 RIME 全域自訂設定
+# 優先啟用台灣正體注音（bopomofo_tw）
+
+patch:
+  schema_list:
+    - schema: bopomofo_tw
+    - schema: luna_pinyin_tw
+  menu/page_size: 9
+  switcher:
+    caption: 〔方案選單〕
+    hotkeys:
+      - Control+grave
+      - F4

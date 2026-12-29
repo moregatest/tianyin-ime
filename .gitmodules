@@ -1,0 +1,4 @@
+[submodule "fcitx5-android"]
+	path = fcitx5-android
+	url = https://github.com/moregatest/fcitx5-android.git
+	branch = master

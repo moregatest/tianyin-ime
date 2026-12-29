@@ -1,0 +1,4712 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 天音輸入法：台灣教育部正音單字與異讀常用詞補全詞典
+# 資料來源：萌典（g0v/moedict-data dict-revised.json.xz）比對 terra_pinyin.dict.yaml 自動補全
+# 編碼格式：terra_pinyin 帶聲調數字拼音（與 bopomofo_tw / zhuyin.yaml 完全對應）
+
+---
+name: taiwan_moedict_chars
+version: "2026.12.26"
+sort: by_weight
+use_preset_vocabulary: false
+...
+
+亞洲	ya3 zhou1	8000
+企業	qi4 ye4	8000
+休息	xiu1 xi2	8000
+危機	wei2 ji1	8000
+危險	wei2 xian3	8000
+可惜	ke3 xi2	8000
+品質	pin3 zhi2	8000
+垃圾	le4 se4	8000
+成績	cheng2 ji1	8000
+星期	xing1 qi2	8000
+法國	fa4 guo2	8000
+研究	yan2 jiu4	8000
+究竟	jiu4 jing4	8000
+綜合	zong4 he2	8000
+綜藝	zong4 yi4	8000
+亞軍	ya3 jun1	6000
+俄國	e4 guo2	6000
+偽裝	wei4 zhuang1	6000
+偽造	wei4 zao4	6000
+危害	wei2 hai4	6000
+夕陽	xi4 yang2	6000
+打擊	da3 ji2	6000
+攜帶	xi1 dai4	6000
+液體	ye4 ti3	6000
+血液	xie3 ye4	6000
+追究	zhui1 jiu4	6000
+俄羅斯	e4 luo2 si1	6000
+三	sa1	5000
+且	ju1	5000
+並	bang4	5000
+亞	ya1	5000
+亡	wu2	5000
+亮	liang2	5000
+伐	fa1	5000
+伯	ba4	5000
+佛	bi4	5000
+作	zuo1	5000
+側	ze4	5000
+傾	keng1	5000
+價	ga5	5000
+兒	ni2	5000
+入	ri4	5000
+內	na4	5000
+共	gong1	5000
+其	ji1	5000
+冊	chai3	5000
+冒	mo4	5000
+刻	ke1	5000
+副	pi4	5000
+劇	ji2	5000
+勝	sheng1	5000
+北	bo4	5000
+區	gou1	5000
+午	huo5	5000
+南	na2	5000
+危	wei2	5000
+厭	yan1	5000
+厲	lai4	5000
+反	fan1	5000
+叢	cong1	5000
+和	huo5	5000
+咬	jiao1	5000
+哈	ka1	5000
+啞	e4	5000
+喬	jiao1	5000
+壞	guai4	5000
+夏	jia3	5000
+夕	xi4	5000
+孫	xun4	5000
+宅	zhe4	5000
+害	he2	5000
+家	gu1	5000
+射	shi2	5000
+尋	xin2	5000
+居	ji1	5000
+岔	cha2	5000
+幕	mo4	5000
+平	pian2	5000
+從	zong1	5000
+御	ya4	5000
+復	fou4	5000
+忘	wang2	5000
+怨	yuan1	5000
+戲	hu1	5000
+抓	zhao1	5000
+披	pei1	5000
+拂	bi4	5000
+拆	che4	5000
+拍	bo2	5000
+拙	zhuo2	5000
+招	qiao2	5000
+拾	shi1	5000
+振	zhen1	5000
+排	pai3	5000
+探	tan1	5000
+提	di1	5000
+摩	ma1	5000
+播	bo4	5000
+攝	nie4	5000
+放	fang3	5000
+斜	xia2	5000
+旁	bang4	5000
+日	mi4	5000
+會	gui4	5000
+枝	qi2	5000
+柴	zhai4	5000
+棋	ji1	5000
+業	nie4	5000
+樣	xiang4	5000
+樸	pu2	5000
+次	zi1	5000
+氏	zhi1	5000
+汗	han2	5000
+法	fa1	5000
+浪	lang2	5000
+浮	fou2	5000
+混	gun3	5000
+渾	gun3	5000
+溪	qi1	5000
+漫	man2	5000
+濟	ji3	5000
+無	mo2	5000
+爆	bo2	5000
+父	fu3	5000
+甚	she2	5000
+番	po2	5000
+白	bo2	5000
+百	bo2	5000
+益	yi2	5000
+矜	guan1	5000
+礦	gong3	5000
+示	qi2	5000
+票	piao1	5000
+簿	bo2	5000
+籠	long3	5000
+糊	hu1	5000
+紀	ji3	5000
+紅	gong1	5000
+純	zhun3	5000
+縮	su4	5000
+縱	zong1	5000
+繁	po2	5000
+羊	xiang2	5000
+肺	pei4	5000
+臂	bei4	5000
+舍	she3	5000
+般	bo1	5000
+色	she4	5000
+若	re3	5000
+華	hua1	5000
+虎	hu1	5000
+蝦	ha2	5000
+角	lu4	5000
+許	hu3	5000
+診	zhen1	5000
+詐	zha3	5000
+請	qing1	5000
+責	zhai4	5000
+費	bi4	5000
+賊	ze2	5000
+足	ju4	5000
+身	juan1	5000
+過	guo1	5000
+適	di2	5000
+遲	zhi4	5000
+避	bei4	5000
+那	na1	5000
+邪	xia2	5000
+錢	jian3	5000
+錯	cu4	5000
+閒	jian1	5000
+陰	an1	5000
+陳	zhen4	5000
+雅	ya1	5000
+零	lian2	5000
+青	jing1	5000
+頓	du2	5000
+騎	ji4	5000
+骨	gu1	5000
+鳥	diao3	5000
+麥	mo4	5000
+麼	ma5	5000
+黑	he4	5000
+齊	ji4	5000
+綜觀	zong4 guan1	5000
+綜述	zong4 shu4	5000
+俄	e4	3000
+偽	wei4	3000
+究	jiu4	3000
+綜	zong4	3000
+這	zhei4	3000
+那	nei4	3000
+于	xu1	2500
+亢	gang1	2500
+亨	peng1	2500
+佚	die2	2500
+俠	jia2	2500
+倡	chang1	2500
+傍	bang1	2500
+僻	bei4	2500
+凸	die2	2500
+剽	piao4	2500
+勺	zhuo2	2500
+匙	shi5	2500
+卓	zhuo1	2500
+叟	sou1	2500
+呀	xia1	2500
+咎	gao1	2500
+喳	zha1	2500
+嘎	ga1	2500
+嘔	xu1	2500
+嚇	he4	2500
+嚷	rang1	2500
+圾	ji2	2500
+坯	pei1	2500
+壑	huo4	2500
+夭	ao3	2500
+妃	pei4	2500
+妨	fang1	2500
+姊	jie3	2500
+婢	bei4	2500
+寂	ji2	2500
+屎	xi1	2500
+崗	gang1	2500
+巍	wei2	2500
+帥	shuo4	2500
+幅	bi1	2500
+廁	ci4	2500
+徇	xun2	2500
+徼	jiao1	2500
+怔	leng4	2500
+恣	zi1	2500
+悖	bo2	2500
+惋	wan4	2500
+愣	leng1	2500
+慌	huang5	2500
+我	e3	2500
+拈	dian1	2500
+捻	nie1	2500
+掖	yi4	2500
+揖	ji2	2500
+摘	ti4	2500
+摺	zhe3	2500
+撕	xi1	2500
+撮	zuo3	2500
+攣	lian4	2500
+攪	gao3	2500
+敦	dui1	2500
+昔	xi2	2500
+暈	yin4	2500
+曳	yi4	2500
+杉	sha1	2500
+枳	ji3	2500
+械	jie4	2500
+椅	yi1	2500
+氯	lu4	2500
+沃	wu4	2500
+沮	ju1	2500
+泌	bi4	2500
+浣	huan3	2500
+浸	jin1	2500
+湛	dan1	2500
+牡	mou3	2500
+琶	ba5	2500
+癬	xian3	2500
+碩	shi2	2500
+秤	ping2	2500
+稟	bin1	2500
+穹	qiong1	2500
+窘	jun3	2500
+築	zhu2	2500
+紮	zha2	2500
+綏	sui1	2500
+縛	fu2	2500
+羹	lang2	2500
+翳	yi1	2500
+聒	gua1	2500
+胖	pan2	2500
+苑	yu4	2500
+茗	ming3	2500
+茸	rong3	2500
+菽	shu2	2500
+蕃	fan1	2500
+藩	fan2	2500
+蟄	zhi2	2500
+蟹	xie3	2500
+褐	he2	2500
+誨	hui3	2500
+諒	liang2	2500
+諷	feng1	2500
+謎	mei4	2500
+賄	hui3	2500
+蹈	dao4	2500
+蹶	jue3	2500
+蹻	jiao3	2500
+較	jiao3	2500
+逢	peng2	2500
+遂	sui2	2500
+醋	zuo4	2500
+醒	xing1	2500
+闇	an1	2500
+闖	chen4	2500
+隕	yuan2	2500
+隘	e4	2500
+雌	ci1	2500
+頁	xie2	2500
+頌	rong2	2500
+頸	geng3	2500
+顫	zhan4	2500
+馴	xun2	2500
+魏	wei2	2500
+鵲	qiao3	2500
+鶻	gu3	2500
+麴	qu2	2500
+一夕	yi1 xi4	2500
+一怔	yi1 leng4	2500
+一會	yi1 hui3	2500
+不勝	bu4 sheng1	2500
+不誣	bu4 wu2	2500
+仿佛	fang3 fu2	2500
+伎倆	ji4 liang3	2500
+伐木	fa1 mu4	2500
+伐罪	fa1 zui4	2500
+伐鼓	fa1 gu3	2500
+佃獵	tian2 lie4	2500
+作坊	zuo1 fang5	2500
+作摩	zuo2 mo5	2500
+佻達	tiao1 ta4	2500
+供養	gong4 yang4	2500
+侮辱	wu3 ru4	2500
+修築	xiu1 zhu2	2500
+倏地	shu4 di4	2500
+倏忽	shu4 hu1	2500
+倘佯	chang2 yang2	2500
+倡寮	chang1 liao2	2500
+偵騎	zhen1 ji4	2500
+偽品	wei4 pin3	2500
+偽善	wei4 shan4	2500
+偽幣	wei4 bi4	2500
+偽鈔	wei4 chao1	2500
+傍晌	bang1 shang3	2500
+傍晚	bang1 wan3	2500
+傍門	pang2 men2	2500
+傳播	chuan2 bo4	2500
+傾危	qing1 wei2	2500
+傾家	keng1 jia1	2500
+儉樸	jian3 pu2	2500
+允洽	yun3 xia2	2500
+冷寂	leng3 ji2	2500
+冷顫	leng3 zhan4	2500
+凌辱	ling2 ru4	2500
+凡知	fan2 zhi4	2500
+凸出	tu2 chu1	2500
+凸狀	tu2 zhuang4	2500
+凸起	tu2 qi3	2500
+凸額	tu2 e2	2500
+凸顯	tu2 xian3	2500
+凹凸	ao1 tu2	2500
+削壁	xue4 bi4	2500
+削弱	xue4 ruo4	2500
+削正	xue4 zheng4	2500
+削減	xue4 jian3	2500
+削草	xue4 cao3	2500
+削除	xue4 chu2	2500
+前夕	qian2 xi4	2500
+剖判	pou3 pan4	2500
+剖別	pou3 bie2	2500
+剖斷	pou3 duan4	2500
+剖明	pou3 ming2	2500
+剖析	pou3 xi1	2500
+剖白	pou3 bai2	2500
+剖視	pou3 shi4	2500
+剖解	pou3 jie3	2500
+剖釋	pou3 shi4	2500
+剖面	pou3 mian4	2500
+剝削	bo1 xue4	2500
+剽匪	piao4 fei3	2500
+剽取	piao4 qu3	2500
+剽悍	piao4 han4	2500
+剽竊	piao4 qie4	2500
+勞軍	lao4 jun1	2500
+北伐	bei3 fa1	2500
+卑怯	bei1 que4	2500
+協緝	xie2 qi4	2500
+危及	wei2 ji2	2500
+危坐	wei2 zuo4	2500
+危城	wei2 cheng2	2500
+危局	wei2 ju2	2500
+危弱	wei2 ruo4	2500
+危急	wei2 ji2	2500
+危情	wei2 qing2	2500
+危樓	wei2 lou2	2500
+危殆	wei2 dai4	2500
+卷曲	quan2 qu1	2500
+參差	cen1 ci1	2500
+受辱	shou4 ru4	2500
+古玩	gu3 wan4	2500
+合從	he2 zong1	2500
+合縱	he2 zong1	2500
+吉夕	ji2 xi4	2500
+含混	han2 hun3	2500
+呀然	xia1 ran2	2500
+呱噪	gua1 zao4	2500
+咆哮	pao2 xiao4	2500
+和煦	he2 xu3	2500
+哎呀	ai1 ya1	2500
+哦呀	o2 ya1	2500
+哦喲	o2 yao1	2500
+唉呀	ai1 ya1	2500
+啅啅	zhuo2 zhuo2	2500
+啊喲	a1 yao1	2500
+喔喲	o1 yao1	2500
+嗣適	si4 di2	2500
+嗨喲	hai1 yao1	2500
+嘍囉	lou2 luo2	2500
+嘎吱	ga1 zhi1	2500
+嘎啦	ga1 la1	2500
+嘎巴	ga1 ba5	2500
+嘲諷	chao2 feng4	2500
+噱頭	xue1 tou2	2500
+噸位	dun4 wei4	2500
+嚇嚇	he4 he4	2500
+嚇阻	he4 zu3	2500
+嚷嚷	rang1 rang1	2500
+囉唕	luo2 zao4	2500
+圈子	quan4 zi5	2500
+土堤	tu3 ti2	2500
+圳溝	zun4 gou1	2500
+坐騎	zuo4 ji4	2500
+坯子	pei1 zi5	2500
+坯布	pei1 bu4	2500
+垂危	chui2 wei2	2500
+埂堤	geng3 ti2	2500
+堤壩	ti2 ba4	2500
+夕暉	xi4 hui1	2500
+夕暮	xi4 mu4	2500
+夕照	xi4 zhao4	2500
+夙昔	su4 xi2	2500
+多麼	duo2 me5	2500
+大汗	da4 han2	2500
+大麴	da4 qu2	2500
+夭折	yao3 zhe2	2500
+失著	shi1 zhao1	2500
+失賊	shi1 ze2	2500
+奉養	feng4 yang4	2500
+好麼	hao3 ma5	2500
+妃耦	pei4 ou3	2500
+妥洽	tuo3 xia2	2500
+姣好	jiao3 hao3	2500
+姣美	jiao3 mei3	2500
+威嚇	wei1 he4	2500
+孤寂	gu1 ji2	2500
+守拙	shou3 zhuo2	2500
+安危	an1 wei2	2500
+寂寞	ji2 mo4	2500
+寂寥	ji2 liao2	2500
+寂然	ji2 ran2	2500
+寂靜	ji2 jing4	2500
+寒怯	han2 que4	2500
+寥寂	liao2 ji2	2500
+尺寸	chi2 cun5	2500
+屈辱	qu1 ru4	2500
+屯紮	tun2 zha2	2500
+山崗	shan1 gang1	2500
+岑寂	cen2 ji2	2500
+巍峨	wei2 e2	2500
+巍然	wei2 ran2	2500
+巡緝	xun2 qi4	2500
+平反	ping2 fan1	2500
+平昔	ping2 xi2	2500
+庋藏	ji3 cang2	2500
+廣播	guang3 bo4	2500
+建築	jian4 zhu2	2500
+弸弓	peng2 gong1	2500
+往昔	wang3 xi2	2500
+征伐	zheng1 fa1	2500
+徇私	xun2 si1	2500
+忖度	cun3 duo4	2500
+忠告	zhong1 gu4	2500
+怒濤	nu4 tao2	2500
+怔住	leng4 zhu4	2500
+怨家	yuan1 jia1	2500
+怯口	que4 kou3	2500
+怯夫	que4 fu1	2500
+怯弱	que4 ruo4	2500
+怯懦	que4 nuo4	2500
+怯生	que4 sheng1	2500
+怯陣	que4 zhen4	2500
+恇怯	kuang1 que4	2500
+恐嚇	kong3 he4	2500
+恥辱	chi3 ru4	2500
+恫嚇	dong4 he4	2500
+悲寂	bei1 ji2	2500
+情怯	qing2 que4	2500
+惋惜	wan4 xi2	2500
+惠賜	hui4 si4	2500
+愚拙	yu2 zhuo2	2500
+慰勞	wei4 lao4	2500
+懵憒	meng2 kui4	2500
+懾人	zhe2 ren2	2500
+懾服	zhe2 fu2	2500
+技倆	ji4 liang3	2500
+把玩	ba3 wan4	2500
+投洽	tou2 xia2	2500
+抵當	di3 dang3	2500
+押花	ya2 hua1	2500
+拂煦	fu2 xu3	2500
+拉曳	la1 yi4	2500
+拙作	zhuo2 zuo4	2500
+拙劣	zhuo2 lie4	2500
+拙實	zhuo2 shi2	2500
+拙樸	zhuo2 pu2	2500
+拙笨	zhuo2 ben4	2500
+拙筆	zhuo2 bi3	2500
+拙荊	zhuo2 jing1	2500
+拙著	zhuo2 zhu4	2500
+拙見	zhuo2 jian4	2500
+拶逼	za2 bi1	2500
+拾翻	shi1 fan5	2500
+挨呲	ai1 ci1	2500
+挫辱	cuo4 ru4	2500
+捎色	shao4 shai3	2500
+捕緝	bu3 qi4	2500
+捻熄	nian3 xi2	2500
+探究	tan4 jiu4	2500
+接洽	jie1 xia2	2500
+推度	tui1 duo4	2500
+掬飲	ju2 yin3	2500
+插播	cha1 bo4	2500
+搖曳	yao2 yi4	2500
+摧辱	cui1 ru4	2500
+撟捷	jiao4 jie2	2500
+播幅	bo4 fu2	2500
+播弄	bo4 nong4	2500
+播揚	bo4 yang2	2500
+播散	bo4 san4	2500
+播發	bo4 fa1	2500
+撻伐	ta4 fa1	2500
+擷取	jie2 qu3	2500
+擿問	ti4 wen4	2500
+攪混	jiao3 hun3	2500
+改削	gai3 xue4	2500
+散播	san4 bo4	2500
+敦樸	dun1 pu2	2500
+新禧	xin1 xi1	2500
+於戲	wu1 hu1	2500
+旁午	bang4 wu3	2500
+日夕	ri4 xi4	2500
+旦夕	dan4 xi4	2500
+早夭	zao3 yao3	2500
+昔人	xi2 ren2	2500
+昔日	xi2 ri4	2500
+昔時	xi2 shi2	2500
+春播	chun1 bo4	2500
+昳麗	yi4 li4	2500
+晨夕	chen2 xi4	2500
+暖和	nuan3 huo5	2500
+暴露	pu4 lu4	2500
+曙光	shu4 guang1	2500
+曙色	shu4 se4	2500
+曩昔	nang3 xi2	2500
+朘削	juan1 xue4	2500
+末著	mo4 zhao1	2500
+束縛	shu4 fu2	2500
+枯寂	ku1 ji2	2500
+查究	cha2 jiu4	2500
+查緝	cha2 qi4	2500
+根究	gen1 jiu4	2500
+構築	gou4 zhu2	2500
+樸學	pu2 xue2	2500
+樸實	pu2 shi5	2500
+樸直	pu2 zhi2	2500
+樸素	pu2 su4	2500
+樸質	pu2 zhi2	2500
+樸重	pu2 zhong4	2500
+樸鈍	pu2 dun4	2500
+橈骨	nao2 gu3	2500
+欽賜	qin1 si4	2500
+歎惋	tan4 wan4	2500
+歷遍	li4 pian4	2500
+死寂	si3 ji2	2500
+殺伐	sha1 fa1	2500
+汙辱	wu1 ru4	2500
+沉寂	chen2 ji2	2500
+沉痾	chen2 e1	2500
+沒甚	mei2 shen2	2500
+沾辱	zhan1 ru4	2500
+法子	fa2 zi5	2500
+波濤	bo1 tao2	2500
+活著	huo2 zhao1	2500
+流播	liu2 bo4	2500
+浪濤	lang4 tao2	2500
+海濤	hai3 tao2	2500
+浹背	jia2 bei4	2500
+涸乾	hao4 gan1	2500
+涼涼	liang4 liang2	2500
+深究	shen1 jiu4	2500
+淳樸	chun2 pu2	2500
+清玩	qing1 wan4	2500
+減削	jian3 xue4	2500
+減殺	jian3 sha4	2500
+測度	ce4 duo4	2500
+港埠	gang3 fu4	2500
+渾球	hun4 qiu2	2500
+溜溜	liu4 liu5	2500
+溫煦	wen1 xu3	2500
+溫馴	wen1 xun2	2500
+漆宅	qi1 zhe4	2500
+潦亂	liao2 luan4	2500
+潦倒	liao2 dao3	2500
+潦泡	liao2 pao4	2500
+潦草	liao2 cao3	2500
+澎湃	peng1 pai4	2500
+濫伐	lan4 fa1	2500
+瀕危	bin1 wei2	2500
+熄滅	xi2 mie4	2500
+熄火	xi2 huo3	2500
+熱和	re4 huo5	2500
+燾育	tao2 yu4	2500
+版刻	ban3 ke1	2500
+狂哮	kuang2 xiao4	2500
+猜度	cai1 duo4	2500
+玩弄	wan4 nong4	2500
+玩忽	wan4 hu1	2500
+玩賞	wan4 shang3	2500
+玷辱	dian4 ru4	2500
+甚事	shen2 shi4	2500
+田畦	tian2 xi1	2500
+畏怯	wei4 que4	2500
+疇昔	chou2 xi2	2500
+疙瘩	ge1 da5	2500
+瘦削	shou4 xue4	2500
+皺褶	zhou4 zhe2	2500
+盈眶	ying2 kuang1	2500
+盜伐	dao4 fa1	2500
+眼拙	yan3 zhuo2	2500
+督緝	du1 qi4	2500
+睿知	rui4 zhi4	2500
+瞎攪	xia1 gao3	2500
+磨削	mo2 xue4	2500
+稚拙	zhi4 zhuo2	2500
+究查	jiu4 cha2	2500
+究理	jiu4 li3	2500
+究詰	jiu4 jie2	2500
+穹窿	qiong1 long2	2500
+笨拙	ben4 zhuo2	2500
+第宅	di4 zhe4	2500
+築堤	zhu2 ti2	2500
+築巢	zhu2 chao2	2500
+築路	zhu2 lu4	2500
+簡樸	jian3 pu2	2500
+簽署	qian1 shu4	2500
+籠子	long3 zi5	2500
+紊亂	wen4 luan4	2500
+純樸	chun2 pu2	2500
+索性	suo2 xing5	2500
+紮實	zha2 shi2	2500
+紮營	zha2 ying2	2500
+紮腳	zha2 jiao3	2500
+終究	zhong1 jiu4	2500
+絮聒	xu4 gua1	2500
+綁縛	bang3 fu2	2500
+綜攬	zong4 lan3	2500
+綜論	zong4 lun4	2500
+緝捕	qi4 bu3	2500
+緝毒	qi4 du2	2500
+緝私	qi4 si1	2500
+縛束	fu2 shu4	2500
+縛緊	fu2 jin3	2500
+縮手	su4 shou3	2500
+縱貫	zong1 guan4	2500
+縱走	zong1 zou3	2500
+縱軸	zong1 zhou2	2500
+縱隊	zong1 dui4	2500
+繃裂	beng4 lie4	2500
+繫縛	xi4 fu2	2500
+署名	shu4 ming2	2500
+署書	shu4 shu1	2500
+署理	shu4 li3	2500
+羞怯	xiu1 que4	2500
+羞辱	xiu1 ru4	2500
+考究	kao3 jiu4	2500
+聐聒	ya4 gua1	2500
+聖蹟	sheng4 ji1	2500
+聞人	wen4 ren2	2500
+肥碩	fei2 shi2	2500
+肯綮	ken3 qing4	2500
+胡攪	hu2 gao3	2500
+膽怯	dan3 que4	2500
+臆度	yi4 duo4	2500
+自危	zi4 wei2	2500
+自戕	zi4 qiang2	2500
+興築	xing1 zhu2	2500
+舞蹈	wu3 dao4	2500
+艨艟	meng2 tong2	2500
+艱危	jian1 wei2	2500
+莠民	you4 min2	2500
+落了	lao4 le5	2500
+落作	lao4 zuo1	2500
+落忍	lao4 ren3	2500
+落枕	lao4 zhen3	2500
+落架	lao4 jia4	2500
+落槽	lao4 cao2	2500
+落炕	lao4 kang4	2500
+落魄	luo4 tuo4	2500
+著急	zhao1 ji2	2500
+著數	zhao1 shu4	2500
+著風	zhao1 feng1	2500
+薄膜	bo2 mo4	2500
+藏拙	cang2 zhuo2	2500
+虛偽	xu1 wei4	2500
+蛻變	shui4 bian4	2500
+蜚語	fei1 yu3	2500
+蜿蜒	wan3 yan2	2500
+蝥賊	mao2 ze2	2500
+蟄伏	zhi2 fu2	2500
+蟄居	zhi2 ju1	2500
+蟄陷	zhi2 xian4	2500
+蠕動	ruan3 dong4	2500
+蠕蠕	ruan3 ruan3	2500
+褶子	zhe2 zi5	2500
+褶皺	zhe2 zhou4	2500
+褶裙	zhe2 qun2	2500
+襞褶	bi4 zhe2	2500
+解危	jie3 wei2	2500
+討伐	tao3 fa1	2500
+討究	tao3 jiu4	2500
+託諷	tuo1 feng4	2500
+詐偽	zha4 wei4	2500
+試播	shi4 bo4	2500
+話柄	hua4 bing4	2500
+誘掖	you4 yi4	2500
+誠樸	cheng2 pu2	2500
+諍言	zheng1 yan2	2500
+諍諫	zheng1 jian4	2500
+諫諍	jian4 zheng1	2500
+諷刺	feng4 ci4	2500
+諷味	feng4 wei4	2500
+諷經	feng4 jing1	2500
+諷詞	feng4 ci2	2500
+諷諫	feng4 jian4	2500
+譏諷	ji1 feng4	2500
+豆剖	dou4 pou3	2500
+賜予	si4 yu3	2500
+賜告	si4 gao4	2500
+賜教	si4 jiao4	2500
+賜福	si4 fu2	2500
+賜顧	si4 gu4	2500
+賞玩	shang3 wan4	2500
+賞賜	shang3 si4	2500
+質樸	zhi2 pu2	2500
+跴緝	cai3 qi4	2500
+踱拉	duo4 la1	2500
+蹈歌	dao4 ge1	2500
+軟和	ruan3 huo5	2500
+轉播	zhuan3 bo4	2500
+辱沒	ru4 mo4	2500
+辱罵	ru4 ma4	2500
+返棹	fan3 zhao4	2500
+追緝	zhui1 qi4	2500
+遍及	pian4 ji2	2500
+遮說	zhe3 shuo5	2500
+選播	xuan3 bo4	2500
+邋遢	la2 ta5	2500
+邏騎	luo2 ji4	2500
+部署	bu4 shu4	2500
+量度	liang2 duo4	2500
+錯綜	cuo4 zong4	2500
+鎮懾	zhen4 zhe2	2500
+鐐銬	liao2 kao4	2500
+門鈸	men2 ba2	2500
+闖喪	chuang4 sang1	2500
+闢築	pi4 zhu2	2500
+雌伏	ci1 fu2	2500
+雌威	ci1 wei1	2500
+雌性	ci1 xing4	2500
+雌貨	ci1 huo4	2500
+雌雄	ci1 xiong2	2500
+震顫	zhen4 zhan4	2500
+露怯	lou4 que4	2500
+靜寂	jing4 ji2	2500
+靦臉	tian3 lian3	2500
+靦顏	tian3 yan2	2500
+頗佳	po3 jia1	2500
+頗有	po3 you3	2500
+顢頇	man2 han1	2500
+顫動	zhan4 dong4	2500
+顫悠	zhan4 you1	2500
+顫慄	zhan4 li4	2500
+顫抖	zhan4 dou3	2500
+顫聲	zhan4 sheng1	2500
+養痾	yang3 e1	2500
+餒怯	nei3 que4	2500
+饋遺	kui4 wei4	2500
+首播	shou3 bo4	2500
+馴和	xun2 he2	2500
+馴善	xun2 shan4	2500
+馴服	xun2 fu2	2500
+馴良	xun2 liang2	2500
+馴順	xun2 shun4	2500
+駐紮	zhu4 zha2	2500
+駔子	cang3 zi5	2500
+骨力	gu2 li5	2500
+骨嘟	gu1 du1	2500
+骨碌	gu2 lu5	2500
+骨頭	gu2 tou5	2500
+魁梧	kui2 wu4	2500
+鳩拙	jiu1 zhuo2	2500
+麇聚	qun2 ju4	2500
+麇集	qun2 ji2	2500
+點播	dian3 bo4	2500
+一大溜	yi1 da4 liu4	2500
+不著急	bu4 zhao1 ji2	2500
+乾著急	gan1 zhao1 ji2	2500
+仇疙瘩	chou2 ge1 da5	2500
+伐柯人	fa1 ke1 ren2	2500
+偵緝隊	zhen1 qi4 dui4	2500
+凸透鏡	tu2 tou4 jing4	2500
+凸面鏡	tu2 mian4 jing4	2500
+剝削者	bo1 xue4 zhe3	2500
+勞軍團	lao4 jun1 tuan2	2500
+危險性	wei2 xian3 xing4	2500
+危險期	wei2 xian3 qi2	2500
+呱呱叫	gua1 gua1 jiao4	2500
+啃骨頭	ken3 gu2 tou5	2500
+大姊頭	da4 jie3 tou2	2500
+大軸子	da4 zhou4 zi5	2500
+夾生飯	jia4 sheng5 fan4	2500
+好法子	hao3 fa2 zi5	2500
+嫩骨頭	nen4 gu2 tou5	2500
+小倆口	xiao3 liang3 kou3	2500
+小嘍囉	xiao3 lou2 luo2	2500
+尥蹶子	liao4 jue3 zi5	2500
+建築業	jian4 zhu2 ye4	2500
+彈琵琶	tan2 pi2 pa5	2500
+悶得慌	men1 de5 huang5	2500
+悶得慌	men4 de5 huang5	2500
+懶骨頭	lan3 gu2 tou5	2500
+打夜作	da3 ye4 zuo1	2500
+撐的慌	cheng1 de5 huang5	2500
+木柈子	mu4 pan4 zi5	2500
+橈動脈	nao2 dong4 mai4	2500
+橫剖面	heng2 pou3 mian4	2500
+檳榔攤	bin1 lang2 tan1	2500
+死法子	si3 fa2 zi5	2500
+氰化物	qing1 hua4 wu4	2500
+決雌雄	jue2 ci1 xiong2	2500
+沒法子	mei2 fa2 zi5	2500
+沒甚麼	mei2 shen2 me5	2500
+沒骨頭	mei2 gu2 tou5	2500
+燜燒鍋	men1 shao1 guo1	2500
+狗氣殺	gou3 qi4 sha4	2500
+甚麼樣	shen2 me5 yang4	2500
+疙顫顫	ge1 zhan4 zhan4	2500
+睡不著	shui4 bu5 zhao1	2500
+硬骨頭	ying4 gu2 tou5	2500
+磣得慌	chen3 de5 huang5	2500
+綜藝團	zong4 yi4 tuan2	2500
+老法子	lao3 fa2 zi5	2500
+老疙瘩	lao3 ge1 da5	2500
+老骨頭	lao3 gu2 tou5	2500
+耍噱頭	shua3 xue1 tou2	2500
+耍骨頭	shua3 gu2 tou5	2500
+花崗石	hua1 gang1 shi2	2500
+落子館	lao4 zi5 guan3	2500
+落褒貶	lao4 bao1 bian5	2500
+貧骨頭	pin2 gu2 tou5	2500
+軟骨頭	ruan3 gu2 tou5	2500
+通緝令	tong1 qi4 ling4	2500
+遮溜子	zhe3 liu1 zi5	2500
+金鑰匙	jin1 yao4 shi5	2500
+釘扣子	ding4 kou4 zi5	2500
+閔刻本	min3 ke1 ben3	2500
+阿家翁	a1 gu1 weng1	2500
+顫悠悠	zhan4 you1 you1	2500
+顫抖抖	zhan4 dou3 dou3	2500
+骨頭硬	gu2 tou5 ying4	2500
+黑糊糊	hei1 hu1 hu1	2500
+丁	zheng1	1200
+三	san4	1200
+不	fou1	1200
+不	fou3	1200
+不	fu1	1200
+乎	hu2	1200
+乞	qi4	1200
+些	suo4	1200
+京	yuan2	1200
+他	tuo1	1200
+休	xiu3	1200
+休	xu3	1200
+伯	bai3	1200
+估	gu3	1200
+佛	fu2	1200
+作	zuo2	1200
+使	shi4	1200
+來	lai4	1200
+信	shen1	1200
+們	men2	1200
+值	zhi4	1200
+傍	pang2	1200
+先	xian4	1200
+免	wen4	1200
+入	ru3	1200
+六	lu4	1200
+共	gong3	1200
+其	ji4	1200
+削	xue4	1200
+剖	pou3	1200
+勘	kan4	1200
+勞	lao4	1200
+北	bei4	1200
+卷	quan2	1200
+原	yuan4	1200
+參	cen1	1200
+反	fan4	1200
+句	gou4	1200
+可	ke4	1200
+同	tong4	1200
+含	han4	1200
+吹	chui4	1200
+吾	yu2	1200
+呆	ai2	1200
+告	gu4	1200
+呵	o1	1200
+員	yun2	1200
+員	yun4	1200
+喝	ye4	1200
+嗟	jie4	1200
+噴	fen4	1200
+嚼	jiao4	1200
+圈	quan4	1200
+均	yun4	1200
+培	pou3	1200
+堤	ti2	1200
+塞	sei1	1200
+墳	fen4	1200
+壘	lv4	1200
+多	duo2	1200
+大	tai4	1200
+夭	yao3	1200
+夾	jia4	1200
+契	qie4	1200
+契	xie4	1200
+奧	yu4	1200
+女	nv4	1200
+始	shi4	1200
+孫	sun4	1200
+守	shou4	1200
+寫	xie4	1200
+導	dao4	1200
+尺	chi2	1200
+屠	chu2	1200
+屯	chun2	1200
+差	chai4	1200
+差	cuo1	1200
+幹	han2	1200
+度	duo4	1200
+庫	she4	1200
+庸	yong2	1200
+張	zhang4	1200
+得	dai3	1200
+思	sai1	1200
+思	si4	1200
+怯	que4	1200
+感	han4	1200
+戚	cu4	1200
+戲	hui1	1200
+扎	zha3	1200
+把	bai3	1200
+抓	chua3	1200
+抵	zhi3	1200
+押	ya2	1200
+拍	pa1	1200
+拍	po4	1200
+拗	ao3	1200
+拗	yu4	1200
+招	shao2	1200
+拾	she4	1200
+挨	ai2	1200
+捕	bu4	1200
+提	shi2	1200
+揭	qi4	1200
+搶	chuang3	1200
+摸	mao1	1200
+撈	lao2	1200
+撞	chuang2	1200
+撮	cuo4	1200
+撮	zui4	1200
+撮	zuo2	1200
+攘	rang2	1200
+敦	dui4	1200
+敦	dun4	1200
+數	cu4	1200
+數	su4	1200
+文	wen4	1200
+斜	ye2	1200
+施	yi2	1200
+施	yi4	1200
+昔	cuo4	1200
+景	ying3	1200
+暖	xuan1	1200
+暴	pu4	1200
+曜	yue4	1200
+更	jing1	1200
+曼	wan4	1200
+會	hui3	1200
+有	you4	1200
+朱	shu2	1200
+枕	zhen4	1200
+柄	bing4	1200
+棲	xi1	1200
+榜	beng4	1200
+槍	cheng1	1200
+樂	lao4	1200
+樂	yao4	1200
+標	piao3	1200
+歐	ou3	1200
+歸	kui4	1200
+歹	e4	1200
+殺	sha4	1200
+殺	shai4	1200
+殼	que4	1200
+比	pi2	1200
+汙	wa1	1200
+汙	wu4	1200
+汙	yu1	1200
+汙	yu2	1200
+沸	fu2	1200
+治	chi2	1200
+泊	po4	1200
+法	fa2	1200
+泛	feng3	1200
+波	po1	1200
+洗	xian3	1200
+洞	tong2	1200
+洽	xia2	1200
+涎	yan4	1200
+涼	liang4	1200
+混	hun3	1200
+混	kun1	1200
+淹	yan4	1200
+渣	zha3	1200
+渴	he2	1200
+渴	jie2	1200
+渾	hun4	1200
+溜	liu4	1200
+漆	qu4	1200
+焚	fen4	1200
+熙	yi2	1200
+燥	sao4	1200
+獃	ai2	1200
+獲	huai2	1200
+率	shuo4	1200
+王	yu4	1200
+玩	wan4	1200
+瓦	wa4	1200
+甚	shen2	1200
+甲	jia4	1200
+當	dang3	1200
+疏	shu4	1200
+疏	su1	1200
+痴	chi2	1200
+盟	meng4	1200
+矜	qin2	1200
+知	zhi4	1200
+研	yan4	1200
+稟	lin3	1200
+穢	wei4	1200
+簪	zen1	1200
+粥	zhu4	1200
+糾	jiu3	1200
+索	suo2	1200
+累	lei2	1200
+緝	qi4	1200
+緣	yuan4	1200
+縣	xuan2	1200
+縱	zong3	1200
+繃	beng4	1200
+繳	zhuo2	1200
+署	shu4	1200
+罷	pi2	1200
+耀	yue4	1200
+耕	jing1	1200
+聘	ping4	1200
+聞	wen4	1200
+肉	ru4	1200
+脊	ji2	1200
+脫	tui4	1200
+膏	gao4	1200
+膜	mo4	1200
+臨	lin4	1200
+艾	yi4	1200
+苑	yuan2	1200
+苛	he2	1200
+茂	mou4	1200
+莫	mu4	1200
+菸	yu2	1200
+落	lao4	1200
+著	zhao1	1200
+蓋	he2	1200
+蔽	fu2	1200
+蕉	qiao2	1200
+蛇	yi2	1200
+蛾	yi3	1200
+行	hang4	1200
+術	sui4	1200
+被	pi1	1200
+裳	shang1	1200
+言	yin2	1200
+說	yue4	1200
+請	qing2	1200
+謎	mi4	1200
+謙	qian4	1200
+賓	bin4	1200
+賜	si4	1200
+賢	xian4	1200
+趣	cu4	1200
+趨	cu4	1200
+跑	pao2	1200
+軸	zhou4	1200
+軸	zhu2	1200
+較	jue2	1200
+辱	ru4	1200
+迎	ying4	1200
+造	cao4	1200
+逼	bi4	1200
+遍	pian4	1200
+達	ta4	1200
+遮	zhe3	1200
+遺	wei4	1200
+還	xuan2	1200
+那	nei3	1200
+那	nuo2	1200
+邪	xu2	1200
+邪	ye2	1200
+邪	yu2	1200
+鄉	xiang4	1200
+鄙	bi4	1200
+釘	ding4	1200
+鈔	chao4	1200
+鉛	yan2	1200
+鋼	gang4	1200
+鎗	cheng1	1200
+鑽	zuan3	1200
+長	zhang4	1200
+闖	chuang4	1200
+阿	a4	1200
+陰	yin4	1200
+陶	yao2	1200
+雙	shuang4	1200
+雨	yu4	1200
+雪	xue4	1200
+霸	po4	1200
+非	fei3	1200
+革	ji2	1200
+音	yin4	1200
+額	e4	1200
+風	feng4	1200
+食	yi4	1200
+飲	yin4	1200
+養	yang4	1200
+骨	gu2	1200
+魄	tuo4	1200
+鶴	hao2	1200
+鹽	yan4	1200
+黑	hei3	1200
+齊	zhai1	1200
+齊	zi1	1200
+龜	jun1	1200
+龜	qiu1	1200
+乂	ai4	1000
+仡	qi4	1000
+份	bin1	1000
+佔	zhan1	1000
+佗	ta1	1000
+余	xu2	1000
+俇	wang3	1000
+俔	qian4	1000
+俞	shu1	1000
+俟	qi2	1000
+俱	ju1	1000
+俾	bei1	1000
+倏	shu4	1000
+倬	zhuo2	1000
+傖	cheng2	1000
+儃	tan3	1000
+冘	you2	1000
+呫	che4	1000
+呴	hou1	1000
+呷	xia2	1000
+咄	duo4	1000
+咳	ka3	1000
+哇	wa5	1000
+唶	ji2	1000
+唼	qie4	1000
+啅	zhuo2	1000
+喁	yu2	1000
+喏	nuo4	1000
+喲	yao1	1000
+嗛	qian1	1000
+嘿	mo4	1000
+噸	dun4	1000
+坳	ao1	1000
+埔	bu3	1000
+埤	bei1	1000
+姍	xian1	1000
+娠	zhen4	1000
+嫖	piao1	1000
+嬈	rao3	1000
+孚	fu1	1000
+孛	bo2	1000
+嶷	ni4	1000
+嶸	hong2	1000
+幪	meng3	1000
+廨	jie4	1000
+怫	bei4	1000
+惛	men4	1000
+懾	zhe2	1000
+戕	qiang2	1000
+扠	zha3	1000
+拶	za2	1000
+挲	sha5	1000
+捋	le4	1000
+掬	ju2	1000
+揄	yao2	1000
+揆	kui3	1000
+搐	chou1	1000
+搨	ta1	1000
+撏	xun2	1000
+撬	qiao1	1000
+擗	pi4	1000
+擿	ti4	1000
+斁	du4	1000
+斐	fei1	1000
+斡	guan3	1000
+杠	gang1	1000
+杷	ba5	1000
+棹	zhao4	1000
+樗	shu1	1000
+橈	nao2	1000
+檳	bin1	1000
+歙	xi4	1000
+氰	qing1	1000
+氾	fan2	1000
+沆	hang2	1000
+泙	peng1	1000
+浹	jia2	1000
+漕	zao4	1000
+澎	peng1	1000
+澠	min3	1000
+濊	huo4	1000
+濕	xi2	1000
+濞	pi4	1000
+瀁	yang3	1000
+瀰	mi3	1000
+煦	xu3	1000
+熄	xi2	1000
+熅	yun2	1000
+燉	dun1	1000
+燠	ao4	1000
+爚	yao4	1000
+爻	xiao2	1000
+犴	han4	1000
+猒	yan4	1000
+猗	e3	1000
+玢	bin1	1000
+瑁	mei4	1000
+町	ding1	1000
+畝	mou3	1000
+瘩	da5	1000
+眙	chi4	1000
+睪	gao1	1000
+瞑	mian2	1000
+硼	peng1	1000
+穫	hu4	1000
+穰	rang3	1000
+窶	lou2	1000
+粳	geng1	1000
+粽	zhong4	1000
+糅	rou3	1000
+紬	chou1	1000
+縰	shi3	1000
+罘	fou2	1000
+翛	xiao1	1000
+翮	ge2	1000
+肪	fang1	1000
+肴	xiao2	1000
+胺	an1	1000
+腋	yi4	1000
+菟	tu2	1000
+萁	ji1	1000
+萆	bei1	1000
+蓁	qin2	1000
+蕈	xin4	1000
+薇	wei2	1000
+薢	jie1	1000
+藷	zhu1	1000
+蘗	bo4	1000
+蚵	ke1	1000
+蛆	ju1	1000
+蜚	fei1	1000
+蟀	shuo4	1000
+褶	die2	1000
+覲	jin3	1000
+訢	xi1	1000
+訥	na4	1000
+諍	zheng1	1000
+諕	xia4	1000
+謅	zou1	1000
+谿	qi1	1000
+趵	bo1	1000
+踔	zhuo2	1000
+踝	hua4	1000
+踱	duo4	1000
+蹟	ji1	1000
+遛	liu2	1000
+邋	la2	1000
+邳	pei2	1000
+鈀	ba1	1000
+鈷	gu1	1000
+鈸	ba2	1000
+鐐	liao2	1000
+鐙	deng1	1000
+閬	lang3	1000
+闞	kan3	1000
+隄	ti2	1000
+雹	bo2	1000
+韁	gang1	1000
+餚	xiao2	1000
+餳	tang2	1000
+駘	dai4	1000
+騫	jian3	1000
+鬻	zhu4	1000
+鰓	xi3	1000
+鴃	ju2	1000
+黮	tan3	1000
+一扠	yi1 zha3	600
+一溜	yi1 liu4	600
+一著	yi1 zhao1	600
+丁丁	zheng1 zheng1	600
+七夕	qi1 xi4	600
+万俟	mo4 qi2	600
+三復	san4 fu4	600
+三思	san4 si1	600
+三樂	san1 yao4	600
+三藩	san1 fan2	600
+上浣	shang4 huan3	600
+上疏	shang4 shu4	600
+上知	shang4 zhi4	600
+下浣	xia4 huan3	600
+下頦	xia4 hai2	600
+不殺	bu4 shai4	600
+不究	bu4 jiu4	600
+不繆	bu4 miu4	600
+不辱	bu4 ru4	600
+且月	ju1 yue4	600
+丘壑	qiu1 huo4	600
+中浣	zhong1 wan3	600
+丰茸	feng1 rong3	600
+主播	zhu3 bo4	600
+乖迕	guai1 wu4	600
+乘危	cheng2 wei2	600
+九華	jiu3 hua1	600
+乞養	qi3 yang4	600
+乣軍	diu1 jun1	600
+乾噦	gan1 yue1	600
+乾落	gan1 lao4	600
+了鳥	liao3 diao3	600
+事蹟	shi4 ji1	600
+二伯	er4 ba4	600
+于嗟	xu1 jie1	600
+于思	yu2 sai1	600
+五伯	wu3 ba4	600
+五百	wu3 bo2	600
+井幹	jing3 han2	600
+井榦	jing3 han2	600
+交綏	jiao1 sui1	600
+亮陰	liang2 an1	600
+今夕	jin1 xi4	600
+今昔	jin1 xi2	600
+令姊	ling4 jie3	600
+仲父	zhong4 fu3	600
+仿諷	fang3 feng4	600
+伊昔	yi1 xi2	600
+伍員	wu3 yun2	600
+伏勝	fu2 sheng1	600
+伏雌	fu2 ci1	600
+伐交	fa1 jiao1	600
+伐兵	fa1 bing1	600
+伐冰	fa1 bing1	600
+伐善	fa1 shan4	600
+伐喪	fa1 sang1	600
+伐性	fa1 xing4	600
+伐柯	fa1 ke1	600
+伐檀	fa1 tan2	600
+伐生	fa1 sheng1	600
+伐薪	fa1 xin1	600
+伐藝	fa1 yi4	600
+伐謀	fa1 mou2	600
+休屠	xiu3 chu2	600
+休暇	xiu1 xia4	600
+伯圖	ba4 tu2	600
+伯子	bai3 zi5	600
+伯業	ba4 ye4	600
+伸剖	shen1 pou3	600
+伽伽	qie2 qie2	600
+伽藍	qie2 lan2	600
+佃作	tian2 zuo4	600
+佇眙	zhu4 chi4	600
+低徊	di1 hui2	600
+住紮	zhu4 zha2	600
+佔畢	zhan1 bi4	600
+余余	xu2 xu2	600
+佛肸	bi4 xi4	600
+佛貍	bi4 li2	600
+作伐	zuo4 fa1	600
+作偽	zuo4 wei4	600
+作揖	zuo1 yi1	600
+作料	zuo2 liao4	600
+作死	zuo1 si3	600
+作畦	zuo4 xi1	600
+作踐	zuo2 jian4	600
+作酸	zuo1 suan1	600
+佶倬	ji2 zhuo2	600
+佻佻	tiao2 tiao2	600
+侵削	qin1 xue4	600
+俇俇	wang3 wang3	600
+俇攘	wang3 rang3	600
+俏倬	qiao4 zhuo2	600
+俔天	qian4 tian1	600
+俛仰	fu3 yang3	600
+俛首	fu3 shou3	600
+俞兒	shu1 er2	600
+俠侍	jia2 shi4	600
+俠拜	jia2 bai4	600
+俳倡	pai2 chang1	600
+俾乂	bi4 yi4	600
+俾倪	bi4 ni4	600
+倏然	shu4 ran2	600
+倏爾	shu4 er3	600
+倏瞬	shu4 shun4	600
+倒嚼	dao3 jiao4	600
+倒景	dao4 ying3	600
+倔巴	jue4 ba5	600
+倡女	chang1 nv3	600
+倡揚	chang1 yang2	600
+倬峭	zhuo2 qiao4	600
+倬立	zhuo2 li4	600
+倬詭	zhuo2 gui3	600
+倭遲	wei1 chi2	600
+做甚	zuo4 shen2	600
+停潦	ting2 lao4	600
+偪陽	fu2 yang2	600
+偵緝	zhen1 qi4	600
+偽國	wei4 guo2	600
+偽書	wei4 shu1	600
+偽本	wei4 ben3	600
+偽經	wei4 jing1	600
+偽藥	wei4 yao4	600
+偽證	wei4 zheng4	600
+偽足	wei4 zu2	600
+傅說	fu4 yue4	600
+傍人	pang2 ren2	600
+傍今	bang1 jin1	600
+傍偟	pang2 huang2	600
+傍午	bang1 wu3	600
+傍妻	pang2 qi1	600
+傍尊	pang2 zun1	600
+傍排	pang2 pai2	600
+傍牌	pang2 pai2	600
+傍生	pang2 sheng1	600
+傍薄	pang2 bo2	600
+傍觀	pang2 guan1	600
+傍通	pang2 tong1	600
+傍邊	pang2 bian1	600
+傖儜	cang1 neng2	600
+傖父	cang1 fu3	600
+傭作	yong1 zuo1	600
+傳諷	chuan2 feng4	600
+僧伽	seng1 qie2	600
+僬僥	jiao1 yao2	600
+儃佪	chan2 hui2	600
+儃儃	tan3 tan3	600
+償責	chang2 zhai4	600
+優洽	you1 xia2	600
+先後	xian4 hou4	600
+先零	xian1 lian2	600
+光宅	guang1 zhe4	600
+克汗	ke4 han2	600
+兒寬	ni2 kuan1	600
+兜籠	dou1 long3	600
+入覲	ru4 jin3	600
+內姊	nei4 jie3	600
+內膜	nei4 mo4	600
+公勺	gong1 shuo4	600
+公噸	gong1 dun4	600
+六柄	liu4 bing4	600
+共工	gong1 gong1	600
+兼署	jian1 shu4	600
+冒頓	mo4 du2	600
+冗長	rong3 zhang4	600
+冘豫	you2 yu4	600
+冥寂	ming2 ji2	600
+冰壑	bing1 huo4	600
+冰蘗	bing1 bo4	600
+冶父	ye3 fu3	600
+凸岸	tu2 an4	600
+凸版	tu2 ban3	600
+出蟄	chu1 zhi2	600
+分剖	fen1 pou3	600
+分藩	fen1 fan2	600
+判押	pan4 ya2	600
+刮削	gua1 xue4	600
+刻削	ke4 xue4	600
+削地	xue4 di4	600
+削奪	xue4 duo2	600
+削平	xue4 ping2	600
+削成	xue4 cheng2	600
+削牘	xue4 du2	600
+削球	xue4 qiu2	600
+削職	xue4 zhi2	600
+削肩	xue4 jian1	600
+削色	xue4 se4	600
+削蔥	xue4 cong1	600
+削跡	xue4 ji1	600
+削髮	xue4 fa3	600
+剖分	pou3 fen1	600
+剖剮	pou3 gua3	600
+剖割	pou3 ge1	600
+剖心	pou3 xin1	600
+剖符	pou3 fu2	600
+剖腹	pou3 fu4	600
+剖豁	pou3 huo4	600
+剖路	pou3 lu4	600
+剖開	pou3 kai1	600
+剗削	chan3 xue4	600
+剪伐	jian3 fa1	600
+副署	fu4 shu4	600
+剸行	zhuan1 xing2	600
+剽剝	piao4 bo1	600
+剽劫	piao4 jie2	600
+剽姚	piao4 yao2	600
+剽掠	piao4 lve4	600
+剽疾	piao4 ji2	600
+剽襲	piao4 xi2	600
+剽賊	piao4 zei2	600
+剽輕	piao4 qing1	600
+剽首	piao4 shou3	600
+劣怯	lie4 que4	600
+勝任	sheng1 ren4	600
+勝衣	sheng1 yi1	600
+勞來	lao4 lai2	600
+勞師	lao4 shi1	600
+勞怯	lao2 que4	600
+勞民	lao4 min2	600
+勞苦	lao4 ku3	600
+勞農	lao4 nong2	600
+包膜	bao1 mo4	600
+匙鑰	shi5 yao4	600
+匽廁	yan3 ci4	600
+半會	ban4 hui3	600
+半菽	ban4 shu2	600
+卓躒	zhuo2 luo4	600
+南無	na2 mo2	600
+卜宅	bu3 zhe4	600
+卜度	bu3 duo4	600
+卜築	bu3 zhu2	600
+卡繆	ka3 miu4	600
+危亡	wei2 wang2	600
+危屋	wei2 wu1	600
+危惙	wei2 chuo4	600
+危房	wei2 fang2	600
+危檣	wei2 qiang2	600
+危竿	wei2 gan1	600
+危篤	wei2 du3	600
+危行	wei2 xing4	600
+危言	wei2 yan2	600
+危邦	wei2 bang1	600
+危難	wei2 nan4	600
+卷卷	quan2 quan2	600
+卷婁	quan2 lou2	600
+卷阿	quan2 e1	600
+卷髮	quan2 fa3	600
+厭厭	yan1 yan1	600
+厭飫	yan1 yu4	600
+參度	can1 duo4	600
+參綜	can1 zong4	600
+參錯	cen1 cuo4	600
+反反	fan4 fan4	600
+反景	fan3 ying3	600
+反樸	fan3 pu2	600
+反諷	fan3 feng4	600
+受縛	shou4 fu2	600
+叟兵	sou1 bing1	600
+叟叟	sou1 sou1	600
+叢箐	cong2 jing1	600
+口伐	kou3 fa1	600
+口拙	kou3 zhuo2	600
+古拙	gu3 zhuo2	600
+古昔	gu3 xi2	600
+古樸	gu3 pu2	600
+古蹟	gu3 ji1	600
+只甚	zhi3 shen2	600
+叫聒	jiao4 gua1	600
+可敦	ke4 dun1	600
+可汗	ke4 han2	600
+合刻	he2 ke1	600
+吉羊	ji2 xiang2	600
+吊伐	diao4 fa1	600
+名聞	ming2 wen4	600
+名蹟	ming2 ji1	600
+吐蕃	tu3 fan1	600
+吡吡	bi4 bi4	600
+吾吾	yu2 yu2	600
+呀呷	xia1 xia2	600
+呀豁	xia1 huo4	600
+告朔	gu4 shuo4	600
+周內	zhou1 na4	600
+周浹	zhou1 jia2	600
+呫呫	che4 che4	600
+呫嚅	che4 ru2	600
+呫囁	che4 zhe2	600
+呱呱	wa1 wa1	600
+呲牙	ci1 ya2	600
+呴呴	xu3 xu3	600
+呴喻	xu3 yu2	600
+咄咄	duo4 duo4	600
+咄唶	duo4 jie4	600
+咄嗟	duo4 jie4	600
+和囉	he2 luo2	600
+咎繇	gao1 yao2	600
+咎陶	gao1 yao2	600
+咕嚷	gu1 rang1	600
+咧咧	lie2 lie5	600
+咬咬	jiao1 jiao1	600
+咳痰	ka3 tan2	600
+咳血	ka3 xie3	600
+咿喔	yi1 wo4	600
+哀恫	ai1 tong1	600
+品度	pin3 duo4	600
+哆張	che3 zhang1	600
+哈喇	ka1 la5	600
+哈囉	ha1 luo2	600
+哎喲	ai1 yao1	600
+哏哏	hen1 hen1	600
+哏毒	hen1 du2	600
+哤聒	mang2 gua1	600
+哪吒	nuo2 zha4	600
+哭臨	ku1 lin4	600
+哮吼	xiao4 hou3	600
+哮闞	xiao1 han3	600
+哱囉	po4 luo2	600
+哱息	po4 xi2	600
+唁勞	yan4 lao4	600
+唧唧	ji2 ji2	600
+唧嗾	ji2 sou3	600
+唧嘖	ji2 ze2	600
+唼佞	qie4 ning4	600
+唼唼	sha4 sha4	600
+唼喋	sha4 zha2	600
+唼氣	sha4 qi4	600
+唼眼	sha4 yan3	600
+唼血	sha4 xue4	600
+啁哳	zhou1 zha2	600
+啅噪	zhuo2 zao4	600
+啊呀	a1 ya1	600
+問遺	wen4 wei4	600
+啑喋	sha4 zha2	600
+啜茗	chuo4 ming3	600
+啞啞	e4 e4	600
+啞然	e4 ran2	600
+啟白	qi3 bo2	600
+啟蟄	qi3 zhi2	600
+啾唧	jiu1 ji2	600
+喀喀	ke4 ke4	600
+喀血	ke4 xie3	600
+喁喁	yu2 yu2	600
+喋呷	die2 xia2	600
+喎斜	kuai1 xie2	600
+喏喏	nuo4 nuo4	600
+喔呀	o1 ya1	600
+喔咿	wo4 yi1	600
+喔喔	wo4 wo4	600
+喜洽	xi3 xia2	600
+喝囉	he4 luo2	600
+喝掇	he4 duo2	600
+喬志	jiao1 zhi4	600
+喬怯	jiao1 qie4	600
+喬怯	qiao2 que4	600
+單騎	dan1 ji4	600
+喳喳	zha1 zha1	600
+嗑嗑	he2 he2	600
+嗛嗛	qian3 qian3	600
+嗛志	qian1 zhi4	600
+嗟呀	jie1 ya1	600
+嗼寂	mo4 ji2	600
+嘈聒	cao2 gua1	600
+嘎叭	ga1 ba1	600
+嘎嘎	ga1 ga1	600
+嘔咐	xu1 fu4	600
+嘔唲	ou1 er2	600
+嘔啞	ou1 ya1	600
+嘔喻	xu1 yu4	600
+嘔嘔	xu1 xu1	600
+嘔氣	ou4 qi4	600
+嘔笑	ou1 xiao4	600
+嘔鴉	ou1 ya1	600
+嘟囔	du1 nang5	600
+嘲哳	chao2 zha2	600
+嘶喝	si1 ye4	600
+嘿然	mo4 ran2	600
+嘿記	mo4 ji4	600
+噍殺	jiao1 shai4	600
+噏呷	xi1 xia2	600
+噢咻	yu3 xu3	600
+噢咿	yu3 yi1	600
+噪聒	zao4 gua1	600
+噯呀	ai4 ya1	600
+噯喲	ai4 yao1	600
+噶倫	ge2 lun2	600
+嚄唶	huo4 ze4	600
+嚇詐	he4 zha4	600
+嚜嚜	mo4 mo4	600
+囀喉	zhuan3 hou2	600
+四藩	si4 fan2	600
+囮子	you2 zi5	600
+圃畦	pu3 xi1	600
+圓作	yuan2 zuo1	600
+圓寂	yuan2 ji2	600
+圖度	tu2 duo4	600
+土作	tu3 zuo1	600
+土墼	tu3 ji2	600
+在昔	zai4 xi2	600
+圩堤	yu2 ti2	600
+坯料	pei1 liao4	600
+坯體	pei1 ti3	600
+坳堂	ao1 tang2	600
+坳塘	ao1 tang2	600
+坼副	che4 pi4	600
+埤堄	bi4 ni2	600
+埤堄	pi4 ni2	600
+埤溼	bi4 shi1	600
+執伐	zhi2 fa1	600
+培塿	pou3 lou3	600
+堀堁	ku1 ke3	600
+堤封	ti2 feng1	600
+堤岸	ti2 an4	600
+堤防	ti2 fang2	600
+塗潦	tu2 lao4	600
+塘坳	tang2 ao1	600
+墨杘	mo4 chi1	600
+壑谷	huo4 gu3	600
+壝埒	wei3 le4	600
+壤父	rang3 fu3	600
+夏楚	jia3 chu3	600
+夏畦	xia4 xi1	600
+夕惕	xi4 ti4	600
+夕拜	xi4 bai4	600
+夕日	xi4 ri4	600
+夕曛	xi4 xun1	600
+夕月	xi4 yue4	600
+夕煙	xi4 yan1	600
+外膜	wai4 mo4	600
+外藩	wai4 fan2	600
+大壑	da4 huo4	600
+大姊	da4 jie3	600
+大學	tai4 xue2	600
+大宛	da4 yuan1	600
+大家	da4 gu1	600
+大廟	tai4 miao4	600
+夭亡	yao3 wang2	600
+夭昏	yao3 hun1	600
+夭札	yao3 zha2	600
+夭枉	yao3 wang3	600
+夭殂	yao3 cu2	600
+夭殞	yao3 yun3	600
+夭逝	yao3 shi4	600
+夭遏	yao3 e4	600
+夭閼	yao3 e4	600
+夾生	jia4 sheng5	600
+奇蹟	qi2 ji1	600
+奉被	feng4 pi1	600
+奏削	zou4 xue4	600
+契闊	qie4 kuo4	600
+契需	qie4 xu1	600
+奓沙	zha1 sha5	600
+奧渫	yu4 xie4	600
+女巫	nv3 wu2	600
+女紅	nv3 gong1	600
+奶昔	nai3 xi2	600
+好玩	hao4 wan4	600
+妃匹	pei4 pi3	600
+妍倡	yan2 chang1	600
+妝誣	zhuang1 wu2	600
+姑洗	gu1 xian3	600
+委蛇	wei1 yi2	600
+姣媚	jiao3 mei4	600
+姣麗	jiao3 li4	600
+娥姣	e2 jiao3	600
+娭光	xi1 guang1	600
+婉孌	wan3 lvan3	600
+婢妮	bi4 ni2	600
+婼羌	ruo4 qiang1	600
+媕婀	yan3 e1	600
+嫖姚	piao1 yao2	600
+嬈嬈	yao3 yao3	600
+嬈惱	rao3 nao3	600
+嬌怯	jiao1 que4	600
+嬛嬛	qiong2 qiong2	600
+存勞	cun2 lao4	600
+孚乳	fu1 ru3	600
+孛婁	bo2 lou2	600
+孛孛	bo2 bo2	600
+孛相	bo2 xiang4	600
+孛籃	bo2 lan2	600
+孛羅	bo2 luo2	600
+孛老	bo2 lao3	600
+孛蘭	bo2 lan2	600
+孝養	xiao4 yang4	600
+孢膜	bao1 mo4	600
+孤危	gu1 wei2	600
+孳尾	zi4 wei3	600
+學究	xue2 jiu4	600
+它們	tuo1 men5	600
+它囂	tuo1 xiao1	600
+安宅	an1 zhe4	600
+宏碩	hong2 shi2	600
+宓妃	fu2 fei1	600
+宓戲	fu2 xi4	600
+宓羲	fu2 xi1	600
+宗藩	zong1 fan2	600
+宣勞	xuan1 lao4	600
+宣父	xuan1 fu3	600
+宿夕	su4 xi4	600
+宿昔	su4 xi2	600
+宿痾	su4 e1	600
+寂寂	ji2 ji2	600
+寂歷	ji2 li4	600
+寂滅	ji2 mie4	600
+寒燠	han2 ao4	600
+寒顫	han2 zhan4	600
+寧馨	ning2 xing1	600
+審度	shen3 duo4	600
+寮寀	liao2 cai3	600
+寵綏	chong3 sui1	600
+寶玩	bao3 wan4	600
+將傍	jiang1 bang1	600
+尋究	xun2 jiu4	600
+尋錢	xin2 qian2	600
+導播	dao3 bo4	600
+小弁	xiao3 pan2	600
+小築	xiao3 zhu2	600
+小紅	xiao3 gong1	600
+少差	shao3 chai4	600
+尨茸	meng2 rong2	600
+尼父	ni2 fu3	600
+屏藩	ping2 fan2	600
+展播	zhan3 bo4	600
+山凹	shan1 wa1	600
+山坳	shan1 ao1	600
+山濤	shan1 tao2	600
+山砠	shan1 ju1	600
+屴崱	li4 ze4	600
+岐嶷	qi2 ni4	600
+崔巍	cui1 wei2	600
+崩阤	beng1 zhi4	600
+崱屴	ze4 li4	600
+嶷岌	ni4 ji2	600
+嶷嶷	ni4 ni4	600
+嶷然	ni4 ran2	600
+巃嵷	long2 zong1	600
+巍巍	wei2 wei2	600
+巍科	wei2 ke1	600
+巢父	chao2 fu3	600
+工拙	gong1 zhuo2	600
+巧夕	qiao3 xi4	600
+巧拙	qiao3 zhuo2	600
+巨壑	ju4 huo4	600
+巴菽	ba1 shu2	600
+布署	bu4 shu4	600
+布褐	bu4 he2	600
+幪幪	meng3 meng3	600
+平章	pian2 zhang1	600
+平釘	ping2 ding4	600
+幸倡	xing4 chang1	600
+幽寂	you1 ji2	600
+幽殺	you1 shai4	600
+庇陰	bi4 yin4	600
+庉庉	tun2 tun2	600
+府宅	fu3 zhe4	600
+度量	duo4 liang2	600
+庪縣	gui3 xuan2	600
+庫狄	she4 di2	600
+庭燎	ting2 liao4	600
+廁神	ci4 shen2	600
+廁身	ci4 shen1	600
+廉白	lian2 bo2	600
+廞塞	qin1 se4	600
+廣緝	guang3 qi4	600
+延釐	yan2 xi1	600
+廷諍	ting2 zheng1	600
+廷辱	ting2 ru4	600
+建白	jian4 bo2	600
+弄濤	nong4 tao2	600
+弭棹	mi3 zhao4	600
+張脈	zhang4 mai4	600
+張說	zhang1 yue4	600
+張飲	zhang4 yin3	600
+彉騎	kuo4 ji4	600
+彴約	bo2 yue1	600
+徇務	xun2 wu4	600
+徇情	xun2 qing2	600
+徇通	xun2 tong1	600
+徒杠	tu2 gang1	600
+從約	zong1 yue1	600
+從衡	zong1 heng2	600
+徼亂	jiao1 luan4	600
+徼幸	jiao1 xing4	600
+徼福	yao1 fu2	600
+心怯	xin1 que4	600
+忍辱	ren3 ru4	600
+忘八	wang2 ba5	600
+怔怔	leng4 leng4	600
+怗懘	zhan1 chi4	600
+思齊	si1 zhai1	600
+怠玩	dai4 wan4	600
+急聒	ji2 gua1	600
+怨艾	yuan4 yi4	600
+怫異	bei4 yi4	600
+怯上	que4 shang4	600
+怯床	que4 chuang2	600
+怯怯	que4 que4	600
+怯死	que4 si3	600
+怯症	que4 zheng4	600
+怯禮	que4 li3	600
+怯話	que4 hua4	600
+恣睢	ci1 sui1	600
+恩賜	en1 si4	600
+恫瘝	tong1 guan1	600
+悖繆	bei4 miu4	600
+悵惋	chang4 wan4	600
+悾憁	kong3 zong3	600
+情偽	qing2 wei4	600
+惆惋	chou2 wan4	600
+惋傷	wan4 shang1	600
+惋嘆	wan4 tan4	600
+惋愕	wan4 e4	600
+惋愴	wan4 chuang4	600
+惏悷	lin2 li4	600
+惛懵	hun1 meng2	600
+惠綏	hui4 sui1	600
+惱聒	nao3 gua1	600
+想度	xiang3 duo4	600
+惺忪	xing1 song1	600
+愆痾	qian1 e1	600
+意度	yi4 duo4	600
+愓愓	shang1 shang1	600
+愕眙	e4 chi4	600
+愚懵	yu2 meng2	600
+愣怔	leng4 leng4	600
+慧寂	hui4 ji2	600
+慶父	qing4 fu3	600
+憁恫	zong3 dong4	600
+憤惋	fen4 wan4	600
+懵懵	meng2 meng2	600
+懵撒	meng2 sa1	600
+懵然	meng2 ran2	600
+懵藥	meng2 yao4	600
+懵騰	meng2 teng2	600
+懸溜	xuan2 liu4	600
+懼怯	ju4 que4	600
+懾息	zhe2 xi2	600
+懾慴	zhe2 zhe2	600
+懿濞	yi4 pi4	600
+戕害	qiang2 hai4	600
+戕敗	qiang2 bai4	600
+戕賊	qiang2 ze2	600
+戢景	ji2 ying3	600
+戧戧	qiang4 qiang4	600
+戧柱	qiang4 zhu4	600
+戧金	qiang4 jin1	600
+戲下	hui1 xia4	600
+戲戟	hui1 ji3	600
+扃扃	jiong3 jiong3	600
+手作	shou3 zuo1	600
+手癬	shou3 xian3	600
+扎住	zha3 zhu4	600
+扎縛	zha2 fu2	600
+打渾	da3 hun4	600
+打顫	da3 zhan4	600
+扯撮	che3 cuo4	600
+扯曳	che3 yi4	600
+扶危	fu2 wei2	600
+批削	pi1 xue4	600
+抄掇	chao1 duo2	600
+抄撮	chao1 cuo4	600
+抉擿	jue2 ti4	600
+抗疏	kang4 shu4	600
+折辱	zhe2 ru4	600
+披哆	pi1 che3	600
+披玩	pi1 wan4	600
+抬頦	tai2 hai2	600
+抱樸	bao4 pu2	600
+押字	ya2 zi4	600
+押尾	ya2 wei3	600
+押榜	ya2 bang3	600
+押櫃	ya2 gui4	600
+拂士	bi4 shi4	600
+拈折	dian1 zhe2	600
+拈掇	dian1 duo2	600
+拈掇	nian2 duo2	600
+拌折	pan4 zhe2	600
+拗怒	yu4 nu4	600
+拗花	ao3 hua1	600
+拘攣	ju1 lvan2	600
+拙內	zhuo2 nei4	600
+拙夫	zhuo2 fu1	600
+拙妻	zhuo2 qi1	600
+拙澀	zhuo2 se4	600
+拙物	zhuo2 wu4	600
+拙病	zhuo2 bing4	600
+拙目	zhuo2 mu4	600
+拙眼	zhuo2 yan3	600
+拙計	zhuo2 ji4	600
+拳攣	quan2 lvan2	600
+拴縛	shuan1 fu2	600
+拶滿	za2 man3	600
+拾級	she4 ji2	600
+拿捻	na2 nie1	600
+挃挃	zhi2 zhi2	600
+挓挲	zha1 sha5	600
+振振	zhen1 zhen1	600
+挼挲	nuo2 suo1	600
+挼搓	nuo2 cuo1	600
+捉顫	zhuo1 zhan4	600
+捻合	nie1 he2	600
+捻塑	nie1 su4	600
+捻舌	nie1 she2	600
+捻鼻	nie1 bi2	600
+掇坐	duo2 zuo4	600
+掇弄	duo2 nong4	600
+掇拾	duo2 shi2	600
+掇畫	duo2 hua4	600
+掇肩	duo2 jian1	600
+掇芹	duo2 qin2	600
+掇轉	duo2 zhuan3	600
+掇送	duo2 song4	600
+掇遺	duo2 yi2	600
+掇那	duo2 nuo2	600
+排危	pai2 wei2	600
+排迮	pai2 zuo4	600
+採擷	cai3 jie2	600
+採薇	cai3 wei2	600
+探湯	tan1 tang1	600
+探頭	tan1 tou2	600
+探騎	tan4 ji4	600
+掣曳	che4 yi4	600
+推究	tui1 jiu4	600
+掬弄	ju2 nong4	600
+掬水	ju2 shui3	600
+揃平	jian3 ping2	600
+揄狄	yao2 di2	600
+揆度	kui2 duo4	600
+提掇	ti2 duo2	600
+提撕	ti2 xi1	600
+提溜	di1 liu5	600
+揖揖	ji2 ji2	600
+揣度	chuai3 duo4	600
+揪撏	jiu1 xun2	600
+搊撮	chou1 cuo4	600
+搐風	chou1 feng1	600
+搕打	ke1 da3	600
+摩挲	ma1 sa5	600
+摹刻	mo2 ke1	600
+摺子	zhe3 zi5	600
+摻摻	shan1 shan1	600
+撏扯	xun2 che3	600
+撏撦	xun2 che3	600
+撒播	sa3 bo4	600
+撓北	nao2 bo4	600
+撟掇	jiao4 duo2	600
+撟舌	jiao4 she2	600
+撣人	shan4 ren2	600
+撣族	shan4 zu2	600
+撫綏	fu3 sui1	600
+播亂	bo4 luan4	600
+播出	bo4 chu1	600
+播報	bo4 bao4	600
+播州	bo4 zhou1	600
+播放	bo4 fang4	600
+播敷	bo4 fu1	600
+播映	bo4 ying4	600
+播棄	bo4 qi4	600
+播流	bo4 liu2	600
+播種	bo4 zhong3	600
+播蕩	bo4 dang4	600
+播越	bo4 yue4	600
+播送	bo4 song4	600
+播遷	bo4 qian1	600
+播音	bo4 yin1	600
+擉鱉	chu4 bie1	600
+擗掠	pi4 lve4	600
+擗摽	pi4 biao1	600
+擗踊	pi4 yong3	600
+擗轉	pi4 zhuan3	600
+擩嚌	ru4 ji4	600
+擻火	sou4 huo3	600
+擿伏	ti4 fu2	600
+攔當	lan2 dang3	600
+攘善	rang2 shan4	600
+攘場	rang2 chang2	600
+攘夷	rang2 yi2	600
+攘奪	rang2 duo2	600
+攘災	rang2 zai1	600
+攘盜	rang2 dao4	600
+攘羊	rang2 yang2	600
+攘羭	rang2 yu2	600
+攘臂	rang2 bi4	600
+攘袂	rang2 mei4	600
+攘袖	rang2 xiu4	600
+攘除	rang2 chu2	600
+攣弱	lvan2 ruo4	600
+攣攣	lvan2 lvan2	600
+攣踠	lvan2 wan3	600
+攣躄	lvan2 bi4	600
+收播	shou1 bo4	600
+收撮	shou1 cuo4	600
+收責	shou1 zhai4	600
+攸斁	you1 du4	600
+攻伐	gong1 fa1	600
+攻剽	gong1 piao4	600
+放勛	fang3 xun1	600
+放溜	fang4 liu4	600
+敕賜	chi4 si4	600
+敖敖	ao4 ao4	600
+敦槃	dui4 pan2	600
+數珠	su4 zhu5	600
+數罟	cu4 gu3	600
+文致	wen4 zhi4	600
+文過	wen4 guo4	600
+文飾	wen4 shi4	600
+料度	liao4 duo4	600
+斜谷	ye2 gu3	600
+斤斸	jin1 zhu2	600
+斥騎	chi4 ji4	600
+斧削	fu3 xue4	600
+斬伐	zhan3 fa1	600
+斲削	zhuo2 xue4	600
+方罫	fang1 hua4	600
+於菟	wu1 tu2	600
+施施	yi2 yi2	600
+施舍	shi1 she3	600
+旱潦	han4 lao4	600
+旱獺	han4 ta4	600
+昆邪	kun1 ye2	600
+明鐙	ming2 deng1	600
+昔年	xi2 nian2	600
+昔昔	xi2 xi2	600
+昔酒	xi2 jiu3	600
+昕夕	xin1 xi4	600
+春華	chun1 hua1	600
+昵藩	ni4 fan2	600
+晌午	shang3 huo5	600
+晞堁	xi1 ke3	600
+晡夕	bu1 xi4	600
+普寂	pu3 ji2	600
+普浹	pu3 jia2	600
+景差	jing3 cuo1	600
+景從	ying3 cong2	600
+暇日	xia4 ri4	600
+暇景	xia4 ying3	600
+暇豫	xia4 yu4	600
+暇逸	xia4 yi4	600
+暇食	xia4 shi2	600
+暖姝	xuan1 shu1	600
+暖暖	xuan1 xuan1	600
+暢洽	chang4 xia2	600
+暴室	pu4 shi4	600
+暴師	pu4 shi1	600
+暴恣	bao4 ci1	600
+暴揚	pu4 yang2	600
+暴桑	pu4 sang1	600
+暴白	pu4 bai2	600
+暴行	pu4 xing2	600
+暴醃	pu4 yan1	600
+暴面	pu4 mian4	600
+暴骨	pu4 gu3	600
+曛黑	xun1 he4	600
+曳曳	yi4 yi4	600
+曳步	yi4 bu4	600
+曳白	yi4 bai2	600
+曳踵	yi4 zhong3	600
+更事	jing1 shi4	600
+曾樸	zeng1 pu2	600
+會子	hui3 zi5	600
+會撮	kuai4 zui4	600
+會稽	gui4 ji1	600
+月夕	yue4 xi4	600
+月孛	yue4 bo2	600
+月氏	yue4 zhi1	600
+朔吹	shuo4 chui4	600
+朝夕	zhao1 xi4	600
+朝覲	chao2 jin3	600
+木伐	mu4 fa1	600
+木作	mu4 zuo1	600
+木刻	mu4 ke1	600
+本寂	ben3 ji2	600
+朱提	shu2 shi2	600
+朱提	zhu1 shi2	600
+杠梁	gang1 liang2	600
+杠轂	gang1 gu3	600
+杯茗	bei1 ming3	600
+松濤	song1 tao2	600
+板築	ban3 zhu2	600
+构肆	gou1 si4	600
+枇杷	pi2 pa5	600
+枉橈	wang3 nao2	600
+枕塊	zhen4 kuai4	600
+枕腕	zhen4 wan4	600
+枕藉	zhen4 jie4	600
+林壑	lin2 huo4	600
+枝指	qi2 zhi3	600
+枳椇	ji3 ju3	600
+枳首	ji3 shou3	600
+枹木	bao1 mu4	600
+枹鼓	fu2 gu3	600
+栖息	xi1 xi2	600
+栖栖	xi1 xi1	600
+栖身	xi1 shen1	600
+核膜	he2 mo4	600
+桂棹	gui4 zhao4	600
+桂父	gui4 fu3	600
+條播	tiao2 bo4	600
+梟騎	xiao1 ji4	600
+棄養	qi4 yang4	600
+棣華	di4 hua1	600
+棫樸	yu4 pu2	600
+棹歌	zhao4 ge1	600
+棹郎	zhao4 lang2	600
+椹質	zhen1 zhi4	600
+楅衡	fu2 heng2	600
+楔子	xie4 zi5	600
+楖人	jie2 ren2	600
+楚些	chu3 suo4	600
+楚辱	chu3 ru4	600
+榜人	beng4 ren2	600
+榜女	beng4 nv3	600
+榜掠	beng4 lve4	600
+榜楚	beng4 chu3	600
+榜歌	beng4 ge1	600
+榜笞	beng4 chi1	600
+榜箠	beng4 chui2	600
+榮辱	rong2 ru4	600
+槮爽	san3 shuang3	600
+樂群	yao4 qun2	600
+樗散	shu1 san3	600
+樗材	shu1 cai2	600
+樗櫟	shu1 li4	600
+樗蒲	shu1 pu2	600
+樸厚	pu2 hou4	600
+樸拙	pu2 zhuo2	600
+樸樕	pu2 su4	600
+樸父	pu2 fu4	600
+樸訥	pu2 na4	600
+樸鄙	pu2 bi3	600
+樸野	pu2 ye3	600
+樸陋	pu2 lou4	600
+樸馬	pu2 ma3	600
+樸魯	pu2 lu3	600
+樿傍	zhan3 pang2	600
+橈敗	nao2 bai4	600
+橫痃	heng2 xian2	600
+檜木	kuai4 mu4	600
+檜柏	kuai4 bo2	600
+檳城	bin1 cheng2	600
+檳榔	bin1 lang2	600
+櫓棹	lu3 zhao4	600
+欃槍	chan2 cheng1	600
+權軸	quan2 zhu2	600
+次且	zi1 ju1	600
+欺誣	qi1 wu2	600
+欽遲	qin1 zhi4	600
+歌吹	ge1 chui4	600
+歙張	xi4 zhang1	600
+歙歙	xi4 xi4	600
+歙肩	xi4 jian1	600
+歙赩	xi4 xi4	600
+歡洽	huan1 xia2	600
+步伐	bu4 fa1	600
+步砌	bu4 qie4	600
+步騎	bu4 ji4	600
+歸棹	gui1 zhao4	600
+殗殜	ye4 ye4	600
+殘賊	can2 ze2	600
+殿屎	dian4 xi1	600
+毛坯	mao2 pei1	600
+毷氉	mao4 zao4	600
+氍毹	qu2 yu2	600
+水獺	shui3 ta4	600
+永夕	yong3 xi4	600
+汐止	xi4 zhi3	600
+汙尊	wa1 zun1	600
+汙庳	wa1 bei1	600
+汙水	yu2 shui3	600
+汙膺	wa1 ying1	600
+汞齊	gong3 ji4	600
+汩徂	yu4 cu2	600
+汩流	yu4 liu2	600
+汩越	yu4 yue4	600
+汪濊	wang1 wei4	600
+汪踦	wang1 qi2	600
+汴堤	bian4 ti2	600
+決堤	jue2 ti2	600
+汽輾	qi4 nian3	600
+沏油	qu1 you2	600
+沙嗲	sha1 die1	600
+沮水	ju1 shui3	600
+沮洳	ju4 ru4	600
+沮溺	ju1 ni4	600
+沮澤	ju4 ze2	600
+沮誦	ju1 song4	600
+河堤	he2 ti2	600
+河隄	he2 ti2	600
+沸沸	fu2 fu2	600
+油煠	you2 zha2	600
+沾洽	zhan1 xia2	600
+泄沓	yi4 ta4	600
+泄泄	yi4 yi4	600
+泌瀄	mi4 jie2	600
+泙泙	peng1 peng1	600
+泙湃	peng1 pai4	600
+泛駕	feng3 jia4	600
+泜泜	chi2 chi2	600
+泥潦	ni2 lao4	600
+注疏	zhu4 shu4	600
+洗然	xian3 ran2	600
+洗馬	xian3 ma3	600
+洚洞	jiang4 tong2	600
+洞壑	dong4 huo4	600
+洩洩	yi4 yi4	600
+洪濤	hong2 tao2	600
+洸洸	huang3 huang3	600
+浣滌	huan3 di2	600
+浣熊	huan3 xiong2	600
+浣衣	huan3 yi1	600
+浣雪	huan3 xue3	600
+浪浪	lang2 lang2	600
+海凸	hai3 tu2	600
+海堤	hai3 ti2	600
+海獺	hai3 ta4	600
+浹日	jia2 ri4	600
+浹洽	jia2 xia2	600
+浹浹	jia2 jia2	600
+浹渫	jia2 xie4	600
+浹辰	jia2 chen2	600
+涎涎	yan4 yan4	600
+涒鄰	jun1 lin2	600
+涵煦	han2 xu3	600
+涿郡	zhuo2 jun4	600
+涿鹿	zhuo2 lu4	600
+淆紊	yao2 wen4	600
+淜滂	peng1 pang1	600
+淫潦	yin2 lao4	600
+混夷	kun1 yi2	600
+混混	gun3 gun3	600
+清吹	qing1 chui4	600
+減煠	jian3 zha2	600
+渣子	zha3 zi5	600
+渴澤	jie2 ze2	600
+渾元	hun4 yuan2	600
+渾名	hun4 ming2	600
+渾天	hun4 tian1	600
+渾敦	hun4 dun1	600
+渾樸	hun2 pu2	600
+渾殽	hun4 yao2	600
+渾沌	hun4 dun4	600
+渾淪	hun4 lun2	600
+渾渾	gun3 gun3	600
+渾渾	hun4 hun4	600
+渾號	hun4 hao4	600
+湛寂	zhan4 ji2	600
+溜子	liu4 zi5	600
+溜達	liu4 da5	600
+溝壑	gou1 huo4	600
+溪壑	xi1 huo4	600
+溷廁	hun4 ci4	600
+滂濞	pang1 pi4	600
+滄浪	cang1 lang2	600
+滅景	mie4 ying3	600
+滫瀡	xiu3 sui3	600
+漁父	yu2 fu3	600
+漭瀁	mang3 yang3	600
+漯河	luo4 he2	600
+漿膜	jiang1 mo4	600
+潝潝	xi4 xi4	600
+潮汐	chao2 xi4	600
+澎濞	peng1 pi4	600
+澒洞	hong4 tong2	600
+澗壑	jian4 huo4	600
+澠池	min3 chi2	600
+澶漫	chan2 man2	600
+激聒	ji1 gua1	600
+濆薄	pen1 bo2	600
+濊濊	huo4 huo4	600
+濊貊	wei4 mo4	600
+濟楚	ji3 chu3	600
+濟水	ji3 shui3	600
+濟濟	ji3 ji3	600
+瀰瀰	mi3 mi3	600
+瀾汗	lan4 han4	600
+瀾漫	lan4 man4	600
+火齊	huo3 ji4	600
+炊累	chui4 lei4	600
+炭墼	tan4 ji2	600
+炮烙	pao2 luo4	600
+焚研	fen2 yan4	600
+無他	wu2 tuo1	600
+無妨	wu2 fang1	600
+無那	wu2 nuo2	600
+焦穫	jiao1 hu4	600
+煎聒	jian1 gua1	600
+煦伏	xu3 fu2	600
+煦嫗	xu3 yu4	600
+煦沫	xu3 mo4	600
+煦煦	xu3 xu3	600
+煬灶	yang4 zao4	600
+熄燈	xi2 deng1	600
+熅火	yun2 huo3	600
+熅熅	yun2 yun2	600
+熇熇	he4 he4	600
+熏香	xun4 xiang1	600
+熒燎	ying2 liao4	600
+熙洽	xi1 xia2	600
+燈夕	deng1 xi4	600
+燉煌	dun1 huang2	600
+燎原	liao4 yuan2	600
+燎星	liao4 xing1	600
+燎朗	liao4 lang3	600
+燎燎	liao4 liao4	600
+燔燎	fan2 liao4	600
+燕勞	yan4 lao4	600
+燥子	sao4 zi5	600
+爣閬	tang3 lang3	600
+版築	ban3 zhu2	600
+犒勞	kao4 lao4	600
+犯拙	fan4 zhuo2	600
+犴圄	han4 yu3	600
+狂且	kuang2 ju1	600
+狂華	kuang2 hua1	600
+狎玩	xia2 wan4	600
+猒倦	yan4 juan4	600
+猒猒	yan4 yan4	600
+猗儺	e3 nuo2	600
+猛殺	meng3 sha4	600
+猵獺	bian1 ta4	600
+猼且	pao2 ju1	600
+猾賊	hua2 ze2	600
+獝狂	xu4 kuang2	600
+獵較	lie4 jue2	600
+獺祭	ta4 ji4	600
+獻拙	xian4 zhuo2	600
+玉粳	yu4 geng1	600
+玢岩	bin1 yan2	600
+玢璘	bin1 lin2	600
+玩世	wan4 shi4	600
+玩味	wan4 wei4	600
+玩好	wan4 hao4	600
+玩愒	wan4 kai4	600
+玩法	wan4 fa3	600
+玩物	wan4 wu4	600
+玩習	wan4 xi2	600
+玳瑁	dai4 mei4	600
+珍玩	zhen1 wan4	600
+琀玉	han4 yu4	600
+琅邪	lang2 ye2	600
+琵琶	pi2 pa5	600
+瑤華	yao2 hua1	600
+瑯琊	lang2 ye2	600
+瓓玕	lan2 gan1	600
+瓣膜	ban4 mo4	600
+瓦刀	wa4 dao1	600
+瓴甋	ling2 di2	600
+瓷刻	ci2 ke1	600
+甌窶	ou1 lou2	600
+甚人	shen2 ren2	600
+甚底	shen2 de5	600
+甚的	shen2 de5	600
+甚麼	shen2 me5	600
+甲魚	jia4 yu2	600
+甸甸	tian2 tian2	600
+町畦	ting3 xi1	600
+畚鍤	ben3 cha2	600
+畛畦	zhen3 xi1	600
+畦丁	xi1 ding1	600
+畦田	xi1 tian2	600
+畦畛	xi1 zhen3	600
+畦逕	xi1 jing4	600
+當夕	dang1 xi4	600
+當軸	dang1 zhu2	600
+當頭	dang3 tou2	600
+疏證	shu4 zheng4	600
+疏頭	shu4 tou2	600
+疥癬	jie4 xian3	600
+痀瘻	ju1 lv2	600
+痃癖	xian2 pi3	600
+病危	bing4 wei2	600
+病革	bing4 ji2	600
+痙攣	jing4 lvan2	600
+瘈瘲	qi4 zong4	600
+瘙疹	sao1 zhen3	600
+癬疥	xian3 jie4	600
+發怔	fa1 leng4	600
+發擿	fa1 ti4	600
+發顫	fa1 zhan4	600
+白堤	bai2 ti2	600
+白桵	bai2 rui3	600
+白樸	bai2 pu2	600
+白癬	bai2 xian3	600
+白薇	bai2 wei2	600
+白蘞	bai2 lian4	600
+白醭	bai2 pu2	600
+白閒	bai2 jian1	600
+皁纛	zao4 du2	600
+皋比	gao1 pi2	600
+皋陶	gao1 yao2	600
+盈掬	ying2 ju2	600
+盈縮	ying2 su4	600
+盟津	meng4 jin1	600
+盤究	pan2 jiu4	600
+盥漱	guan4 sou4	600
+直播	zhi2 bo4	600
+直裰	zhi2 duo2	600
+真偽	zhen1 wei4	600
+眼眶	yan3 kuang1	600
+睪丸	gao1 wan2	600
+瞎謅	xia1 zou1	600
+瞑眩	mian4 xuan4	600
+瞻卬	zhan1 yang3	600
+矜伐	jin1 fa1	600
+短褐	duan3 he2	600
+矯誣	jiao3 wu2	600
+矰繳	zeng1 zhuo2	600
+石濤	shi2 tao2	600
+矼牙	qiang1 ya2	600
+砉然	huo4 ran2	600
+砌末	qie4 mo4	600
+砍伐	kan3 fa1	600
+砐硪	e4 e3	600
+砢磣	ke1 chen3	600
+硼砰	peng1 peng1	600
+碎聒	sui4 gua1	600
+磅硠	pang1 lang2	600
+磅礴	pang1 bo2	600
+磅薄	pang1 bo2	600
+磈磊	kui3 lei3	600
+磨刻	mo2 ke1	600
+礧磈	lei3 kui3	600
+示寂	shi4 ji2	600
+祇是	zhi1 shi4	600
+祈父	qi2 fu3	600
+祝釐	zhu4 xi1	600
+神巫	shen2 wu2	600
+祿養	lu4 yang4	600
+禪寂	chan2 ji2	600
+禾菽	he2 shu2	600
+秋播	qiu1 bo4	600
+秦檜	qin2 kuai4	600
+稻畦	dao4 xi1	600
+穠華	nong2 hua1	600
+穰穰	rang3 rang3	600
+究問	jiu4 wen4	600
+究心	jiu4 xin1	600
+究治	jiu4 zhi4	600
+究究	jiu4 jiu4	600
+究辦	jiu4 ban4	600
+穹壤	qiong1 rang3	600
+穹天	qiong1 tian1	600
+穹廬	qiong1 lu2	600
+穹石	qiong1 shi2	600
+穹窒	qiong1 zhi4	600
+穹蒼	qiong1 cang1	600
+穹谷	qiong1 gu3	600
+穹隆	qiong1 long2	600
+穹靈	qiong1 ling2	600
+窀穸	zhun1 xi4	600
+突騎	tu2 ji4	600
+窟宅	ku1 zhe4	600
+窮究	qiong2 jiu4	600
+竟夕	jing4 xi4	600
+竹刻	zhu2 ke1	600
+笑敖	xiao4 ao4	600
+笛膜	di2 mo4	600
+笞辱	chi1 ru4	600
+筆削	bi3 xue4	600
+箭鏃	jian4 cu4	600
+築壇	zhu2 tan2	600
+築室	zhu2 shi4	600
+築磕	zhu2 ke1	600
+簷溜	yan2 liu4	600
+籌度	chou2 duo4	600
+粥粥	zhu4 zhu4	600
+粥餳	zhu4 xing2	600
+粱菽	liang2 shu2	600
+粳稻	geng1 dao4	600
+粳米	geng1 mi3	600
+糌粑	zan2 ba1	600
+約從	yue1 zong1	600
+紅女	gong1 nv3	600
+紅檜	hong2 kuai4	600
+紇繨	ge1 da5	600
+紕繆	pi1 miu4	600
+紙紮	zhi3 zha2	600
+紛糅	fen1 rou3	600
+素馨	su4 xing1	600
+紫薇	zi3 wei2	600
+紬次	chou1 ci4	600
+紬繹	chou1 yi4	600
+紮囮	zha2 e2	600
+紮寨	zha2 zhai4	600
+紮裹	zha2 guo3	600
+紮詐	zha2 zha4	600
+累墜	lei2 zhui5	600
+累紲	lei2 xie4	600
+累贅	lei2 zhui5	600
+細玩	xi4 wan4	600
+終夕	zhong1 xi4	600
+終養	zhong1 yang4	600
+組胺	zu3 an1	600
+結膜	jie2 mo4	600
+絕壑	jue2 huo4	600
+絣扒	beng1 ba1	600
+綏定	sui1 ding4	600
+綏寧	sui1 ning2	600
+綏撫	sui1 fu3	600
+綏服	sui1 fu2	600
+綏綏	sui1 sui1	600
+綏靖	sui1 jing4	600
+綜括	zong4 gua1	600
+綜核	zong4 he2	600
+綜理	zong4 li3	600
+綝纚	lin2 shi3	600
+網膜	wang3 mo4	600
+綴宅	zhui4 zhe4	600
+綸巾	guan1 jin1	600
+綽楔	chuo4 xie4	600
+緝事	qi4 shi4	600
+緝兇	qi4 xiong1	600
+緝屨	qi4 ju4	600
+緝拿	qi4 na2	600
+緝捉	qi4 zhuo1	600
+緝熙	qi4 xi1	600
+緝獲	qi4 huo4	600
+緝理	qi4 li3	600
+緝穆	qi4 mu4	600
+緝緝	qi4 qi4	600
+緝聽	qi4 ting1	600
+緝訪	qi4 fang3	600
+編削	bian1 xue4	600
+編緝	bian1 qi4	600
+緬靦	mian3 tian3	600
+緹騎	ti2 ji4	600
+縛住	fu2 zhu4	600
+縣圃	xuan2 pu3	600
+縣象	xuan2 xiang4	600
+縣賞	xuan2 shang3	600
+縣跂	xuan2 qi4	600
+縮囊	su4 nang2	600
+縮地	su4 di4	600
+縮朒	su4 nv4	600
+縮栗	su4 li4	600
+縮縮	su4 su4	600
+縮酒	su4 jiu3	600
+縮頞	su4 e4	600
+縮鼻	su4 bi2	600
+縰履	shi3 lv3	600
+縰縰	shi3 shi3	600
+縱橫	zong1 heng2	600
+縱波	zong1 bo1	600
+縱深	zong1 shen1	600
+縱縱	zong3 zong3	600
+縱臾	zong3 yong3	600
+縱谷	zong1 gu3	600
+繁欽	po2 qin1	600
+繁臺	po2 tai2	600
+繁華	fan2 hua1	600
+繃瓷	beng4 ci2	600
+繆學	miu4 xue2	600
+繆巧	miu4 qiao3	600
+織綜	zhi1 zong4	600
+纏縛	chan2 fu2	600
+署吏	shu4 li4	600
+署榜	shu4 bang3	600
+署缺	shu4 que1	600
+署辦	shu4 ban4	600
+罷勞	pi2 lao2	600
+罷弊	pi2 bi4	600
+罷敝	pi2 bi4	600
+罷散	pi2 san4	600
+罷癃	pi2 long2	600
+罷軟	pi2 ruan3	600
+羊膜	yang2 mo4	600
+美噸	mei3 dun4	600
+義疏	yi4 shu4	600
+羰基	tan4 ji1	600
+羵羊	fen2 yang2	600
+羽騎	yu3 ji4	600
+翕呷	xi4 xia2	600
+翛然	xiao1 ran2	600
+翛翛	xiao1 xiao1	600
+翻刻	fan1 ke1	600
+老拙	lao3 zhuo2	600
+老舍	lao3 she3	600
+耆碩	qi2 shi2	600
+耗斁	hao4 du4	600
+耬播	lou2 bo4	600
+耵聹	ding3 ning2	600
+耵聹	ting1 ning2	600
+耽玩	dan1 wan4	600
+聒噪	gua1 zao4	600
+聒天	gua1 tian1	600
+聒子	gua1 zi5	600
+聒擾	gua1 rao3	600
+聒氣	gua1 qi4	600
+聒絮	gua1 xu4	600
+聒耳	gua1 er3	600
+聒聒	gua1 gua1	600
+聒躁	gua1 zao4	600
+聞問	wen4 wen4	600
+聞望	wen4 wang4	600
+聞達	wen4 da2	600
+聯播	lian2 bo4	600
+聲聞	sheng1 wen4	600
+肉燥	rou4 sao4	600
+肋膜	le4 mo4	600
+肌膜	ji1 mo4	600
+肘腋	zhou3 yi4	600
+股癬	gu3 xian3	600
+肥喏	fei2 nuo4	600
+肺肺	pei4 pei4	600
+胃脘	wei4 wan3	600
+胎膜	tai1 mo4	600
+胡同	hu2 tong4	600
+胡謅	hu2 zou1	600
+胡騎	hu2 ji4	600
+胸脊	xiong1 ji2	600
+胸膜	xiong1 mo4	600
+腊毒	xi2 du2	600
+腳癬	jiao3 xian3	600
+腳鐐	jiao3 liao2	600
+腹膜	fu4 mo4	600
+膜外	mo4 wai4	600
+膜孔	mo4 kong3	600
+膴仕	wu3 shi4	600
+膴膴	wu3 wu3	600
+膻中	dan4 zhong1	600
+膽懾	dan3 zhe2	600
+臨危	lin2 wei2	600
+臨寂	lin2 ji2	600
+自度	zi4 duo4	600
+自白	zi4 bo2	600
+自縛	zi4 fu2	600
+臷國	zhi4 guo2	600
+舜華	shun4 hua1	600
+舞勺	wu3 zhuo2	600
+般若	bo1 re3	600
+艋舺	meng3 jia3	600
+色養	se4 yang4	600
+艾安	yi4 an1	600
+芭苴	ba1 ju3	600
+芴漠	hu1 mo4	600
+芻菽	chu2 shu2	600
+苑結	yu4 jie2	600
+苜蓿	mu4 su4	600
+英噸	ying1 dun4	600
+茇茇	bei4 bei4	600
+茈胡	chai2 hu2	600
+茙菽	rong2 shu2	600
+茳芏	jiang1 tu3	600
+荼壘	shu1 lv4	600
+莠言	you4 yan2	600
+莨綢	liang2 chou2	600
+莫府	mu4 fu3	600
+莫春	mu4 chun1	600
+莫景	mu4 jing3	600
+莫邪	mo4 ye2	600
+菀枯	yu4 ku1	600
+菀柳	yu4 liu3	600
+菉豆	lv4 dou4	600
+菌褶	jun4 zhe2	600
+華池	hua1 chi2	600
+華膴	hua2 wu3	600
+華萼	hua1 e4	600
+華鄂	hua1 e4	600
+菴菴	an4 an4	600
+菴藹	an4 ai3	600
+菹醢	ju1 hai3	600
+菽乳	shu2 ru3	600
+菽水	shu2 shui3	600
+菽粟	shu2 su4	600
+菽糜	shu2 mi2	600
+菽麥	shu2 mai4	600
+萆薢	bi4 xie4	600
+萐莆	sha4 fu3	600
+萬壑	wan4 huo4	600
+萹豆	bian3 dou4	600
+落地	lao4 di4	600
+落子	lao4 zi5	600
+落帳	lao4 zhang4	600
+落度	luo4 duo4	600
+葄枕	zuo4 zhen4	600
+葅醢	ju1 hai3	600
+著慌	zhao1 huang1	600
+著涼	zhao1 liang2	600
+著甚	zhuo2 shen2	600
+蒼穹	cang1 qiong1	600
+蓁椒	qin2 jiao1	600
+蓊茸	weng3 rong3	600
+蓬閬	peng2 lang3	600
+蓬顆	peng2 ke3	600
+蔂梩	lei2 li2	600
+蔽席	fu2 xi2	600
+蕃坊	fan1 fang1	600
+蕃孌	fan2 lvan3	600
+蕃帽	fan1 mao4	600
+蕃舶	fan1 bo2	600
+蕉萃	qiao2 cui4	600
+蕹菜	yong1 cai4	600
+薄怯	bo2 que4	600
+薇蕨	wei2 jue2	600
+薛濤	xue1 tao2	600
+薝蔔	zhan1 bo2	600
+薢茩	xie4 gou3	600
+薯莨	shu3 liang2	600
+藋粱	di2 liang2	600
+藩司	fan2 si1	600
+藩國	fan2 guo2	600
+藩屏	fan2 ping2	600
+藩屬	fan2 shu3	600
+藩府	fan2 fu3	600
+藩庫	fan2 ku4	600
+藩服	fan2 fu2	600
+藩溷	fan2 hun4	600
+藩籬	fan2 li2	600
+藩臺	fan2 tai2	600
+藩輔	fan2 fu3	600
+藩邸	fan2 di3	600
+藩鎮	fan2 zhen4	600
+藷蔗	zhu1 zhe4	600
+蘇隄	su1 ti2	600
+蘗米	bo4 mi3	600
+蘭橈	lan2 nao2	600
+蘭若	lan2 re3	600
+虎諕	hu3 xia4	600
+虓闞	xiao1 han3	600
+虛怯	xu1 que4	600
+虹膜	hong2 mo4	600
+虹鱒	hong2 zun4	600
+蚩拙	chi1 zhuo2	600
+蛇蛇	yi2 yi2	600
+蛾子	yi3 zi3	600
+蜚聲	fei1 sheng1	600
+蜼彞	lei3 yi2	600
+蜿蜿	wan3 wan3	600
+蜿蟺	wan3 shan4	600
+蝍蛆	ji2 ju1	600
+蝕刻	shi2 ke1	600
+蝗蝻	huang2 nan2	600
+蝤蛑	jiu1 mou2	600
+蝦蟆	ha2 ma5	600
+蝳蝐	dai4 mei4	600
+蝻子	nan2 zi5	600
+融泄	rong2 yi4	600
+螟螣	ming2 te4	600
+蟄獸	zhi2 shou4	600
+蟄蟄	zhi2 zhi2	600
+蟄蟲	zhi2 chong2	600
+蟄雷	zhi2 lei2	600
+蟊賊	mao2 ze2	600
+蟯蟲	rao2 chong2	600
+蟺蜎	chan2 juan1	600
+蠙珠	pin2 zhu1	600
+蠟膜	la4 mo4	600
+蠠沒	mi4 mo4	600
+蠲削	juan1 xue4	600
+蠼猱	jue2 nao2	600
+行使	xing2 shi4	600
+行行	hang4 hang4	600
+袒免	tan3 wen4	600
+袒縛	tan3 fu2	600
+袒裼	tan3 xi2	600
+被甲	pi1 jia3	600
+被禍	pi1 huo4	600
+被罪	pi1 zui4	600
+被褐	pi1 he2	600
+被髮	pi1 fa3	600
+裁度	cai2 duo4	600
+裋褐	shu4 he2	600
+裘褐	qiu2 he2	600
+製坯	zhi4 pei1	600
+褊褼	pian2 xian1	600
+褎然	you4 ran2	600
+褐土	he2 tu3	600
+褐夫	he2 fu1	600
+褐炭	he2 tan4	600
+褐煤	he2 mei2	600
+褐色	he2 se4	600
+褐藻	he2 zao3	600
+褐袖	he2 xiu4	600
+褐變	he2 bian4	600
+褶子	xue2 zi5	600
+褶曲	zhe2 qu1	600
+褻玩	xie4 wan4	600
+襂纚	shan1 shi3	600
+襛華	nong2 hua1	600
+襝衽	lian4 ren4	600
+西堤	xi1 ti2	600
+見危	jian4 wei2	600
+規諷	gui1 feng4	600
+親迎	qin1 ying4	600
+覲禮	jin3 li3	600
+覲見	jin3 jian4	600
+覲謁	jin3 ye4	600
+角招	jue2 shao2	600
+角膜	jiao3 mo4	600
+角里	lu4 li3	600
+解剖	jie3 pou3	600
+解縛	jie3 fu2	600
+解褐	jie3 he2	600
+言言	yin2 yin2	600
+訢合	xi1 he2	600
+許許	hu3 hu3	600
+詈辱	li4 ru4	600
+評度	ping2 duo4	600
+詞綜	ci2 zong4	600
+該究	gai1 jiu4	600
+詼啁	hui1 chao2	600
+誒詒	xi1 yi2	600
+調當	diao4 dang3	600
+請佃	qing2 dian4	600
+請俸	qing2 feng4	600
+請受	qing2 shou5	600
+請奉	qing2 feng4	600
+請室	qing1 shi4	600
+請給	qing2 ji3	600
+諍友	zheng1 you3	600
+諍臣	zheng1 chen2	600
+諍訟	zheng1 song4	600
+諒陰	liang2 an1	600
+諕人	xia4 ren2	600
+諕嚇	xia4 xia4	600
+諷誦	feng4 song4	600
+諷諭	feng4 yu4	600
+諷讀	feng4 du2	600
+謅札	zou1 zha2	600
+謈怨	po4 yuan4	600
+講究	jiang3 jiu4	600
+謞謞	xue4 xue4	600
+謦欬	qing4 kai4	600
+谿壑	xi1 huo4	600
+豎褐	shu4 he2	600
+豐殺	feng1 shai4	600
+豚拍	tun2 bo2	600
+貞白	zhen1 bo2	600
+貪冒	tan1 mo4	600
+賁華	bi4 hua1	600
+賊害	ze2 hai4	600
+賊虐	ze2 nve4	600
+賜假	si4 jia4	600
+賜光	si4 guang1	600
+賜卹	si4 xu4	600
+賜名	si4 ming2	600
+賜姓	si4 xing4	600
+賜宴	si4 yan4	600
+賜履	si4 lv3	600
+賜帛	si4 bo2	600
+賜復	si4 fu4	600
+賜死	si4 si3	600
+賜爵	si4 jue2	600
+賜環	si4 huan2	600
+賜示	si4 shi4	600
+賜紫	si4 zi3	600
+賜酺	si4 pu2	600
+賞勞	shang3 lao4	600
+賭當	du3 dang3	600
+贈遺	zeng4 wei4	600
+贏縮	ying2 su4	600
+贓誣	zang1 wu2	600
+赴蹈	fu4 dao4	600
+趨舍	qu1 she3	600
+趫踔	qiao2 zhuo2	600
+足恭	ju4 gong1	600
+足癬	zu2 xian3	600
+趵趵	bo1 bo1	600
+跂蹻	qi2 jue2	600
+跑街	pao2 jie1	600
+跑蹄	pao2 ti2	600
+跕班	tie1 ban1	600
+跖蹻	zhi2 jiao3	600
+跛倚	bi4 yi3	600
+踉蹡	liang4 qiang4	600
+踏鈸	ta4 ba2	600
+踔絕	zhuo2 jue2	600
+踢躂	ti1 ta4	600
+踱步	duo4 bu4	600
+踶跂	zhi4 qi2	600
+踸踔	chen3 zhuo2	600
+蹀踱	die2 duo4	600
+蹈海	dao4 hai3	600
+蹈爨	dao4 cuan4	600
+蹈義	dao4 yi4	600
+蹈舞	dao4 wu3	600
+蹈行	dao4 xing2	600
+蹈襲	dao4 xi2	600
+蹈道	dao4 dao4	600
+蹈隙	dao4 xi4	600
+蹜蹜	su4 su4	600
+蹟蹈	ji1 dao4	600
+蹢躅	zhi2 zhu2	600
+蹦躂	beng4 ta4	600
+蹩躠	bie2 sa4	600
+蹶子	jue3 zi5	600
+蹻勇	jiao3 yong3	600
+蹻捷	jiao3 jie2	600
+蹻跖	jiao3 zhi2	600
+蹻蹻	jiao3 jiao3	600
+蹼辣	pu2 la4	600
+躡景	nie4 ying3	600
+身毒	juan1 du2	600
+車騎	ju1 ji4	600
+軫慨	zhen3 kai4	600
+軸子	zhou4 zi5	600
+輕剽	qing1 piao4	600
+輕騎	qing1 ji4	600
+輸寫	shu1 xie4	600
+辱命	ru4 ming4	600
+辱國	ru4 guo2	600
+辱子	ru4 zi3	600
+辱抹	ru4 mo3	600
+辱游	ru4 you2	600
+辱荷	ru4 he4	600
+迂拙	yu1 zhuo2	600
+迆涎	yi3 yan4	600
+迋迋	guang3 guang3	600
+迎養	ying2 yang4	600
+返景	fan3 ying3	600
+逃北	tao2 bo4	600
+逋播	bu1 bo4	600
+逗橈	dou4 nao2	600
+逗遛	dou4 liu2	600
+通緝	tong1 qi4	600
+造父	zao4 fu3	600
+逢逢	peng2 peng2	600
+連卷	lian2 quan2	600
+連署	lian2 shu4	600
+逮逮	di4 di4	600
+逴躒	chuo4 luo4	600
+遊騎	you2 ji4	600
+道殣	dao4 jin3	600
+遠播	yuan3 bo4	600
+適孫	di2 sun1	600
+遲明	zhi4 ming2	600
+遴嗇	lin4 se4	600
+遺書	wei4 shu1	600
+遺蹟	yi2 ji1	600
+邊騎	bian1 ji4	600
+那借	nuo2 jie4	600
+那動	nuo2 dong4	600
+那步	nuo2 bu4	600
+邪偽	xie2 wei4	600
+邪呼	ye2 hu1	600
+邪許	ye2 hu3	600
+邱壑	qiu1 huo4	600
+邳縣	pei2 xian4	600
+邳邳	pei2 pei2	600
+郁樸	yu4 pu2	600
+郘鐘	lv3 zhong1	600
+部陳	bu4 zhen4	600
+鄉方	xiang4 fang1	600
+酒麴	jiu3 qu2	600
+酬庸	chou2 yong2	600
+采緝	cai3 qi4	600
+采菽	cai3 shu2	600
+采薇	cai3 wei2	600
+釋褐	shi4 he2	600
+重播	chong2 bo4	600
+鈚箭	pi2 jian4	600
+鈷藍	gu1 lan2	600
+鈹滑	pi1 hua2	600
+鈾礦	you4 kuang4	600
+鉋削	bao4 xue4	600
+鉗且	qian2 ju1	600
+銅鈸	tong2 ba2	600
+銍艾	zhi4 yi4	600
+銑削	xian3 xue4	600
+銑鋧	xian3 xian3	600
+錯勘	cuo4 kan4	600
+錯繆	cuo4 miu4	600
+錯置	cu4 zhi4	600
+錯迕	cuo4 wu4	600
+鍠聒	huang2 gua1	600
+鎖匙	suo3 shi5	600
+鎮嚇	zhen4 he4	600
+鏊子	ao2 zi5	600
+鏜孔	tang2 kong3	600
+鏜床	tang2 chuang2	600
+鐃吹	nao2 chui4	600
+鐃鈸	nao2 ba2	600
+鐐子	liao2 zi3	600
+鐐鑪	liao2 lu2	600
+鐵鐐	tie3 liao2	600
+鐵騎	tie3 ji4	600
+鑰匙	yao4 shi5	600
+長噸	chang2 dun4	600
+長堤	chang2 ti2	600
+長物	zhang4 wu4	600
+閉蟄	bi4 zhi2	600
+開播	kai1 bo4	600
+閒閒	jian1 jian1	600
+閩中	min2 zhong1	600
+閩劇	min2 ju4	600
+閩南	min2 nan2	600
+閩本	min2 ben3	600
+閩江	min2 jiang1	600
+閩語	min2 yu3	600
+閼氏	yan1 zhi1	600
+閼與	yu4 yu3	600
+闃寂	qu4 ji2	600
+闇莫	an4 mu4	600
+關白	guan1 bo2	600
+闞闞	han3 han3	600
+闡究	chan3 jiu4	600
+阤靡	yi3 mi3	600
+阽危	dian4 wei2	600
+阿呀	a1 ya1	600
+阿哥	a4 ge5	600
+阿姊	a1 jie3	600
+阿家	a1 gu1	600
+阿者	a4 zhe3	600
+除夕	chu2 xi4	600
+陰賊	yin1 ze2	600
+陶誕	yao2 dan4	600
+隃望	yao2 wang4	600
+隄備	ti2 bei4	600
+隄防	ti2 fang2	600
+隆穹	long2 qiong1	600
+隋隄	sui2 ti2	600
+隘懾	ai4 zhe2	600
+雄藩	xiong2 fan2	600
+雅片	ya1 pian4	600
+雅玩	ya3 wan4	600
+雅馴	ya3 xun2	600
+雌兒	ci1 er2	600
+雌答	ci1 da2	600
+雌聲	ci1 sheng1	600
+雌花	ci1 hua1	600
+雌蕊	ci1 rui3	600
+雌蜂	ci1 feng1	600
+雌黃	ci1 huang2	600
+雜廁	za2 ci4	600
+雜糅	za2 rou3	600
+雨人	yu4 ren2	600
+雨淚	yu4 lei4	600
+雲濤	yun2 tao2	600
+震懾	zhen4 zhe2	600
+靈景	ling2 ying3	600
+青青	jing1 jing1	600
+靖綏	jing4 sui1	600
+面縛	mian4 fu2	600
+靦冒	tian3 mao4	600
+靦然	tian3 ran2	600
+靦面	tian3 mian4	600
+靦靦	mian3 tian3	600
+靸拉	ta1 la5	600
+鞏膜	gong3 mo4	600
+韽韽	an4 an4	600
+頌禮	rong2 li3	600
+頌繫	rong2 xi4	600
+頑癬	wan2 xian3	600
+頗可	po3 ke3	600
+頗奈	po3 nai4	600
+頗我	po3 wo3	600
+頗耐	po3 nai4	600
+頗頗	po3 po3	600
+頗黎	po3 li2	600
+領掇	ling3 duo2	600
+頭癬	tou2 xian3	600
+頭髲	tou2 bi4	600
+頰嗛	jia2 qian3	600
+題署	ti2 shu4	600
+顛播	dian1 bo4	600
+顥穹	hao4 qiong1	600
+顫筆	zhan4 bi3	600
+顫音	zhan4 yin1	600
+顯父	xian3 fu3	600
+風示	feng4 shi4	600
+風議	feng4 yi4	600
+颮線	pao2 xian4	600
+飄畦	piao1 xi1	600
+飛播	fei1 bo4	600
+飛棹	fei1 zhao4	600
+飛漱	fei1 sou4	600
+飛紮	fei1 zha2	600
+飲和	yin4 he2	600
+飲場	yin4 chang2	600
+飲羊	yin4 yang2	600
+飲馬	yin4 ma3	600
+飾偽	shi4 wei4	600
+餉遺	xiang3 wei4	600
+養志	yang4 zhi4	600
+養拙	yang3 zhuo2	600
+養母	yang4 mu3	600
+養父	yang4 fu4	600
+香檳	xiang1 bin1	600
+馬埒	ma3 le4	600
+馴伏	xun2 fu2	600
+馴化	xun2 hua4	600
+馴擾	xun2 rao3	600
+馴行	xun2 xing4	600
+馴象	xun2 xiang4	600
+馴養	xun2 yang3	600
+馴鴿	xun2 ge1	600
+馴鹿	xun2 lu4	600
+駃騠	jue2 ti2	600
+駉駉	jiong1 jiong1	600
+駘蕩	dai4 dang4	600
+駢枝	pian2 qi2	600
+騎士	ji4 shi4	600
+騎從	ji4 zong4	600
+騞然	huo4 ran2	600
+騰踔	teng2 zhuo2	600
+騰那	teng2 nuo2	600
+驁放	ao2 fang4	600
+驃騎	piao4 ji4	600
+驍騎	xiao1 ji4	600
+驚惋	jing1 wan4	600
+驚諕	jing1 xia4	600
+驩洽	huan1 xia2	600
+骨膜	gu3 mo4	600
+骨都	gu1 du1	600
+骫骳	wei3 bi4	600
+骯髒	kang3 zang3	600
+骲箭	bo2 jian4	600
+骲頭	bo2 tou2	600
+髂骨	ka4 gu3	600
+體癬	ti3 xian3	600
+體究	ti3 jiu4	600
+高栖	gao1 xi1	600
+高蹈	gao1 dao4	600
+髮癬	fa3 xian3	600
+鬱壘	yu4 lv4	600
+魏然	wei2 ran2	600
+鮭菜	xie2 cai4	600
+鯡魚	fei4 yu2	600
+鯤鯓	kun1 shen1	600
+鰓鰓	xi3 xi3	600
+鱒魚	zun4 yu2	600
+鱣堂	shan4 tang2	600
+鱣舍	shan4 she4	600
+鳥人	diao3 ren2	600
+鳥囀	niao3 zhuan3	600
+鳧茈	fu2 ci2	600
+鳳吹	feng4 chui4	600
+鴟嚇	chi1 he4	600
+鴟蹲	chi1 cun2	600
+鴻洞	hong2 tong2	600
+鴻禧	hong2 xi1	600
+鵧鷑	ping2 li4	600
+鶤雞	yun4 ji1	600
+鶻鳩	gu3 jiu1	600
+鶻鵃	gu3 zhou1	600
+鸕鶿	lu2 ci2	600
+鹿柴	lu4 zhai4	600
+麇至	qun2 zhi4	600
+麌麌	yu3 yu3	600
+麛夭	mi2 ao3	600
+麥畦	mai4 xi1	600
+麴塵	qu2 chen2	600
+麴生	qu2 sheng1	600
+麴車	qu2 che1	600
+麴錢	qu2 qian2	600
+麴院	qu2 yuan4	600
+麴黴	qu2 mei2	600
+黃癬	huang2 xian3	600
+黃蘗	huang2 bo4	600
+黃馘	huang2 xu4	600
+黏膜	nian2 mo4	600
+黑豆	hei3 dou4	600
+點拗	dian3 ao3	600
+點砌	dian3 qie4	600
+黤黮	yan3 tan3	600
+黮闇	tan3 an4	600
+黯黮	an4 tan3	600
+鼓吹	gu3 chui4	600
+鼓膜	gu3 mo4	600
+鼓鈸	gu3 ba2	600
+齊宿	zhai1 su4	600
+齊盛	zi1 cheng2	600
+齊肅	zhai1 su4	600
+齊莊	zhai1 zhuang1	600
+齊衰	zi1 cui1	600
+齗齗	yin2 yin2	600
+齞脣	yan3 chun2	600
+齰舌	ze2 she2	600
+龍勺	long2 shuo4	600
+龜手	jun1 shou3	600
+龜茲	qiu1 ci2	600
+龜裂	jun1 lie4	600
+一會子	yi1 hui3 zi5	600
+一會家	yi1 hui3 jia5	600
+一溜子	yi1 liu4 zi5	600
+一溜煙	yi1 liu4 yan1	600
+一溜風	yi1 liu4 feng1	600
+一骨碌	yi1 gu2 lu5	600
+三思臺	san4 si1 tai2	600
+三藩市	san1 fan2 shi4	600
+不勝春	bu4 sheng1 chun1	600
+不勝衣	bu4 sheng1 yi1	600
+不可當	bu4 ke3 dang3	600
+不怯氣	bu4 que4 qi4	600
+不更事	bu4 jing1 shi4	600
+不講究	bu4 jiang3 jiu4	600
+不隄防	bu4 ti2 fang2	600
+不龜藥	bu4 jun1 yao4	600
+中洋脊	zhong1 yang2 ji2	600
+乾落得	gan1 lao4 de5	600
+乾阿嬭	gan1 a4 nai3	600
+亂墳崗	luan4 fen2 gang1	600
+亂葬崗	luan4 zang4 gang1	600
+五侯鯖	wu3 hou2 zheng1	600
+亡是公	wu2 shi4 gong1	600
+仡佬族	qi4 lao3 zu2	600
+伐子都	fa1 zi3 du1	600
+伐東吳	fa1 dong1 wu2	600
+伽南香	qie2 nan2 xiang1	600
+余吾鎮	xu2 wu2 zhen4	600
+作癟子	zuo1 bie3 zi5	600
+保鮮膜	bao3 xian1 mo4	600
+俾斯麥	bi4 si1 mai4	600
+倔槓頭	jue4 gang4 tou5	600
+做法子	zuo4 fa2 zi5	600
+偽政權	wei4 zheng4 quan2	600
+偽組織	wei4 zu3 zhi1	600
+傑克遜	jie2 ke4 sun4	600
+傑弗遜	jie2 fu2 sun4	600
+傳播學	chuan2 bo4 xue2	600
+傳播界	chuan2 bo4 jie4	600
+傳播者	chuan2 bo4 zhe3	600
+僧伽藍	seng1 qie2 lan2	600
+優曇華	you1 tan2 hua1	600
+光脊梁	guang1 ji2 liang5	600
+共榮辱	gong4 rong2 ru4	600
+分水隄	fen1 shui3 ti2	600
+分渾元	fen1 hun4 yuan2	600
+判酩酊	pan4 ming2 ding3	600
+剖視圖	pou3 shi4 tu2	600
+剖面圖	pou3 mian4 tu2	600
+副睪丸	fu4 gao1 wan2	600
+劊子手	kuai4 zi5 shou3	600
+南無佛	na2 mo2 fo2	600
+南無耶	na2 mo2 ye2	600
+卜窀穸	bu3 zhun1 xi4	600
+危險物	wei2 xian3 wu4	600
+受播者	shou4 bo4 zhe3	600
+另巍巍	ling4 wei2 wei2	600
+可甚麼	ke3 shen2 me5	600
+吳昌碩	wu2 chang1 shi2	600
+呀呀乎	ya1 ya1 hu1	600
+呆打頦	dai1 da2 hai2	600
+和囉槌	he2 luo2 chui2	600
+喀布爾	ka4 bu4 er3	600
+喀拉蚩	ka4 la1 chi1	600
+喀麥隆	ka4 mai4 long2	600
+嘴喳喳	zui3 zha1 zha1	600
+噫吁戲	yi1 xu1 hu1	600
+噯喲喲	ai4 yao1 yao1	600
+噶大克	ge2 da4 ke4	600
+圖們江	tu2 men2 jiang1	600
+坊刻本	fang1 ke1 ben3	600
+堂姊妹	tang2 jie3 mei4	600
+填溝壑	tian2 gou1 huo4	600
+墳圈子	fen2 quan4 zi5	600
+壞坯子	huai4 pei1 zi5	600
+大伯子	da4 bai3 zi5	600
+大巫嫗	da4 wu2 yu4	600
+大月氏	da4 yue4 zhi1	600
+大阿姐	da4 a4 jie3	600
+大除夕	da4 chu2 xi4	600
+天可汗	tian1 ke4 han2	600
+夾竹桃	jia4 zhu2 tao2	600
+奇蹟劇	qi2 ji1 ju4	600
+女落子	nv3 lao4 zi5	600
+好一會	hao3 yi1 hui3	600
+威爾遜	wei1 er3 sun4	600
+婆那娑	po2 nuo2 suo1	600
+嬌怯怯	jiao1 que4 que4	600
+孔父嘉	kong3 fu3 jia1	600
+安提阿	an1 ti2 a4	600
+宗喀巴	zong1 ka4 ba1	600
+官刻本	guan1 ke1 ben3	600
+密昔司	mi4 xi2 si1	600
+密昔斯	mi4 xi2 si1	600
+寧馨兒	ning2 xing1 er2	600
+小妮子	xiao3 ni2 zi5	600
+小廣播	xiao3 guang3 bo4	600
+小除夕	xiao3 chu2 xi4	600
+屁鳥人	pi4 diao3 ren2	600
+屎蚵蜋	shi3 ke1 lang2	600
+屯留縣	chun2 liu2 xian4	600
+山萆薢	shan1 bi4 xie4	600
+巴斯噶	ba1 si1 ge2	600
+布喀河	bu4 ka4 he2	600
+布累爾	bu4 lei2 er3	600
+布那喀	bu4 na4 ka4	600
+康白度	kang1 bo2 du4	600
+廣播劇	guang3 bo4 ju4	600
+廣播段	guang3 bo4 duan4	600
+廣播界	guang3 bo4 jie4	600
+廣播節	guang3 bo4 jie2	600
+廣播網	guang3 bo4 wang3	600
+建築學	jian4 zhu2 xue2	600
+建築師	jian4 zhu2 shi1	600
+建築物	jian4 zhu2 wu4	600
+弱怯怯	ruo4 que4 que4	600
+張掖縣	zhang1 yi4 xian4	600
+復興崗	fu4 xing1 gang1	600
+德黑蘭	de2 he4 lan2	600
+心內膜	xin1 nei4 mo4	600
+心外膜	xin1 wai4 mo4	600
+心瓣膜	xin1 ban4 mo4	600
+怔呵呵	leng4 he1 he1	600
+急穰穰	ji2 rang3 rang3	600
+怯憐戶	que4 lian2 hu4	600
+怯生生	que4 sheng1 sheng1	600
+恐嚇罪	kong3 he4 zui4	600
+悶厭厭	men4 yan1 yan1	600
+惡哏哏	e4 hen1 hen1	600
+想法子	xiang3 fa2 zi5	600
+打乾噦	da3 gan1 yue1	600
+打毷氉	da3 mao4 zao4	600
+打頦歌	da3 hai2 ge1	600
+扳差頭	ban1 cuo1 tou2	600
+拆爛汙	che4 lan4 wu1	600
+捋虎鬚	le4 hu3 xu1	600
+捎馬子	shao4 ma3 zi5	600
+排子車	pai3 zi5 che1	600
+摭溜子	zhi2 liu4 zi5	600
+撈什子	lao2 shi2 zi5	600
+撒手鐧	sa1 shou3 jian4	600
+撒播機	sa3 bo4 ji1	600
+播報員	bo4 bao4 yuan2	600
+播種機	bo4 zhong3 ji1	600
+播郎鼓	bo4 lang2 gu3	600
+播音員	bo4 yin1 yuan2	600
+敖得薩	ao4 de2 sa4	600
+文謅謅	wen2 zou1 zou1	600
+既夕禮	ji4 xi4 li3	600
+日喀則	ri4 ke4 ze2	600
+明忘八	ming2 wang2 ba1	600
+晌午歪	shang3 huo5 wai1	600
+景陽崗	jing3 yang2 gang1	600
+暴露狂	pu4 lu4 kuang2	600
+曳光彈	yi4 guang1 dan4	600
+曳引機	yi4 yin3 ji1	600
+曳引車	yi4 yin3 che1	600
+曳落河	yi4 luo4 he2	600
+曹大家	cao2 da4 gu1	600
+曾國藩	zeng1 guo2 fan2	600
+會稽山	gui4 ji1 shan1	600
+有會子	you3 hui3 zi5	600
+有骨頭	you3 gu2 tou5	600
+服低捋	fu2 di1 le4	600
+望門妨	wang4 men2 fang1	600
+木刻畫	mu4 ke1 hua4	600
+村學究	cun1 xue2 jiu4	600
+東方騎	dong1 fang1 ji4	600
+松皮癬	song1 pi2 xian3	600
+枇杷膏	pi2 pa5 gao1	600
+梁父吟	liang2 fu3 yin2	600
+楞伽經	leng2 qie2 jing1	600
+楮知白	chu3 zhi1 bo2	600
+槭糖漿	cu4 tang2 jiang1	600
+樣冊子	yang4 chai3 zi5	600
+樸實頭	pu2 shi2 tou2	600
+樹行子	shu4 hang4 zi5	600
+橫膈膜	heng2 ge2 mo4	600
+檳榔嶼	bin1 lang2 yu3	600
+殺手鐧	sha1 shou3 jian4	600
+毛刻本	mao2 ke1 ben3	600
+氫氰酸	qing1 qing1 suan1	600
+氯化銨	lv4 hua4 an1	600
+氰中毒	qing1 zhong4 du2	600
+水作坊	shui3 zuo1 fang5	600
+汾沮洳	fen2 ju4 ru4	600
+沒事哏	mei2 shi4 hen1	600
+沒合殺	mei2 he2 sha4	600
+沒是哏	mei2 shi4 hen1	600
+沒脊梁	mei2 ji2 liang5	600
+沒脊骨	mei2 ji2 gu3	600
+沒落子	mei2 lao4 zi5	600
+法堂疏	fa3 tang2 shu4	600
+法華器	fa3 hua1 qi4	600
+法華宗	fa3 hua1 zong1	600
+法華經	fa3 hua1 jing1	600
+洪洞縣	hong2 tong2 xian4	600
+浣紗溪	huan3 sha1 xi1	600
+浣紗記	huan3 sha1 ji4	600
+浣花日	huan3 hua1 ri4	600
+浣花溪	huan3 hua1 xi1	600
+浣花集	huan3 hua1 ji2	600
+液泡膜	ye4 pao4 mo4	600
+涿鹿山	zhuo2 lu4 shan1	600
+涿鹿縣	zhuo2 lu4 xian4	600
+淨噸位	jing4 dun4 wei4	600
+渾天儀	hun4 tian1 yi2	600
+滄浪亭	cang1 lang2 ting2	600
+滎經縣	ying2 jing1 xian4	600
+潞涿君	lu4 zhuo2 jun1	600
+潦漿泡	liao2 jiang1 pao4	600
+澠池會	min3 chi2 hui4	600
+澠池縣	min3 chi2 xian4	600
+濟南市	ji3 nan2 shi4	600
+濟寧縣	ji3 ning2 xian4	600
+濟州島	ji3 zhou1 dao3	600
+火浣布	huo3 huan3 bu4	600
+火燎腿	huo3 liao4 tui3	600
+為甚麼	wei4 shen2 me5	600
+烏氏倮	wu1 zhi1 luo3	600
+熱痙攣	re4 jing4 lvan2	600
+牛皮癬	niu2 pi2 xian3	600
+狗探湯	gou3 tan1 tang1	600
+狗骨頭	gou3 gu2 tou5	600
+猞猁孫	she4 li4 sun1	600
+獲鹿縣	huai2 lu4 xian4	600
+獺祭魚	ta4 ji4 yu2	600
+玉參差	yu4 cen1 ci1	600
+玳瑁梁	dai4 mei4 liang2	600
+玳瑁筵	dai4 mei4 yan2	600
+琅邪山	lang2 ye2 shan1	600
+理藩院	li3 fan2 yuan4	600
+瑯琊山	lang2 ye2 shan1	600
+疙瘩事	ge1 da5 shi4	600
+疙瘩湯	ge1 da5 tang1	600
+疙瘩腔	ge1 da5 qiang1	600
+疤瘌餅	ba1 la5 bing3	600
+疥癬蟲	jie4 xian3 chong2	600
+病厭厭	bing4 yan1 yan1	600
+痙攣派	jing4 lvan2 pai4	600
+痛殺殺	tong4 sha4 sha4	600
+癩蝦蟆	lai4 ha2 ma5	600
+白公堤	bai2 gong1 ti2	600
+百色縣	bo2 se4 xian4	600
+百褶裙	bai3 zhe2 qun2	600
+盧稜伽	lu2 leng2 qie2	600
+眼角膜	yan3 jiao3 mo4	600
+瞿塘峽	qu1 tang2 xia2	600
+瞿式耜	qu1 shi4 si4	600
+石砫縣	shi2 zhu4 xian4	600
+研究員	yan2 jiu4 yuan2	600
+研究室	yan2 jiu4 shi4	600
+研究所	yan2 jiu4 suo3	600
+研究生	yan2 jiu4 sheng1	600
+研究院	yan2 jiu4 yuan4	600
+破頭楔	po4 tou2 xie4	600
+硫胺素	liu2 an1 su4	600
+硬腦膜	ying4 nao3 mo4	600
+磨它子	mo2 tuo2 zi5	600
+磺胺劑	huang2 an1 ji4	600
+窮骨頭	qiong2 gu2 tou5	600
+筋膜炎	jin1 mo4 yan2	600
+築底巷	zhu2 di3 xiang4	600
+簽押房	qian1 ya2 fang2	600
+紙紮店	zhi3 zha2 dian4	600
+累得慌	lei4 de5 huang5	600
+組織胺	zu3 zhi1 an1	600
+結膜炎	jie2 mo4 yan2	600
+綏來縣	sui1 lai2 xian4	600
+綏芬河	sui1 fen1 he2	600
+綜合語	zong4 he2 yu3	600
+線坯子	xian4 pei1 zi5	600
+縛虎手	fu2 hu3 shou3	600
+縮砂蔤	su4 sha1 mi4	600
+縱切面	zong1 qie1 mian4	600
+縱剖面	zong1 pou3 mian4	600
+縱坐標	zong1 zuo4 biao1	600
+縱壑魚	zong4 huo4 yu2	600
+縱斷面	zong1 duan4 mian4	600
+縱橫家	zong1 heng2 jia1	600
+縱貫線	zong1 guan4 xian4	600
+縱黍尺	zong1 shu3 chi3	600
+羊栖菜	yang2 xi1 cai4	600
+羊膜類	yang2 mo4 lei4	600
+羞怯怯	xiu1 que4 que4	600
+翻刻本	fan1 ke1 ben3	600
+老阿媽	lao3 a4 ma1	600
+老阿者	lao3 a4 zhe3	600
+耵聹腺	ting1 ning2 xian4	600
+聒聒叫	gua1 gua1 jiao4	600
+肋膜炎	le4 mo4 yan2	600
+胡樸安	hu2 pu2 an1	600
+胸膜炎	xiong1 mo4 yan2	600
+胺基酸	an1 ji1 suan1	600
+脖頸子	bo2 geng3 zi5	600
+腦膜炎	nao3 mo4 yan2	600
+腸繫膜	chang2 xi4 mo4	600
+腹膜炎	fu4 mo4 yan2	600
+膜翅類	mo4 chi4 lei4	600
+膩的慌	ni4 de5 huang5	600
+自然堤	zi4 ran2 ti2	600
+自白書	zi4 bo2 shu1	600
+舞蹈家	wu3 dao4 jia1	600
+舞蹈病	wu3 dao4 bing4	600
+舞蹈症	wu3 dao4 zheng4	600
+般若湯	bo1 re3 tang1	600
+般若經	bo1 re3 jing1	600
+艾如張	yi4 ru2 zhang1	600
+花崗岩	hua1 gang1 yan2	600
+花斑癬	hua1 ban1 xian3	600
+范公堤	fan4 gong1 ti2	600
+茶褐色	cha2 he2 se4	600
+草紇繨	cao3 ge1 da5	600
+菉豆眼	lv4 dou4 yan3	600
+落不是	lao4 bu4 shi5	600
+落不的	lao4 bu4 de5	600
+落地罩	lao4 di5 zhao4	600
+落白事	lao4 bai2 shi4	600
+蓮花落	lian2 hua1 lao4	600
+蓮華衣	lian2 hua1 yi1	600
+蔣百里	jiang3 bo2 li3	600
+薄伽丘	bo2 qie2 qiu1	600
+薄伽尼	bo2 qie2 ni2	600
+薄伽梵	bo2 qie2 fan4	600
+薄怯怯	bo2 que4 que4	600
+薔薇硝	qiang2 wei2 xiao1	600
+薔薇科	qiang2 wei2 ke1	600
+薔薇露	qiang2 wei2 lu4	600
+薛濤箋	xue1 tao2 jian1	600
+藍點頦	lan2 dian3 hai2	600
+蘇公隄	su1 gong1 ti2	600
+處女膜	chu3 nv3 mo4	600
+虹彩膜	hong2 cai3 mo4	600
+蚌埠市	bang4 fu4 shi4	600
+蝦蟆子	ha2 ma5 zi5	600
+蝦蟆陵	ha2 ma5 ling2	600
+被甲兵	pi1 jia3 bing1	600
+複綜語	fu4 zong4 yu3	600
+褐藻膠	he2 zao3 jiao1	600
+褐錳礦	he2 meng3 kuang4	600
+褐鐵礦	he2 tie3 kuang4	600
+褐飛蝨	he2 fei1 shi1	600
+褶皺帶	zhe2 zhou4 dai4	600
+西夕年	xi1 xi4 nian2	600
+西門町	xi1 men2 ding1	600
+視網膜	shi4 wang3 mo4	600
+角膜炎	jiao3 mo4 yan2	600
+解剖學	jie3 pou3 xue2	600
+諷刺劇	feng4 ci4 ju4	600
+諷刺畫	feng4 ci4 hua4	600
+諷諭詩	feng4 yu4 shi1	600
+諾們罕	nuo4 men2 han3	600
+賊骨頭	zei2 gu2 tou5	600
+賤骨頭	jian4 gu2 tou5	600
+赤崁樓	chi4 kan3 lou2	600
+走百病	zou3 bo2 bing4	600
+踢躂舞	ti1 ta4 wu3	600
+踱方步	duo4 fang1 bu4	600
+蹈虎尾	dao4 hu3 wei3	600
+軟怯怯	ruan3 que4 que4	600
+輕骨頭	qing1 gu2 tou5	600
+輝銻礦	hui1 ti4 kuang4	600
+轉播站	zhuan3 bo4 zhan4	600
+退怯怯	tui4 que4 que4	600
+透性膜	tou4 xing4 mo4	600
+這會子	zhe4 hui3 zi5	600
+通緝犯	tong1 qi4 fan4	600
+道傍李	dao4 pang2 li3	600
+達喀爾	da2 ka4 er3	600
+邋遢本	la2 ta4 ben3	600
+邏逤檀	luo2 sha1 tan2	600
+那會子	na4 hui3 zi5	600
+郃陽縣	ge2 yang2 xian4	600
+酈食其	li4 yi4 ji1	600
+酘一酘	tou2 yi5 tou2	600
+醉厭厭	zui4 yan1 yan1	600
+醯胺類	xi1 an1 lei4	600
+野薔薇	ye3 qiang2 wei2	600
+金日磾	jin1 mi4 di1	600
+釘子戶	ding4 zi3 hu4	600
+釘書機	ding4 shu1 ji1	600
+釘書針	ding4 shu1 zhen1	600
+鈷六十	gu1 liu4 shi2	600
+鈷玻璃	gu1 bo1 li5	600
+鋁鎂齊	lv3 mei3 ji4	600
+鑰匙圈	yao4 shi5 quan1	600
+閒聒七	xian2 gua1 qi1	600
+間胺黃	jian4 an1 huang2	600
+閩北話	min2 bei3 hua4	600
+閩南話	min2 nan2 hua4	600
+閩南語	min2 nan2 yu3	600
+防沙堤	fang2 sha1 ti2	600
+防波堤	fang2 bo1 ti2	600
+阿伽陀	a1 qie2 tuo2	600
+阿蘭若	a1 lan2 re3	600
+陳之藩	chen2 zhi1 fan2	600
+陳寅恪	chen2 yin2 que4	600
+隨大溜	sui2 da4 liu4	600
+隱睪症	yin3 gao1 zheng4	600
+雌牙鬼	ci1 ya2 gui3	600
+雌老虎	ci1 lao3 hu3	600
+頂呱呱	ding3 gua1 gua1	600
+須菩堤	xu1 pu2 ti2	600
+頦下癭	hai2 xia4 ying3	600
+頰黏膜	jia2 nian2 mo4	600
+顫巍巍	zhan4 wei2 wei2	600
+飲馬河	yin4 ma3 he2	600
+馬百六	ma3 bo2 liu4	600
+馬騎燈	ma3 ji4 deng1	600
+骨碌碌	gu2 lu4 lu5	600
+骨膜炎	gu3 mo4 yan2	600
+骨都都	gu1 du1 du1	600
+髓膜炎	sui3 mo4 yan2	600
+鬧嚷嚷	nao4 rang1 rang1	600
+鬼打鈸	gui3 da3 ba2	600
+魚鱗癬	yu2 lin2 xian3	600
+麴道士	qu2 dao4 shi4	600
+麵疙瘩	mian4 ge1 da5	600
+麻六甲	ma2 lu4 jia3	600
+黃蘗宗	huang2 bo4 zong1	600
+黃蘗山	huang2 bo4 shan1	600
+鼓吹弦	gu3 chui4 xian2	600
+鼓吹樂	gu3 chui4 yue4	600
+鼓膜炎	gu3 mo4 yan2	600
+鼠麴草	shu3 qu2 cao3	600
+鼻黏膜	bi2 nian2 mo4	600
+亨	heng2	400
+仆	fu4	400
+伽	qie2	400
+佃	tian2	400
+佻	tiao2	400
+俞	yu4	400
+俺	yan4	400
+倆	liang3	400
+倘	chang2	400
+倭	wei1	400
+倭	wo3	400
+偪	fu2	400
+傒	xi4	400
+傭	yong2	400
+僅	jin4	400
+僥	yao2	400
+儉	jian4	400
+凸	gu3	400
+凸	tu2	400
+凹	wa1	400
+凹	wa4	400
+凹	yao1	400
+勺	shuo4	400
+呀	ya1	400
+呱	gua1	400
+呱	wa1	400
+咯	ge2	400
+咯	ka3	400
+咻	xu3	400
+哏	hen1	400
+哪	nuo2	400
+哮	xiao4	400
+哺	bu4	400
+哺	pu3	400
+唧	ji2	400
+唼	sha4	400
+唼	za1	400
+啃	ken4	400
+喀	ka4	400
+喀	ke4	400
+喋	zha2	400
+喔	wo4	400
+喔	wu1	400
+嘔	ou1	400
+嘔	ou4	400
+噫	yi4	400
+噶	ge2	400
+囉	luo2	400
+埠	fu4	400
+埤	bi4	400
+埤	pi4	400
+墮	hui1	400
+壅	yong3	400
+姣	jiao3	400
+娶	qu4	400
+婁	lv3	400
+嬈	yao3	400
+嬛	qiong2	400
+孳	zi4	400
+宓	fu2	400
+宛	yuan1	400
+岡	gang3	400
+巫	wu2	400
+帑	nu2	400
+廁	si4	400
+弁	pan2	400
+徼	yao1	400
+恣	ci1	400
+恪	que4	400
+恫	tong1	400
+悾	kong3	400
+惺	xing3	400
+慨	kai4	400
+慵	yong2	400
+懋	mou4	400
+懵	meng2	400
+戧	qiang4	400
+扃	jiong3	400
+拈	nian3	400
+拌	pan4	400
+挖	wa2	400
+挾	xia2	400
+捎	shao4	400
+掇	duo2	400
+摟	lou2	400
+摻	can4	400
+摻	shan1	400
+摽	biao4	400
+撣	shan4	400
+擄	luo3	400
+攣	lvan2	400
+敖	ao4	400
+暇	xia4	400
+暝	ming4	400
+柑	qian2	400
+柵	shan4	400
+栖	xi1	400
+梧	wu4	400
+棣	ti4	400
+歪	wai3	400
+汩	yu4	400
+沮	ju4	400
+泄	yi4	400
+洩	yi4	400
+浣	wan3	400
+涸	hao4	400
+涿	zhuo2	400
+漱	sou4	400
+潦	lao4	400
+潦	liao2	400
+潰	hui4	400
+濤	tao2	400
+瀾	lan4	400
+炊	chui4	400
+烙	luo4	400
+熏	xun4	400
+燎	liao4	400
+猗	yi3	400
+獺	ta4	400
+琶	pa5	400
+瑾	jin4	400
+甸	tian2	400
+畦	xi1	400
+畿	qi2	400
+疋	shu1	400
+疋	ya3	400
+疵	ci2	400
+癖	pi4	400
+盾	shun3	400
+瞀	mou4	400
+瞑	mian4	400
+瞑	ming3	400
+砌	qie4	400
+磅	beng4	400
+磅	pang1	400
+祇	zhi1	400
+稍	shao4	400
+窄	ze2	400
+糙	cao4	400
+綸	guan1	400
+縹	piao4	400
+繆	liao2	400
+繆	miu4	400
+繆	mu4	400
+肯	keng3	400
+臠	lvan3	400
+苴	ju3	400
+茲	ci2	400
+茹	ru4	400
+荼	shu1	400
+菲	fei4	400
+菴	an4	400
+蔔	bo2	400
+蔡	sa4	400
+蔫	yan1	400
+蔬	su1	400
+虜	luo3	400
+蛻	shui4	400
+蜿	wan3	400
+衙	yu2	400
+衾	qin2	400
+褊	pian2	400
+褶	xue2	400
+褶	zhe2	400
+誣	wu2	400
+諷	feng4	400
+貸	te4	400
+貿	mou4	400
+賁	fen4	400
+跖	zhe4	400
+跛	bi4	400
+踹	shuan4	400
+蹲	cun2	400
+蹻	jue2	400
+迸	bing3	400
+逮	di4	400
+遜	sun4	400
+遴	lin4	400
+釐	xi1	400
+鑲	rang2	400
+閩	min2	400
+閼	yan1	400
+閼	yu4	400
+阨	ai4	400
+雖	sui2	400
+雩	yu4	400
+需	ru2	400
+靦	tian3	400
+鞅	yang3	400
+鞘	shao1	400
+頗	po3	400
+頦	hai2	400
+馨	xing1	400
+髒	zang3	400
+丂	kao3	300
+丮	ji2	300
+丳	chan4	300
+乣	diu1	300
+亳	bo4	300
+佰	bo2	300
+偺	za2	300
+傌	ma3	300
+僄	piao1	300
+僿	shi4	300
+儜	neng2	300
+凔	chuang4	300
+凵	kan3	300
+剟	duo2	300
+劁	qiao2	300
+勣	ji1	300
+勷	xiang1	300
+厜	chui2	300
+吔	ye5	300
+呔	tai5	300
+呲	ci1	300
+呺	hao2	300
+咇	bi3	300
+咼	kuai1	300
+哱	po4	300
+哳	zha2	300
+哷	le4	300
+唈	e4	300
+啻	ti4	300
+喎	kuai1	300
+喒	za2	300
+喱	li3	300
+嗲	die1	300
+嗾	zu2	300
+嘸	wu3	300
+噢	yu3	300
+嚗	bo1	300
+嚱	xi1	300
+嚵	chan4	300
+囀	zhuan3	300
+囔	nang5	300
+囪	chuang1	300
+圂	huan4	300
+垺	fu2	300
+埒	le4	300
+埶	shi4	300
+堁	ke3	300
+堄	ni2	300
+堋	beng4	300
+堐	ai2	300
+塺	mo4	300
+墆	die2	300
+墼	ji2	300
+壎	xuan1	300
+夃	gu1	300
+夊	cui1	300
+复	fou4	300
+奓	zha1	300
+奰	bei4	300
+妊	ren2	300
+妎	xi4	300
+妮	ni2	300
+娭	xi1	300
+娸	qi1	300
+婐	e3	300
+嬬	ru2	300
+寀	cai3	300
+屘	man1	300
+岝	ze2	300
+峉	e1	300
+崁	kan3	300
+崱	ze4	300
+嵷	zong1	300
+巜	guai4	300
+帣	juan3	300
+庳	bei1	300
+廜	tu1	300
+廞	qin1	300
+弅	fen2	300
+彉	kuo4	300
+彯	piao1	300
+彴	bo2	300
+徬	bang4	300
+怢	tu2	300
+怬	si4	300
+悷	li4	300
+惏	lan2	300
+惔	tan2	300
+愀	jiu3	300
+愓	shang1	300
+慅	cao3	300
+慬	qin2	300
+憁	zong3	300
+懅	ju4	300
+懫	zhi4	300
+抌	dan3	300
+拎	ling1	300
+挃	zhi2	300
+挼	nuo2	300
+捩	li4	300
+掗	ya3	300
+揃	jian3	300
+揊	bi4	300
+揵	jian4	300
+搕	ke1	300
+搷	tian2	300
+摎	jiu1	300
+撖	gan3	300
+擉	chu4	300
+擩	ru4	300
+擷	jie2	300
+攞	luo1	300
+斄	li2	300
+斸	zhu2	300
+旝	kuai4	300
+昫	xu3	300
+曙	shu4	300
+朓	tiao3	300
+朾	ting1	300
+杘	chi1	300
+杬	wan4	300
+构	gou1	300
+枹	bao1	300
+柁	duo4	300
+柞	ze2	300
+柣	die2	300
+桉	an4	300
+桵	rui3	300
+梣	chen2	300
+梮	ju2	300
+梲	tuo1	300
+椹	zhen1	300
+楄	bian1	300
+楗	juan4	300
+楱	cou4	300
+槭	cu4	300
+槮	san3	300
+樠	man2	300
+欙	lei3	300
+欬	ke2	300
+欸	ai1	300
+歋	ye2	300
+殜	ye4	300
+殠	xiu4	300
+殣	jin3	300
+殹	yi1	300
+毄	ji2	300
+毲	duo2	300
+氉	zao4	300
+氬	ya3	300
+汆	tun3	300
+汏	dai4	300
+汐	xi4	300
+沷	fu2	300
+泜	chi2	300
+泭	fu2	300
+洼	gui1	300
+淜	peng1	300
+淠	pei4	300
+淢	xu4	300
+湩	dong4	300
+溰	yi1	300
+滫	xiu3	300
+漊	lou2	300
+潀	zhong1	300
+潝	xi4	300
+潬	dan4	300
+濆	pen1	300
+濼	bo2	300
+瀄	jie2	300
+瀹	yao4	300
+灺	duo4	300
+烕	xue4	300
+焞	chun2	300
+煆	xia4	300
+煠	zha2	300
+燜	men1	300
+爁	lan3	300
+爊	ao2	300
+爿	ban4	300
+犆	zhi2	300
+犦	bao4	300
+犮	bo2	300
+犽	ya2	300
+猞	she4	300
+獝	xu4	300
+玭	pi2	300
+琀	han4	300
+琊	ye2	300
+琍	li4	300
+瑊	zhen1	300
+瑳	cuo1	300
+璉	lian3	300
+瓓	lan2	300
+瓽	dang3	300
+甋	di2	300
+甾	zi1	300
+畷	zhuo2	300
+疒	chuang2	300
+痃	xian2	300
+瘌	la5	300
+瘙	sao1	300
+癤	jie1	300
+癹	po1	300
+皀	xiang1	300
+皖	huan3	300
+眯	mi1	300
+眶	kuang1	300
+瞂	fa1	300
+矊	mian3	300
+砈	e4	300
+砉	huo4	300
+砠	ju1	300
+硌	luo4	300
+硪	e3	300
+碪	kan4	300
+磈	kui3	300
+磎	qi1	300
+礛	lan2	300
+礩	zhi2	300
+禜	yong4	300
+禧	xi1	300
+秎	fen2	300
+穛	zhuo2	300
+穸	xi4	300
+竘	ju3	300
+笮	zha4	300
+笴	ge3	300
+箐	jing1	300
+箑	jie2	300
+簉	chou4	300
+簬	du4	300
+籔	shu4	300
+籧	ju3	300
+籺	xi4	300
+糌	zan2	300
+糪	bo2	300
+紊	wen4	300
+紑	fou1	300
+紝	ren2	300
+絎	heng4	300
+絣	beng1	300
+絻	wen4	300
+綅	xian1	300
+綝	lin2	300
+緆	xi4	300
+繨	da5	300
+繰	zao3	300
+纚	shi3	300
+罜	zhu4	300
+罞	meng2	300
+罺	chao1	300
+羥	keng1	300
+羧	zui1	300
+羰	tan4	300
+羵	fen2	300
+翨	shi4	300
+耑	duan1	300
+耵	ding3	300
+肵	jing4	300
+胂	shen1	300
+胉	po4	300
+胣	yi3	300
+脧	zui1	300
+膦	lian3	300
+膹	fei4	300
+膻	dan4	300
+舡	xiang1	300
+舳	zhou2	300
+舺	jia3	300
+艘	sao1	300
+艟	tong2	300
+芏	tu3	300
+芘	bi4	300
+芴	hu1	300
+芺	yao1	300
+茈	chai2	300
+茍	ji2	300
+茩	gou3	300
+茷	pei4	300
+荂	hua1	300
+荍	qiao2	300
+荸	bo2	300
+莏	cuo1	300
+莙	jun4	300
+莨	lang2	300
+菂	di1	300
+菔	bo2	300
+菹	ju1	300
+萹	bian3	300
+葅	ju1	300
+蓩	mao4	300
+蓿	su4	300
+蔂	lei2	300
+蕹	yong1	300
+薜	bo4	300
+藋	di2	300
+蘁	e4	300
+蘞	lian2	300
+蘪	mi2	300
+蚴	you3	300
+蛬	gong3	300
+蜼	lei3	300
+蝆	mi3	300
+蝐	mei4	300
+蝤	jiu1	300
+螣	te4	300
+蟫	tan2	300
+蟯	rao2	300
+蟺	chan2	300
+蠠	mi4	300
+蠯	pi2	300
+蠼	jue2	300
+裰	duo2	300
+裻	du3	300
+褔	fu4	300
+襝	lian4	300
+襾	xia4	300
+覛	mo4	300
+詄	yi4	300
+誂	diao4	300
+誒	xi1	300
+謈	bo2	300
+謞	xue4	300
+謦	qing4	300
+讘	zhe2	300
+貏	bei4	300
+貗	lv2	300
+跇	chi4	300
+跐	ci1	300
+踤	zu2	300
+踮	dian4	300
+蹜	su4	300
+蹼	pu2	300
+躟	rang3	300
+躠	sa4	300
+輾	nian3	300
+迋	guang3	300
+逅	gou4	300
+逤	sha1	300
+遻	e4	300
+郃	ge2	300
+郇	huan2	300
+郘	lv3	300
+郝	he4	300
+鄑	jin4	300
+鄳	meng3	300
+鄺	guang3	300
+酘	tou2	300
+釃	li2	300
+釙	po4	300
+鈃	jian1	300
+鈹	pi1	300
+鉭	dan4	300
+銨	an1	300
+銻	ti4	300
+鋟	qian1	300
+鋧	xian3	300
+錞	dui4	300
+鍑	fu2	300
+鍤	cha2	300
+鎘	li4	300
+鎝	ta3	300
+鏊	ao2	300
+鏙	cui3	300
+鐧	jian4	300
+鐭	ao4	300
+閌	kang4	300
+闟	ta4	300
+隃	yao2	300
+隩	ao4	300
+隼	zhun3	300
+靸	ta1	300
+鞄	bao1	300
+鞈	jia2	300
+鞙	juan1	300
+鞞	bei1	300
+韽	an4	300
+頄	kui2	300
+頜	ge2	300
+頵	jun1	300
+顣	cu4	300
+飩	dun4	300
+餤	dan4	300
+餫	yun4	300
+餲	ai4	300
+饎	xi1	300
+饡	zai4	300
+馲	luo4	300
+駉	jiong1	300
+騞	huo4	300
+驁	ao2	300
+驏	zhan4	300
+驔	dian4	300
+骯	kang3	300
+骲	bo2	300
+骳	bi4	300
+髂	ka4	300
+髊	zi4	300
+髲	bi4	300
+鬫	han3	300
+鬵	xin2	300
+魬	ban4	300
+鯓	shen1	300
+鯡	fei4	300
+鰫	rong2	300
+鰿	ji2	300
+鱒	zun4	300
+鳦	yi4	300
+鳪	bu3	300
+鳽	yan2	300
+鴐	jia1	300
+鴘	bian4	300
+鵀	ren2	300
+鵧	ping2	300
+鶤	yun4	300
+鶩	mu4	300
+鶱	xian1	300
+鶿	ci2	300
+鷊	yi4	300
+鸂	qi1	300
+鸏	mang2	300
+鸒	yu4	300
+鸔	bo2	300
+麌	yu3	300
+麮	qu3	300
+黕	dan3	300
+黭	an3	300
+鼵	tu2	300
+齗	yin2	300
+齞	yan3	300
+齰	ze2	300
+齵	ou2	300
+齹	chi1	300
+乜	nie4	150
+佗	tuo1	150
+佪	hui2	150
+佰	mo4	150
+佷	heng2	150
+俛	fu3	150
+俾	bi4	150
+倔	jue4	150
+儃	shan4	150
+儐	bin4	150
+冣	zui4	150
+冼	sheng3	150
+剸	zhuan1	150
+劁	qiao4	150
+劊	kuai4	150
+卬	yang3	150
+厖	mang2	150
+参	san1	150
+吡	bi4	150
+吡	pi3	150
+吽	ou2	150
+呴	xu3	150
+咇	bie2	150
+咧	lie2	150
+哆	che3	150
+哿	ke3	150
+唶	ze4	150
+啁	chao2	150
+啊	o1	150
+喌	zhu4	150
+喦	ji2	150
+嗑	he2	150
+嗛	qian3	150
+嗛	xian2	150
+嘁	za2	150
+嘛	ma2	150
+噀	sun4	150
+噌	ceng3	150
+噍	jiao1	150
+噠	da2	150
+噦	yue1	150
+噱	xue1	150
+嚜	mo4	150
+囁	zhe2	150
+囝	yue4	150
+囮	you2	150
+圳	chou2	150
+圳	zun4	150
+圻	yin2	150
+堇	jin4	150
+塈	xi4	150
+墉	yong2	150
+墐	jin4	150
+奓	chi3	150
+妯	zhu2	150
+婀	e3	150
+婼	ruo4	150
+媕	yan3	150
+媮	yu2	150
+孌	lvan3	150
+孿	lvan2	150
+它	tuo1	150
+它	tuo2	150
+尨	meng2	150
+尬	jie4	150
+尰	chong4	150
+尷	jian1	150
+崢	cheng2	150
+嶄	chan2	150
+巽	sun4	150
+帴	can2	150
+庉	tun2	150
+庋	ji3	150
+庬	mang2	150
+庬	meng3	150
+廑	jin4	150
+廑	qin2	150
+弸	peng2	150
+徊	hui2	150
+徠	lai4	150
+忪	song1	150
+怗	zhan1	150
+悗	men3	150
+愒	qi4	150
+愾	xi4	150
+慥	cao4	150
+慷	kang3	150
+憍	qiao2	150
+憪	xian4	150
+戭	yin3	150
+扔	reng2	150
+扔	reng3	150
+扔	reng4	150
+抻	shen4	150
+挐	ru2	150
+挲	sa5	150
+挼	hui1	150
+掞	yan4	150
+揄	you2	150
+搽	ca1	150
+撟	jiao4	150
+撢	tan4	150
+擻	sou4	150
+擿	zhi2	150
+敶	chen2	150
+敺	ou1	150
+昳	yi4	150
+暍	ye4	150
+杕	duo4	150
+杷	pa5	150
+枓	zhu3	150
+枹	fu2	150
+柈	pan4	150
+柷	chu4	150
+栟	ping2	150
+桁	hang4	150
+桯	ying2	150
+梜	jie2	150
+椑	pi2	150
+楅	fu2	150
+楔	xie4	150
+楖	jie2	150
+楙	mou4	150
+楬	qia4	150
+榦	han2	150
+樨	xu1	150
+樿	shan4	150
+檜	kuai4	150
+欶	sou4	150
+欸	ei4	150
+欻	xu4	150
+毹	yu2	150
+沏	qu1	150
+洙	shu1	150
+洮	yao2	150
+洸	huang3	150
+浬	li2	150
+涒	jun1	150
+涒	yun1	150
+涷	dong4	150
+淰	shen3	150
+滎	ying2	150
+漩	xuan4	150
+漯	luo4	150
+潎	pie1	150
+潠	sun4	150
+澳	yu4	150
+濊	wei4	150
+濼	po4	150
+瀕	pin2	150
+瀼	rang4	150
+煬	yang4	150
+熇	he4	150
+熇	hu4	150
+燾	tao2	150
+燿	yue4	150
+牠	tuo1	150
+犍	qian2	150
+猼	pao2	150
+獌	wan4	150
+玭	pian2	150
+甔	dan4	150
+甯	ning4	150
+痒	yang2	150
+痾	e1	150
+瘈	qi4	150
+瘈	zhi4	150
+瘻	lv2	150
+皿	ming3	150
+眽	mai4	150
+瞿	qu1	150
+矱	wo4	150
+矼	qiang1	150
+砟	zha4	150
+砢	ke1	150
+砫	zhu4	150
+碆	po2	150
+礧	lei3	150
+禰	ni3	150
+箐	qian4	150
+篸	zan4	150
+篹	suan3	150
+篹	zuan3	150
+紕	pi2	150
+綮	qing4	150
+緫	zong1	150
+緶	pian2	150
+縳	chuan2	150
+繜	zun3	150
+繯	huan4	150
+繻	ru2	150
+纛	du2	150
+罫	hua4	150
+罾	zeng4	150
+罿	chong1	150
+羋	mie1	150
+翿	tao2	150
+耤	jie4	150
+耵	ting1	150
+肵	qi2	150
+胗	zhen3	150
+脘	wan3	150
+脟	luan3	150
+腊	xi2	150
+腧	yu2	150
+膦	lin2	150
+膴	wu3	150
+臃	yong3	150
+臑	er2	150
+臑	ru2	150
+臷	zhi4	150
+臾	yong3	150
+艵	ping2	150
+芍	shuo4	150
+芧	zhu4	150
+茇	bei4	150
+茈	ci2	150
+莆	fu3	150
+莞	wan1	150
+莠	you4	150
+莨	liang2	150
+菀	yu4	150
+菀	yuan4	150
+菉	lv4	150
+菑	zai1	150
+蒯	kuai4	150
+蔘	san1	150
+蕝	zui4	150
+薢	xie4	150
+薶	wo1	150
+蘞	lian4	150
+虷	han2	150
+蜍	yu2	150
+蜡	cha4	150
+蝀	dong4	150
+蝍	jie2	150
+蝙	bian3	150
+蝻	nan2	150
+螹	qian2	150
+蠕	ruan3	150
+蠖	wo4	150
+蠙	pin2	150
+蠰	rang3	150
+衃	fou2	150
+衹	zhi1	150
+袢	fan2	150
+袤	mou4	150
+袷	jie2	150
+裼	xi2	150
+褎	you4	150
+襉	jian4	150
+襢	zhan4	150
+襬	bei1	150
+詘	chu4	150
+誒	eh4	150
+諞	pian2	150
+諼	shuan4	150
+謈	bao4	150
+謈	po4	150
+謚	yi4	150
+謷	ao4	150
+豉	shi4	150
+貉	hao2	150
+賃	ren4	150
+贛	gong4	150
+赳	jiu3	150
+趷	he2	150
+趼	yan2	150
+跐	cai3	150
+跕	tie1	150
+踆	cun1	150
+踖	que4	150
+踦	qi2	150
+踦	yi3	150
+踶	zhi4	150
+蹔	zan4	150
+蹡	qiang4	150
+蹢	zhi2	150
+蹣	man2	150
+躂	ta4	150
+躒	luo4	150
+軷	bo2	150
+轑	lao2	150
+迕	wu4	150
+迮	zuo4	150
+适	gua1	150
+鄗	qiao1	150
+鄘	yong2	150
+鄳	ming3	150
+酩	ming2	150
+醭	pu2	150
+釃	si1	150
+釕	liao4	150
+釤	shan4	150
+鈚	pi2	150
+鈾	you4	150
+鉺	er4	150
+鋟	qin3	150
+錟	xian1	150
+鍉	chi2	150
+鍉	di2	150
+鎞	pi1	150
+鎩	shai4	150
+鏃	cu4	150
+鏜	tang2	150
+鏞	yong2	150
+闞	han3	150
+闟	xi4	150
+阤	yi3	150
+阤	zhi4	150
+雘	wo4	150
+鞔	wan3	150
+頜	han4	150
+顆	ke3	150
+顢	man2	150
+颩	cuo1	150
+颮	pao2	150
+饉	jin4	150
+馘	xu4	150
+駃	jue2	150
+駔	cang3	150
+駔	zu4	150
+髟	shan1	150
+髳	meng2	150
+鬌	duo4	150
+鮭	xie2	150
+鮸	wan3	150
+鯈	you2	150
+鯖	zheng1	150
+鱖	jue2	150
+鱣	shan4	150
+鷩	bie1	150
+鸏	meng3	150
+麃	pao2	150
+麇	qun2	150
+黦	yu4	150
+齙	pao2	150

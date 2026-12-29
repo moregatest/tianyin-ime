@@ -1,0 +1,25 @@
+# 天音輸入法 RIME 台灣注音客製設定（bopomofo_tw.custom.yaml）
+# 功能：
+# 1. 掛載整合詞典 bopomofo_tw_custom（含 terra_pinyin + 萌典台灣四字成語 taiwan_idioms）
+# 2. 開啟使用者動態慣用字詞記憶與自造詞編碼（userdb）
+# 3. 支援四字成語聲母／零聲母介音簡拼，且完整保留原注音與聲調輸入
+
+patch:
+  translator/dictionary: bopomofo_tw_custom
+  translator/prism: bopomofo_tw
+  translator/enable_user_dict: true
+  translator/enable_sentence: true
+  translator/enable_completion: true
+  translator/enable_encoder: true
+  translator/encode_commit_history: true
+  translator/initial_quality: 1
+
+  # 覆寫 speller/algebra：於原本大千式注音轉碼與聲母簡拼外，補上零聲母介音簡拼
+  # （例如：ㄧㄣˇ -> ㄧ、ㄨㄟˊ -> ㄨ、ㄩㄢˊ -> ㄩ），讓四字成語可統一以每字首碼簡拼
+  speller/algebra:
+    __patch:
+      - zhuyin:/pinyin_to_zhuyin
+      - zhuyin:/abbreviation
+      - __append:
+          - abbrev/^([iuv])[aoeEAIOUMNKGR].*$/$1/
+      - zhuyin:/keymap_bopomofo
