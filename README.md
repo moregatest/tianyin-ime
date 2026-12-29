@@ -174,3 +174,20 @@ UV_PYTHON_PREFERENCE=only-managed uv run --script rime_config/build_taiwan_moedi
 - 專案知識庫索引：[docs/wiki/index.md](docs/wiki/index.md)
 - 系統架構與模組細節：[docs/wiki/architecture.md](docs/wiki/architecture.md)
 - 7 大實機開發踩坑與對策：[docs/wiki/pitfalls.md](docs/wiki/pitfalls.md)
+
+---
+
+## 致謝與上游開源專案
+
+天音輸入法之所以能在短短幾天內從想法落地成順手的日常工具，完全建立在無數開源前輩多年累積的基石之上。謹向以下專案、作者與社群致上最誠摯的感謝：
+
+| 上游專案／開放資料 | 角色與貢獻 | 授權／出處 |
+| :--- | :--- | :--- |
+| **[fcitx5-android](https://github.com/fcitx5-android/fcitx5-android)** | 天音主程式 Fork 的原生 Android 輸入法骨幹與現代化 Kotlin 鍵盤架構，讓我們得以零改動 C++ 底層專注打磨台灣注音與內嵌語音體驗 | `LGPL-2.1` |
+| **[fcitx5-android-rime](https://github.com/fcitx5-android/fcitx5-android-rime)** 與 **[Fcitx5](https://github.com/fcitx/fcitx5)** | 提供乾淨的輸入法框架與官方 RIME 外掛架構 | `LGPL-2.1` |
+| **[RIME 中州韻輸入法引擎（librime）](https://github.com/rime/librime)** | 提供強大的跨平台輸入法核心、開放式組字規則與 `userdb` 動態詞頻記憶 | `BSD-3-Clause` |
+| **[rime-bopomofo](https://github.com/rime/rime-bopomofo)** 與 **[rime-terra-pinyin](https://github.com/rime/rime-terra-pinyin)** | 佛振與 RIME 社群維護的台灣正體注音方案（`bopomofo_tw`、`zhuyin.yaml`）與地球拼音基礎詞庫（拼音碼表改編自 **[CC-CEDICT](https://cc-cedict.org/wiki/)**） | `LGPL-3.0`／`CC BY-SA 3.0` |
+| **[萌典開放資料（g0v/moedict-data）](https://github.com/g0v/moedict-data)** | 承載中華民國教育部《重編國語辭典修訂本》開放語料；天音的 35,303 筆台灣四字成語簡拼與 4,698 筆台灣正音雙讀音補遺皆由此自動轉檔與反向校驗而來 | 依原教育部辭典與萌典開放資料授權標註出處 |
+| **[同文輸入法（Trime）](https://github.com/osfans/trime)** | 長期深耕 Android RIME 生態，提供珍貴的行動端注音設計參考與比較基準 | `GPL-3.0` |
+
+> 各引用元件與衍生詞庫均保留其原始授權條款與著作權聲明；Fork 主程式子模組（[`moregatest/fcitx5-android`](https://github.com/moregatest/fcitx5-android)）完整沿用上游 `LGPL-2.1` 授權。
