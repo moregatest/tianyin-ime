@@ -350,23 +350,54 @@ def cap(im, s, x, y, w, dt):
 
 
 # 依專案 ic_voice_wave_0..5 與 VoiceLiveUpdateSpec 的 6 組柱高製作動態示意。
-# 沒有真正的收音資料。只在示意鏡頭替換音柱，實機特寫保留截圖原貌。
+# 只在示意鏡頭替換音柱，實機特寫保留截圖原貌。
 CHIP_BARS = ((4, 6, 8, 6, 4), (5, 11, 8, 10, 5), (7, 13, 18, 11, 6),
              (6, 10, 14, 18, 8), (10, 18, 13, 19, 9), (12, 16, 21, 15, 11))
 
 
 def level(t):
-    """兩句之間留白，讓音柱起伏、逐字出現與底音停頓對上。"""
+    """片頭與功能介紹沒有口白，使用示意節奏。"""
     a = t % 3.5
     gate = smooth((a-.22)/.26)*smooth((2.17-a)/.27)
     return gate*(.55+.28*math.sin(a*9)+.14*math.sin(a*21))
 
 
-def animated_voice(t):
+@lru_cache(None)
+def dictation_audio():
+    """只讀取剪好的合成例句。聲線和原始試音不參與重建。"""
+    path = OUT / "assets" / "dictation-zh-TW.wav"
+    expected = "25517b036498a1863666e47bdd6771c6e8437db42d4a97c75da113977af11747"
+    if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+        raise ValueError("聽寫音檔已更動，請重新校對逐字時間與混音")
+    with wave.open(str(path), "rb") as src:
+        if src.getparams()[:4] != (1, 2, SR, SR*6):
+            raise ValueError("聽寫音檔須為 6 秒、48 kHz、16 位元單聲道")
+        return np.frombuffer(src.readframes(src.getnframes()), "<i2").astype(float)/32768
+
+
+def speech_level(t, duration):
+    """以人聲的均方根音量驅動兩處音柱，排除伴奏與提示音。"""
+    audio = dictation_audio()
+    i = round(t*SR)
+    r = round(duration*SR/2)
+    window = audio[max(0, i-r):i+r]
+    if not len(window):
+        return 0.
+    rms = math.sqrt(np.mean(window**2))
+    return min(1., max(0., (rms-.004)/.185))
+
+
+def animated_voice(t, *, speaking=False):
     chip = SHOTS["chip"].copy()
     keys = SHOTS["listening"].copy()
     step = math.floor(t/.26)
-    v = level(step*.26)
+    # 狀態列取整個刷新區間的音量，以免兩次刷新間漏掉短音節。
+    if speaking:
+        v = speech_level((step+.5)*.26, .26)
+        strength = speech_level(t, .1)
+    else:
+        v = level(step*.26)
+        strength = .14+.86*level(t)
     index = 0 if v < .14 else 1 if v < .36 else (2 if v < .68 else 4) + step % 2
     # 狀態列每 260 毫秒刷新一次，鍵盤音柱則逐格平滑改變。
     def bars(layer, box, levels):
@@ -385,11 +416,10 @@ def animated_voice(t):
         layer.paste(band.resize((w, h), R.LANCZOS), (x, y))
 
     bars(chip, (23, 18, 45, 48), [h*1.86 for h in CHIP_BARS[index]])
-    energy = level(t)
     heights = []
     for i, weight in enumerate((.48, .85, 1, .82, .52)):
         osc = .5+.5*math.sin(11*t+i*1.15)
-        heights.append(98*min(1, .18+weight*(.14+.86*energy)*(.45+.55*osc)))
+        heights.append(98*min(1, .18+weight*strength*(.45+.55*osc)))
     bars(keys, (28, 18, 98, 104), heights)
     return chip, keys
 
@@ -480,13 +510,12 @@ def speech(im, t):
 
 def dictation(im, t):
     headline(im, t, "說完一句", "自動接著聽")
-    chip, keys = animated_voice(t)
-    if t >= 7:
-        chip, keys = SHOTS["chip"], SHOTS["listening"]
+    chip, keys = animated_voice(t, speaking=True)
     capsule(im, chip, 792, 695, 387)
-    text(im, "連續聽寫示意", 695, 46, SOFT, 91, align="left")
-    # 示意文字放在實機鍵盤外，與實測結果分開。
-    count = sum(t >= k for k in (.5, .87, 1.24, 1.61, 4, 4.37, 4.74, 5.11))
+    text(im, "合成語音示意", 695, 46, SOFT, 91, align="left")
+    # 依剪好的人聲逐字對時，另排在實機鍵盤上方。
+    cues = (.56, .85, 1.12, 1.49, 3.98, 4.26, 4.57, 4.92)
+    count = sum(t >= k for k in cues)
     for i, c in enumerate("明天晚上一起吃飯"[:count]):
         text(im, c, 874, 101, WHITE if i < 4 else AQUA, 139+i*108)
     if (t*2) % 1 < .65:
@@ -776,8 +805,8 @@ def compose(path):
         for i, n in enumerate(notes):
             tap(start+i*.25, .044)
             pluck(start+i*.25, n, .076, -.33+.22*i, .145)
-    for at_time, n in [(5.75, 71), (6, 73), (7.5, 78), (11.5, 71), (13, 76), (15, 73),
-                       (16.5, 76), (18.5, 69), (20, 73), (21.5, 76), (25.75, 76),
+    for at_time, n in [(5.75, 71), (6, 73), (7.5, 78),
+                       (18.5, 69), (20, 73), (21.5, 76), (25.75, 76),
                        (32.5, 71), (33, 76), (36.25, 76), (38, 73), (41, 69),
                        (42, 73), (43, 76), (44.25, 78)]:
         tap(at_time, .047)
@@ -789,9 +818,14 @@ def compose(path):
         breeze = texture(.6, 39)*np.exp(-((t-.42)/.12)**2)*np.clip((.6-t)*20, 0, 1)
         add(change-.45, breeze, .023, -.33)
         add(change-.415, breeze, .016, .48)
-    # 在兩句示意文字之間留出換氣的空間，音樂隨第二句回來。
-    gap = np.arange(round(1.9*SR))/SR
-    mixdown[round(13.1*SR):15*SR] *= (1-.84*np.sin(math.pi*gap/1.9)**2)[:, None]
+    # 人聲置中，開口前漸降伴奏。換氣時保留輕拍，整句說完才回到原音量。
+    start = CHAPTERS[2]
+    voice = dictation_audio()
+    bed = mixdown[start*SR:start*SR+len(voice)]
+    bed *= np.interp(np.arange(len(voice))/SR,
+                     [0, .39, 1.71, 2.42, 3.38, 3.81, 5.13, 5.97],
+                     [1, .24, .24, .39, .39, .24, .24, 1])[:, None]
+    add(start, np.tanh(voice*2.1), .32)
     fade = times(.67)
     mixdown[-len(fade):] *= np.cos(fade/.67*math.pi/2)[:, None]**2
     pcm = np.rint(mixdown * (29000/np.max(np.abs(mixdown)))).astype("<i2")
@@ -818,7 +852,8 @@ def encode(path, score):
         "-i", "pipe:0", "-i", score, "-map_metadata", "-1",
         "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
         "-x264-params", "colorprim=bt709:transfer=bt709:colormatrix=bt709",
-        "-c:v", "libx264", "-preset", "fast", "-crf", "16", "-profile:v", "high",
+        # 限制峰值位元率時，多執行緒的畫格排程會影響量化。單執行緒可在同機逐位元重建。
+        "-c:v", "libx264", "-threads:v", "1", "-preset", "fast", "-crf", "16", "-profile:v", "high",
         "-level:v", "4.1", "-maxrate", "16M", "-bufsize", "20M", "-g", "60",
         "-af", f"volume={gain:.3f}dB", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
         "-ac", "2", "-movflags", "+faststart", path]
