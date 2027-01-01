@@ -20,16 +20,33 @@
 
 ## 實戰展示短片
 
-由 Codex（`ty-video`）剪輯製作的 **48 秒直式實戰短片**（`1080×1920`、30fps、`H.264` `yuv420p`＋`AAC` 48 kHz 雙聲道原創合成節拍與按鍵音效，約 `20.7 MiB`），全片僅使用白名單實機截圖與去隱私純鍵盤對照圖，完整呈現天音五大特色與大客製時代的分鐘級演進。
+**[觀看 48 秒直式短片｜換口氣，接著說](docs/demo/tianyin-showcase-vertical.mp4)**
 
-| 實戰短片封面預覽 | 6 段章節時間軸 |
+前 27 秒聚焦第 7 到第 10 輪更新。在支援即時通知的 Android 16 裝置上，點一下麥克風，狀態列與鍵盤上方都能看到音波。講到一半停下來換氣，下一句不用再按一次。切到英文鍵盤，刪除鍵也留在右上角。
+
+[<img src="docs/demo/tianyin-showcase-cover.png" width="270" alt="天音輸入法短片封面，點擊觀看新版影片" />](docs/demo/tianyin-showcase-vertical.mp4)
+
+| 時間 | 片中實戰 |
 | :---: | :--- |
-| <img src="docs/demo/tianyin-showcase-cover.png" width="260" alt="天音輸入法實戰短片直式封面" /> | **00:00–00:06｜開場**：天音輸入法、41 鍵大千注音、35,303 筆萌典成語與 4,698 筆台灣雙讀音<br>**00:06–00:15｜成語簡拼與記憶**：`ㄅㄓㄅㄐ` 首位「不知不覺」；`ㄕㄅㄍㄅ` 選一次「事倍功半」後重打即翻轉躍升首位<br>**00:15–00:23｜台灣雙讀音**：「綜」字 `ㄗㄨㄥˋ` 四聲首位與 `ㄗㄨㄥˉ` 一聲同頁並存，「綜合，研究，危險，」零選字連打<br>**00:23–00:31｜不跳鍵盤語音**：點右上麥克風即刻於原位開啟外層紅點聆聽列＋系統綠燈，內建 `VoiceEngine` 介面隔離與四類密碼防護<br>**00:31–00:40｜6 輪鍵盤大客製**：垂直參考線對比改前錯位與改後 4×12 嚴格對齊、第 6 輪右側標點改預設半形，以及 Chrome 網址列自由中英切換<br>**00:40–00:48｜四步開箱與收尾**：四步完成啟用、預設、詞庫與試打（主程式內建詞庫＋另裝 RIME 外掛），最後以 `ㄊㄧㄢㄧㄣ` 逐鍵亮燈「大客製時代來了・你的輸入法，由你定義」收尾 |
+| 00:00–00:04 | **換口氣，接著說**　連續聽寫、雙層音波與中英鍵盤 |
+| 00:04–00:11 | **聆聽提示**　從工具列啟動語音，比對 Android 16 狀態列麥克風膠囊與新版音波膠囊 |
+| 00:11–00:19 | **連續聽寫**　分兩段輸入「明天晚上一起吃飯」，第一段完成後 150 毫秒自動續錄。按停止可結束，長時間無聲也會自動收起 |
+| 00:19–00:27 | **中英鍵盤**　對照大千注音和英文大寫鍵位。輸入 `Hix`，按右上角刪除鍵，再用右側問號、驚嘆號打出 `Hi?!` |
+| 00:27–00:36 | **成語簡拼與記憶**　`ㄅㄓㄅㄐ` 打出「不知不覺」。`ㄕㄅㄍㄅ` 選過一次「事倍功半」，下次就排第一 |
+| 00:36–00:41 | **台灣雙讀音**　`ㄗㄨㄥˋ` 第一個就是「綜」，`ㄗㄨㄥˉ` 也能在第一頁找到 |
+| 00:41–00:48 | **四步開始打字**　啟用、設為預設、載入詞庫、試打。主程式內建台灣詞庫，另裝官方 RIME 外掛 |
 
-- 影片檔案：[docs/demo/tianyin-showcase-vertical.mp4](docs/demo/tianyin-showcase-vertical.mp4)
-- 封面圖：[docs/demo/tianyin-showcase-cover.png](docs/demo/tianyin-showcase-cover.png)
-- 20 格成片抽幀檢驗表：[docs/demo/storyboard-check.png](docs/demo/storyboard-check.png)
-- 可重現剪輯腳本：[scripts/render_showcase_video.py](scripts/render_showcase_video.py)（內建 17 張素材 SHA-256 與尺寸防呆鎖，可執行 `UV_PYTHON_PREFERENCE=only-managed uv run --script scripts/render_showcase_video.py` 一鍵重渲）
+短片以 14 張實機截圖剪輯。聽寫例句、音波起伏及按鍵過程為後製示意。可對照[麥克風膠囊](docs/m4-evidence/m4_22_voice_live_update_capsule.png)、[音波膠囊](docs/m4-evidence/m4_23_voice_waveform_capsule.png)和 [`Hi?!` 試打結果](docs/m4-evidence/m4_21_english_top_right_bksp_tap_test.png)三張實機原圖。
+
+影片為 1080 × 1920、每秒 30 幀、H.264 搭配 48 kHz 雙聲道 AAC，配樂與提示音由腳本合成。
+
+[封面原圖](docs/demo/tianyin-showcase-cover.png) · [24 格成片抽幀檢驗表](docs/demo/storyboard-check.png) · [剪輯腳本](scripts/render_showcase_video.py)
+
+在 macOS 安裝蘋方繁體、`DIN Alternate Bold`、`uv`、含 `libx264` 的 `ffmpeg` 和 `ffprobe` 後，於專案根目錄重建短片。腳本會先核對素材的 SHA-256 與尺寸，避免裁切範圍失準。
+
+```bash
+UV_PYTHON_PREFERENCE=only-managed uv run --script scripts/render_showcase_video.py
+```
 
 ---
 

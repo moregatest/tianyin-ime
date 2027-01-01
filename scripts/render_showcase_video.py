@@ -25,9 +25,9 @@ from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont
 DOCS = Path(__file__).resolve().parents[1] / "docs"
 OUT = DOCS / "demo"
 W, H, FPS, SR, END = 1080, 1920, 30, 48000, 48
-CHAPTERS = [0, 6, 15, 23, 31, 40, END]
-CHECKS = (4, 7.9, 10.8, 13.6, 16.9, 19.5, 22.3, 24.6, 26.5, 29.3,
-          32.2, 35.6, 37.9, 39.4, 40.7, 41.7, 42.9, 44, 45, 47.3)
+CHAPTERS = (0, 4, 11, 19, 27, 36, 41, END)
+CHECKS = (3.2, 5.3, 6.9, 8.2, 9.2, 11.9, 13.9, 15.8, 18.3, 22.1, 23.1, 24.2,
+          24.7, 26.3, 28.8, 31.8, 34.8, 37.4, 39.3, 41.6, 42.6, 43.9, 45, 47.5)
 INK, WHITE, SOFT = "#0D1117", "#F4F8FA", "#B3C5D2"
 AQUA, GOLD, RED = "#56EFED", "#FFBD65", "#FF746F"
 R = Image.Resampling
@@ -44,22 +44,10 @@ CUTS = {
         (1440, 3120), {'first': (193, 314, 1066, 583)}),
     "readme-assets/keyboard_after_c2_aligned.png": (
         "6dc978da363dda393dc3b3ca50411aa2029471a01eb6f20b0772d074c4ec25c9",
-        (1260, 840), {'new': (0, 0, 1260, 840), 'aligned': (0, 122, 1260, 704)}),
-    "readme-assets/keyboard_before_misaligned.png": (
-        "e00777818c62cd4343c2b9f83e56efd5a05748a526d47614b31eb893774734fb",
-        (1260, 961), {'old': (0, 131, 1260, 800)}),
-    "m4-evidence/m4_01_daqian_portrait.png": (
-        "4a50bf01aa7e4aac3a2f709f25846b220006d571c0ce960d8ec9e5952fccf17b",
-        (1440, 3120), {'idle': (0, 1876, 1440, 2954)}),
-    "m4-evidence/m4_04_voice_with_daqian.png": (
-        "c8d78faecc40e72879eaa5316391bc32fc43b79353f6f314565269f6aa6fb93d",
-        (1440, 3120), {'voice': (0, 1876, 1440, 2954), 'mic': (1174, 30, 1370, 114)}),
+        (1260, 840), {'aligned': (0, 122, 1260, 704)}),
     "m4-evidence/m4_07_zong4_fixed.png": (
         "6dfa04d325d0ad8a0a8a18d40b2e0227a057ff3bba88867bcd2a60f8d00e0c3a",
         (1440, 3120), {'four': (0, 1789, 1440, 2016)}),
-    "m4-evidence/m4_08_taiwan_readings_fixed.png": (
-        "6ae3f329c66f5cd3093beb3b252230916bc2541cc07bda64b7268674aa299f95",
-        (1440, 3120), {'phrase': (175, 183, 865, 346)}),
     "m4-evidence/m4_09_zong_dual_readings.png": (
         "ce3f8ea27af2ce77c47844c4a61a7a7ee0a17323fe33c84690a42bfbea882243",
         (1440, 3120), {'one': (0, 1789, 1440, 2016)}),
@@ -75,15 +63,18 @@ CUTS = {
     "m4-evidence/m4_13_setup_step4_try_keyboard.png": (
         "1337efaf627055b759aa4dbb7a663b650564b47c315c0941883e7c4fd697541d",
         (1440, 3120), {'step4': (270, 391, 1170, 721), 'trial': (0, 1006, 1440, 1560)}),
-    "m4-evidence/m4_14_main_quick_setup.png": (
-        "c866218b04697909c5eea8457b4c151a9d540798ae5252a2befac78a6f87ceea",
-        (1440, 3120), {'main': (0, 142, 1440, 556), 'reopen': (188, 548, 878, 668)}),
-    "m4-evidence/m4_18_chrome_url_daqian.png": (
-        "61c3f78105bd5fd646b9bde3c824501fcf39163cfd9325d6c9314c277e9b5ba1",
-        (1440, 3120), {'zhbar': (0, 156, 1440, 338), 'zh': (0, 1876, 1440, 2954)}),
-    "m4-evidence/m4_19_chrome_url_switch_en.png": (
-        "edb0afdd14a95cf670334ae24a6c8d201370710f081c989e301435f2e21b1030",
-        (1440, 3120), {'enbar': (0, 156, 1440, 338), 'en': (0, 1876, 1440, 2954)}),
+    "m4-evidence/m4_20_english_top_right_bksp_caps.png": (
+        "97e6da8d1a2a98e1445ba0dc0f79eb5a006fcad63b0a3a73494675f20139fa22",
+        (1440, 3120), {'caps': (0, 2001, 1440, 2950)}),
+    "m4-evidence/m4_21_english_top_right_bksp_tap_test.png": (
+        "112db1fa3dd341536fd7f5fa16cf11b6e3c45d8f0042a94301d04149aa2e9f01",
+        (1440, 3120), {'lower': (0, 2001, 1440, 2950), 'result': (96, 1274, 328, 1428)}),
+    "m4-evidence/m4_22_voice_live_update_capsule.png": (
+        "723715f7c8521495f7fc2783b4e9cca69352e79503fc682107472fad91e2be8f",
+        (1440, 3120), {'previous': (0, 2001, 1440, 2950), 'mic': (195, 31, 454, 115)}),
+    "m4-evidence/m4_23_voice_waveform_capsule.png": (
+        "619208c7c6620b5c7a00aff623013e8ecabd6228612af614576a3d0c9abf45ba",
+        (1440, 3120), {'listening': (0, 2001, 1440, 2950), 'chip': (170, 31, 429, 115), 'green': (1174, 30, 1370, 114)}),
     "m1-evidence/userdb_after_commit.png": (
         "15f7e3204b1195ff4e8f95d4dd30931f416ff3e987071a446f6215b8179e3a09",
         (1440, 3120), {'learned': (193, 314, 1066, 583)}),
@@ -256,7 +247,7 @@ def header(im, t):
             text(im, c, 145-10*pulse, 41, mix(SOFT, GOLD, pulse), 742+77*i)
     else:
         text(im, "天音輸入法", 145, 40, x=170, align="left")
-        label = ["", "成語簡拼", "台灣讀音", "內嵌語音", "鍵盤客製", "快速設定"][idx]
+        label = ["", "雙層音波", "連續聽寫", "中英鍵盤", "成語簡拼", "台灣讀音", "快速設定"][idx]
         text(im, f"0{idx}", 145, 48, AQUA, 696, face="num")
         line(im, (758, 124, 743, 165), "#597281", 3)
         text(im, label, 145, 40, SOFT, 981, align="right")
@@ -265,11 +256,11 @@ def header(im, t):
 def progress(im, t):
     d = ImageDraw.Draw(im)
     for j, (a, b) in enumerate(zip(CHAPTERS, CHAPTERS[1:])):
-        x = 78+156*j
-        d.rounded_rectangle((x, 1784, x+141, 1790), 3, "#344751")
+        x = 78+134*j
+        d.rounded_rectangle((x, 1784, x+120, 1790), 3, "#344751")
         part = clamp((t-a)/(b-a))
         if part:
-            d.rounded_rectangle((x, 1784, x+max(5, 141*part), 1790), 3,
+            d.rounded_rectangle((x, 1784, x+max(5, 120*part), 1790), 3,
                                 GOLD if j == 0 else AQUA)
 
 
@@ -358,26 +349,206 @@ def cap(im, s, x, y, w, dt):
     text(im, s, y-6+9*p, round(w*.54), INK if p else (AQUA if dt >= 0 else SOFT), x)
 
 
+# 依專案 ic_voice_wave_0..5 與 VoiceLiveUpdateSpec 的 6 組柱高製作動態示意。
+# 沒有真正的收音資料。只在示意鏡頭替換音柱，實機特寫保留截圖原貌。
+CHIP_BARS = ((4, 6, 8, 6, 4), (5, 11, 8, 10, 5), (7, 13, 18, 11, 6),
+             (6, 10, 14, 18, 8), (10, 18, 13, 19, 9), (12, 16, 21, 15, 11))
+
+
+def level(t):
+    """兩句之間留白，讓音柱起伏、逐字出現與底音停頓對上。"""
+    a = t % 3.5
+    gate = smooth((a-.22)/.26)*smooth((2.17-a)/.27)
+    return gate*(.55+.28*math.sin(a*9)+.14*math.sin(a*21))
+
+
+def animated_voice(t):
+    chip = SHOTS["chip"].copy()
+    keys = SHOTS["listening"].copy()
+    step = math.floor(t/.26)
+    v = level(step*.26)
+    index = 0 if v < .14 else 1 if v < .36 else (2 if v < .68 else 4) + step % 2
+    # 狀態列每 260 毫秒刷新一次，鍵盤音柱則逐格平滑改變。
+    def bars(layer, box, levels):
+        x, y, w, h = box
+        bg = layer.getpixel((x, y))
+        ink = layer.getpixel((x+w//2, y+h//2))
+        band = Image.new("RGB", (w*4, h*4), bg)
+        d = ImageDraw.Draw(band)
+        gap = band.width/5
+        radius = gap*.27
+        for i, height in enumerate(levels):
+            cx = (i+.5)*gap
+            half = max(radius, height*2)
+            d.rounded_rectangle((cx-radius, 2*h-half, cx+radius, 2*h+half),
+                                round(radius), fill=ink)
+        layer.paste(band.resize((w, h), R.LANCZOS), (x, y))
+
+    bars(chip, (23, 18, 45, 48), [h*1.86 for h in CHIP_BARS[index]])
+    energy = level(t)
+    heights = []
+    for i, weight in enumerate((.48, .85, 1, .82, .52)):
+        osc = .5+.5*math.sin(11*t+i*1.15)
+        heights.append(98*min(1, .18+weight*(.14+.86*energy)*(.45+.55*osc)))
+    bars(keys, (28, 18, 98, 104), heights)
+    return chip, keys
+
+
+def capsule(im, chip, x, y, w, alpha=1):
+    h = round(chip.height*w/chip.width)
+    layer = chip.resize((w, h), R.LANCZOS)
+    layer.putalpha(corners(w, h, h//2))
+    at(im, layer, x, y, alpha)
+
+
+def signal(im, t, y, strength):
+    """青藍與琥珀色的聲紋帶。"""
+    field = Image.new("RGBA", (W*2, 660))
+    d = ImageDraw.Draw(field)
+    for i in range(93):
+        v = i/92
+        x = W*2*v
+        a = .5+.5*math.sin(t*7+v*45)
+        b = .5+.5*math.cos(t*5-v*15)
+        h = 10+(50+190*strength)*(.15+.85*b)*(.24+.76*a)
+        d.rounded_rectangle((x-6, 330-h, x+6, 330+h), 6,
+                            (*mix(AQUA, GOLD, smooth((v-.4)*4)), 204))
+    at(im, field.resize((W, 330), R.LANCZOS), 540, y)
+
+
 def opening(im, t):
-    waves(im, t, 962)
-    e = enter(t+.1, .75)
-    text(im, "天音", 370+80*(1-e), 177, AQUA, 77, align="left", stroke=1)
-    text(im, "輸入法", 370+80*(1-e), 177, WHITE, 438, align="left", stroke=1)
-    text(im, "專為台灣注音打造的開源鍵盤", 551, 54, x=80, align="left",
-         alpha=enter(t-.15, .65))
-    push = smooth(t/6)
-    w = round(824 + push*57 + 46*e)
-    phone = device(SHOTS["new"], w, 44, 22)
-    phone = phone.rotate(-8+4.8*push, R.BICUBIC, expand=True)
-    at(im, phone, 540, 1000+114*(1-e)-18*math.sin(.9*t))
-    for i, (n, label) in enumerate([("35,303", "筆萌典四字成語"), ("4,698", "筆台灣雙讀音")]):
-        x = 79+i*524
-        e = enter(t-1.45-.5*i, .66)
-        text(im, n, 1489+42*(1-e), 132, GOLD, x, align="left", alpha=e, face="num")
-        text(im, label, 1603+42*(1-e), 43, WHITE, x, align="left", alpha=e)
-    if t > 1.45:
-        line(im, (531, 1432, 531, 1432+194*enter(t-1.45)), "#36505D", 2)
-    text(im, "41 鍵大千注音   ·   語音輸入不跳鍵盤", 1713, 44, AQUA, alpha=enter(t-2.65))
+    e = enter(t+.15, .75)
+    text(im, "天音", 358+65*(1-e), 177, AQUA, 80, align="left", stroke=1)
+    text(im, "輸入法", 358+65*(1-e), 177, WHITE, 442, align="left", stroke=1)
+    text(im, "換口氣，接著說", 558, 92, GOLD, x=85, align="left",
+         alpha=enter(t-.1, .54))
+    chip, keys = animated_voice(t+.95)
+    signal(im, t, 812, .42+.55*level(t+.95))
+    capsule(im, chip, 540, 812, 540+round(48*e))
+    push = smooth(t/4)
+    w = round(858+45*e+26*push)
+    phone = device(keys, w, 41, 21).rotate(5-2.8*push, R.BICUBIC, expand=True)
+    at(im, phone, 540, 1300+68*(1-e)-13*math.sin(t))
+    text(im, "連續聽寫   ·   雙層音波   ·   中英鍵盤", 1716, 46, WHITE,
+         alpha=enter(t-.84))
+
+
+def speech(im, t):
+    y = 1192
+    if t < 2:
+        headline(im, t, "點一下麥克風", "鍵盤留在原地")
+        w = round(865+55*smooth(t/2))
+        at(im, device(SHOTS["lower"], w, 30, 18), 540, y)
+        x = 540+w*(1230/1440-.5)
+        cy = y-w*(949/2-71)/1440
+        text(im, "從工具列直接開始聽寫", 743, 54, GOLD, 87, align="left",
+             alpha=enter(t-.16))
+        line(im, (680, 743, x, 743, x, cy-60), GOLD, 4)
+        focus(im, (x-45, cy-41, x+45, cy+41), GOLD, enter(t-.35))
+        touch(im, x, cy, t-1.75)
+        text(im, "啟動遇到暫時錯誤，會自動重試一次", 1650, 48, SOFT)
+        return
+    latest = t >= 3.5
+    dt = t-3.5 if latest else t-2
+    if latest:
+        headline(im, dt, "上看狀態列", "下看鍵盤音波")
+        # 換成新版時先停一拍給觀眾看未加動畫的實機圖。
+        if dt < .8:
+            chip, keys = SHOTS["chip"], SHOTS["listening"]
+        else:
+            chip, keys = animated_voice(dt-.8)
+        label = "第 10 輪  ·  上下兩處都隨音量跳動"
+    else:
+        headline(im, dt, "開始聽寫", "頂端就有提示")
+        chip, keys = SHOTS["mic"], SHOTS["previous"]
+        label = "第 8 輪  ·  Android 16 聆聽膠囊"
+    text(im, "狀態列", 731, 46, SOFT, 88, align="left")
+    capsule(im, chip, 538, 731, 464)
+    if latest:
+        capsule(im, SHOTS["green"], 904, 731, 180, enter(dt))
+    at(im, device(keys, 920, 30, 18), 540, y)
+    if latest:
+        # 保留圖示右側與「聆」之間的空隙，邊框只從上下收攏。
+        pad = round(10*(1-enter(dt-.28)))
+        if dt >= .28:
+            focus(im, (88, 896-pad, 169, 972+pad), RED, width=4)
+        focus(im, (336, 679, 435, 783), GOLD, enter(dt-.1), 34)
+    text(im, label, 1627, 46, AQUA if latest else GOLD)
+    if latest and dt >= .8:
+        text(im, "音波動態示意", 1711, 35, SOFT)
+
+
+def dictation(im, t):
+    headline(im, t, "說完一句", "自動接著聽")
+    chip, keys = animated_voice(t)
+    if t >= 7:
+        chip, keys = SHOTS["chip"], SHOTS["listening"]
+    capsule(im, chip, 792, 695, 387)
+    text(im, "連續聽寫示意", 695, 46, SOFT, 91, align="left")
+    # 示意文字放在實機鍵盤外，與實測結果分開。
+    count = sum(t >= k for k in (.5, .87, 1.24, 1.61, 4, 4.37, 4.74, 5.11))
+    for i, c in enumerate("明天晚上一起吃飯"[:count]):
+        text(im, c, 874, 101, WHITE if i < 4 else AQUA, 139+i*108)
+    if (t*2) % 1 < .65:
+        line(im, (85+count*108, 822, 85+count*108, 929), GOLD, 6)
+    line(im, (83, 980, 994, 980), "#375769")
+    at(im, device(keys, 882, 26, 17), 540, 1332)
+    if t < 2:
+        caption = "第一句先轉成文字"
+    elif t < 3.7:
+        caption = "150 毫秒後自動續錄"
+    elif t < 5.65:
+        caption = "換口氣，繼續說下一句"
+    else:
+        caption = "講完按停止，長時間無聲也會自動收起"
+        focus(im, (767, 1052, 864, 1120), GOLD, enter(t-5.65))
+        touch(im, 814, 1085, t-7.5)
+    text(im, caption, 1710, 46, GOLD)
+
+
+# 英文驗收實打順序，座標以裁好的原始鍵盤為準。聲音、點按和示意文字共用時間。
+KEY_EVENTS = ((.25, 786, 422, "H"), (.75, 958, 208, "Hi"), (1.25, 425, 628, "Hix"),
+              (1.85, 1362, 242, "Hi"), (2.35, 1362, 444, "Hi?"), (2.85, 1362, 650, "Hi?!"))
+
+
+def keyboards(im, t):
+    if t < 3.5:
+        text(im, "中英切換", 324, 116, WHITE, 82, align="left")
+        text(im, "刪除鍵都在右上", 467, 116, AQUA, 82, align="left")
+        w = 872
+        for j, (src, title, y) in enumerate([
+                (SHOTS["aligned"], "41 鍵大千注音   /   4 排 12 欄", 874),
+                (SHOTS["caps"].crop((0, 140, 1440, 748)), "英文大寫   /   三排同步切換", 1454)]):
+            e = .33+.67*enter(t-.49*j)
+            text(im, title, 590+588*j, 45, SOFT, 102, align="left", alpha=e)
+            at(im, device(src, w, 20), 540, y+33*(1-e), e)
+            top = y-src.height*w/(2*src.width)
+            focus(im, (881, top+5, 971, top+(117 if j else 97)), GOLD, enter(t-.93))
+            if j:
+                focus(im, (881, top+126, 971, top+364), AQUA, enter(t-2))
+        line(im, (926, 1101, 926, 1101+138*enter(t-1.12)), GOLD, 3)
+        return
+    dt = t-3.5
+    headline(im, dt, "打錯了？", "按右上角刪除")
+    step = sum(dt >= event[0] for event in KEY_EVENTS)
+    src = SHOTS["caps" if dt < .69 else "lower"]
+    w, y = 926, 1234
+    at(im, device(src, w, 30, 18), 540, y)
+    if step:
+        start, px, py, result = KEY_EVENTS[step-1]
+        x = 540+(px-720)*w/1440
+        cy = y+(py-474.5)*w/1440
+        focus(im, (x-42, cy-44, x+42, cy+44), GOLD if step <= 4 else AQUA)
+        touch(im, x, cy, dt-start)
+        if dt < 3.25:
+            text(im, result, 726, 157, RED if step == 3 else WHITE, 88, align="left")
+    if dt >= 3.25:
+        text(im, "實機結果", 725, 61, AQUA, 88, align="left")
+        at(im, device(SHOTS["result"], 357, 18, 12), 795, 722)
+    else:
+        text(im, "按鍵示意", 730, 44, SOFT, 969, align="right")
+    text(im, "右側就有半形問號和驚嘆號" if step >= 5 else "先打 Hix，再刪掉多出的 x",
+         1677, 52, SOFT)
 
 
 def idioms(im, t):
@@ -385,7 +556,7 @@ def idioms(im, t):
     dt = t % 3
     entry = enter(dt, .52)
     title, sub, code, word, shot, foot = [
-        ("四字成語", "只打四個聲母", "ㄅㄓㄅㄐ", "不知不覺", "bu", "只按四下，第一個就是「不知不覺」"),
+        ("四字成語", "只打四個聲母", "ㄅㄓㄅㄐ", "不知不覺", "bu", "內建 35,303 筆萌典四字成語"),
         ("同一組聲母", "這次選第二個", "ㄕㄅㄍㄅ", "事倍功半", "first", "點選第二個候選詞「事倍功半」"),
         ("再打一次", "它就排第一", "ㄕㄅㄍㄅ", "事倍功半", "learned", "選過一次，鍵盤就記住你的偏好"),
     ][i]
@@ -410,130 +581,28 @@ def idioms(im, t):
 
 
 def readings(im, t):
-    if t < 5.5:
-        headline(im, t, "「綜」怎麼打？", "兩種讀音都行")
-        for j, (note, label, key, c) in enumerate([
-                ("ㄗㄨㄥˋ", "四聲，排第一", "four", AQUA),
-                ("ㄗㄨㄥˉ", "一聲，也在同一頁", "one", GOLD)]):
-            dt = t-(.25 if j == 0 else 2.55)
-            e = enter(dt, .54)
-            e = .34+.66*e if j else e
-            y = 733+j*443+44*(1-e)
-            text(im, note, y, 90, c, 93, align="left", alpha=e)
-            text(im, label, y, 46, WHITE, 983, align="right", alpha=e)
-            w = 888+round(26*smooth(dt/2.5))
-            at(im, device(SHOTS[key], w, 17), 540, y+193, e)
-            left = 540-w/2+w*(1082 if j else 0)/1440
-            if e == 1:
-                focus(im, (left+2, y+179, left+w*212/1440, y+261), c, enter(dt-.58), 13)
-        text(im, "教育部正音與日常口語，兩種都保留", 1598, 50, SOFT,
-             alpha=enter(t-2.68))
-    else:
-        dt = t-5.5
-        headline(im, dt, "三個詞連著打", "不用手動選字")
-        waves(im, t, 970, .32)
-        for j, word in enumerate(("綜合", "研究", "危險")):
-            e = enter(dt-.2-.3*j)
-            text(im, word, 915+42*(1-e), 118, WHITE, 223+j*316, alpha=e, stroke=1)
-            line(im, (108+j*316, 1043, 108+j*316+233*e, 1043), GOLD, 6)
-        e = enter(dt-.9, .45)
-        at(im, device(SHOTS["phrase"], round(848+48*e)), 540, 1351+40*(1-e), e)
-        text(im, "連標點一起輸入", 1610, 50, SOFT, alpha=e)
-
-
-def speech(im, t):
-    headline(im, t, "按一下就能說", "鍵盤留在原地")
-    live = t >= 2.5
-    e = enter(t-2.5)
-    if live:
-        # 系統綠燈只取原生綠色膠囊，四角不顯示狀態列底色。
-        lamp = SHOTS["mic"].convert("RGBA")
-        lamp.putalpha(corners(196, 84, 42))
-        at(im, lamp, 878, 718, e)
-        text(im, "聆聽中", 716, 50, RED, 96, align="left", alpha=e)
-        d = ImageDraw.Draw(im)
-        for i in range(41):
-            amp = (math.sin(i*.43+8*t)+math.cos(i*.23+5*t))**2
-            x = 294+11*i
-            b = 3 + (10+13*amp)*math.sin(math.pi*i/40)*e
-            d.rounded_rectangle((x, 718-b, x+5, 718+b), 3, mix(AQUA, GOLD, i/40))
-    else:
-        text(im, "點右上角的麥克風", 718, 52, GOLD, 87, align="left", alpha=enter(t-.3))
-        line(im, (560, 718, 868, 718, 868, 792), GOLD, 4)
-    w = round(864+58*smooth(t/2.45))
-    y = 1180
-    at(im, device(SHOTS["voice" if live else "idle"], w, 31, 19), 540, y)
-    top = y-w*539/1440
-    if live:
-        focus(im, (91, top+9, 279, top+81), RED, e)
-        focus(im, (413, top+592, 753, top+665), AQUA, enter(t-3.5))
-    else:
-        x = 540+w*(1230/1440-.5)
-        focus(im, (x-45, top+6, x+45, top+84), GOLD, enter(t-.57))
-        touch(im, x, top+43, t-2.18)
-    if t < 4.5:
-        text(im, "41 鍵大千注音，全程留在畫面上", 1652, 48, SOFT)
-    else:
-        text(im, "四類密碼欄位都會停用語音", 1634, 52, WHITE, alpha=enter(t-4.5))
-        text(im, "透過 VoiceEngine 介面隔離語音引擎", 1716, 37, SOFT,
-             alpha=enter(t-4.66))
-
-
-def grids(im, t):
-    text(im, "從錯位到對齊", 322, 115, x=77, align="left", stroke=0)
-    text(im, "6 輪實機微調，刪除鍵移到右上只花 15 分鐘", 456, 43, AQUA, 80, align="left")
-    for j, (label, detail, key, y, c) in enumerate([
-            ("改前", "首排 12 欄，下方 10 欄", "old", 846, RED),
-            ("改後", "4 排 × 12 欄，直向對齊", "aligned", 1422, AQUA)]):
-        dt = t-(.08 if j == 0 else 1.72)
-        e = .32+.68*enter(dt) if j else enter(dt)
-        caption = 548 if not j else 1154
-        text(im, label, caption, 49, c, 99, align="left", alpha=e)
-        text(im, detail, caption, 42, WHITE, 277, align="left", alpha=e)
-        w = 869
-        at(im, device(SHOTS[key], w, 15, 12), 540, y+36*(1-e), e)
-        top = y-w*SHOTS[key].height/2520
-        left = 540-w/2
-        # 以首排實際欄寬 8.2% 為基準，兩張圖的參考線落在完全相同的位置。
-        d = ImageDraw.Draw(im, "RGBA")
-        for col in range(1, 12):
-            x = round(left+w*.082*col)
-            opacity = (185 if col in (3, 7, 10) else 86) * (1-.61*smooth(t-4.3))
-            span = round(2*(y-top-4)*smooth((dt-.36-col*.035)/.7))
-            for a in range(0, span, 18):
-                d.line((x, top+5+a, x, top+5+min(a+11, span)),
-                       (*rgb(c), round(opacity)), 3)
-        if j and t >= 4:
-            focus(im, (left+.902*w, top+3, left+w-3, top+99), GOLD, enter(t-4))
-            focus(im, (left+.82*w, top+101, left+w-3, top+396), AQUA, enter(t-4.3))
-    # 對齊實照是第 5 輪，畫面中的全形鍵帽之後才換成半形。
-    if t < 4:
-        text(im, "第 5 輪對齊 12 欄，縮短行距、放大到 21sp", 1711, 41, SOFT,
-             alpha=enter(t-.6))
-    else:
-        text(im, "第 6 輪再把右側標點改為預設半形", 1711, 46, AQUA,
-             alpha=enter(t-4, .25))
-
-
-def browser(im, t):
-    english = t >= 1.5
-    headline(im, t, "在網址列", "中英也能切換")
-    key = "en" if english else "zh"
-    w = round(890+31*smooth(t/3))
-    at(im, device(SHOTS[key+"bar"], w, 24, 9), 540, 732)
-    at(im, device(SHOTS[key], w, 30, 18), 540, 1220)
-    if not english:
-        focus(im, (313, 1450, 400, 1545), GOLD, enter(t-.3))
-        touch(im, 357, 1497, t-1.23)
-    else:
-        focus(im, (416, 1440, 756, 1534), AQUA, enter(t-1.5))
-    text(im, "已切到英文鍵盤" if english else "輕點地球鍵", 1692, 51, GOLD if not english else AQUA)
+    headline(im, t, "「綜」怎麼打？", "兩種讀音都行")
+    for j, (note, label, key, c) in enumerate([
+            ("ㄗㄨㄥˋ", "四聲，排第一", "four", AQUA),
+            ("ㄗㄨㄥˉ", "一聲，也在同一頁", "one", GOLD)]):
+        dt = t-(.25 if j == 0 else 2)
+        e = enter(dt, .54)
+        e = .34+.66*e if j else e
+        y = 733+j*443+44*(1-e)
+        text(im, note, y, 90, c, 93, align="left", alpha=e)
+        text(im, label, y, 46, WHITE, 983, align="right", alpha=e)
+        w = 888+round(26*smooth(dt/2.5))
+        at(im, device(SHOTS[key], w, 17), 540, y+193, e)
+        left = 540-w/2+w*(1082 if j else 0)/1440
+        if e == 1:
+            focus(im, (left+2, y+179, left+w*212/1440, y+261), c, enter(dt-.58), 13)
+    text(im, "保留原有讀音，再補入 4,698 筆台灣讀音", 1598, 44, SOFT, alpha=enter(t-1))
 
 
 def setup(im, t):
     text(im, "四步開始打字", 330, 118, x=77, align="left", stroke=0)
     text(im, "主程式內建台灣詞庫，另裝 RIME 外掛", 472, 47, AQUA, 80, align="left")
-    change = (0, 1, 2, 3.5, 4.5)
+    change = (0, 1, 2, 3.25)
     stage = sum(t >= p for p in change)-1
     e = enter(t-change[stage], .26)
     d = ImageDraw.Draw(im)
@@ -548,18 +617,14 @@ def setup(im, t):
     if stage < 3:
         w = round((826 if stage == 2 else 889)+22*e)
         at(im, device(SHOTS[f"step{stage+1}"], w), 540, 1291+29*(1-e))
-    elif stage == 3:
+    else:
         at(im, device(SHOTS["step4"], 872), 540, 1056+22*(1-e))
         at(im, device(SHOTS["trial"], 872), 540, 1450+22*(1-e))
-    else:
-        at(im, device(SHOTS["main"], 894), 540, 1040+17*(1-e))
-        at(im, device(SHOTS["reopen"], 894), 540, 1339+17*(1-e))
-        text(im, "從首頁就能重開導引", 1600, 59, GOLD, alpha=e)
 
 
 def ending(im, t):
     waves(im, t+1, 1300, .72)
-    text(im, "大客製時代來了", 465, 63, GOLD, alpha=enter(t))
+    text(im, "七天，十輪實機微調", 465, 63, GOLD, alpha=enter(t))
     for j, s in enumerate(("你的輸入法", "由你定義")):
         e = enter(t-.2*j)
         text(im, s, 720+200*j+60*(1-e), 160, WHITE if not j else AQUA,
@@ -572,18 +637,19 @@ def ending(im, t):
 def frame(t, cover=False):
     im = BG.copy()
     header(im, t)
-    for start, scene in reversed([(0, opening), (6, idioms), (15, readings), (23, speech),
-                                  (31, grids), (37, browser), (40, setup), (45.5, ending)]):
-        if t >= start:
-            scene(im, t-start)
-            break
+    scenes = (opening, speech, dictation, keyboards, idioms, readings, setup)
+    idx = sum(t >= v for v in CHAPTERS[1:-1])
+    if t >= 45.5:
+        ending(im, t-45.5)
+    else:
+        scenes[idx](im, t-CHAPTERS[idx])
     if not cover:
         progress(im, t)
     return im
 
 
 def sheet(images, path):
-    board = Image.new("RGB", (4*379+18, 5*702+18), "#03070A")
+    board = Image.new("RGB", (4*379+18, math.ceil(len(CHECKS)/4)*702+18), "#03070A")
     d = ImageDraw.Draw(board)
     for i, (t, im) in enumerate(zip(CHECKS, images, strict=True)):
         x = 18+(i%4)*379
@@ -596,7 +662,7 @@ def sheet(images, path):
 def preflight():
     for s in ("ㄅㄆㄇㄈ", "ㄗㄨㄥˋ", "ㄗㄨㄥˉ", "綜", "刪除鍵"):
         lettering(s, 80, WHITE, "Semibold", 0)
-    for t in CHECKS:
+    for t in (*CHECKS, 16.9, 17.8, 24.9, 25.4):
         frame(t)
     print(f"素材 {len(CUTS)} 張，字形與字級 {check_letter.cache_info().currsize} 組通過", flush=True)
 
@@ -604,7 +670,7 @@ def preflight():
 def preview():
     folder = Path(tempfile.mkdtemp(prefix="tianyin-preview-"))
     print(folder, flush=True)
-    frame(4, True).save(folder/"cover.png")
+    frame(3.2, True).save(folder/"cover.png")
     sheet(map(frame, CHECKS), folder/"board.png")
 
 
@@ -700,27 +766,32 @@ def compose(path):
                 hat = (noise-np.roll(noise, 1))*np.exp(-t*56)
                 add(start+.26+i*.5, hat, .022 if i % 2 == 0 else .014, .36*(-1)**i)
         # 讓按鍵提示音占前景，其他小節用切分音回應。
-        if bar not in (0, 3, 4, 5, 12, 20, 21, 22):
+        if bar not in (0, 2, 5, 6, 7, 11, 12, 13, 14, 15, 20, 21, 22):
             for i, pos in enumerate(((.25, .875, 1.5), (.375, 1.25, 1.75))[bar % 2]):
                 degree = ((1, 3, 2), (0, 2, 1), (3, 2, 0))[bar % 3][i]
                 pluck(start+pos, chord[degree]+(12 if i == 1 else 0),
                       .056 if i == 0 else .046, .3*(-1)**i, .21)
-    for start, notes in [(.5, [66, 69, 73, 76]), (6.25, [64, 68, 69, 73]),
-                         (9.25, [69, 64, 66, 64])]:
+    for start, notes in [(.5, [66, 69, 73, 76]), (27.25, [64, 68, 69, 73]),
+                         (30.25, [69, 64, 66, 64])]:
         for i, n in enumerate(notes):
             tap(start+i*.25, .044)
             pluck(start+i*.25, n, .076, -.33+.22*i, .145)
-    for at_time, n in [(11.5, 71), (12, 76), (15.25, 78), (17.55, 76), (20.7, 73),
-                       (21, 76), (21.3, 80), (25.5, 73), (25.64, 78), (32.75, 73),
-                       (35, 76), (38.5, 71), (40, 66), (41, 69), (42, 73),
-                       (43.5, 76), (44.5, 78)]:
+    for at_time, n in [(5.75, 71), (6, 73), (7.5, 78), (11.5, 71), (13, 76), (15, 73),
+                       (16.5, 76), (18.5, 69), (20, 73), (21.5, 76), (25.75, 76),
+                       (32.5, 71), (33, 76), (36.25, 76), (38, 73), (41, 69),
+                       (42, 73), (43, 76), (44.25, 78)]:
         tap(at_time, .047)
         pluck(at_time, n, .067, .16, .16)
-    for change in [6, 15, 23, 31, 37, 40, 45.5]:
+    for pos, *_ in KEY_EVENTS:
+        tap(22.5+pos, .083)
+    for change in [4, 7.5, 11, 19, 22.5, 27, 36, 41, 45.5]:
         t = times(.6)
         breeze = texture(.6, 39)*np.exp(-((t-.42)/.12)**2)*np.clip((.6-t)*20, 0, 1)
         add(change-.45, breeze, .023, -.33)
         add(change-.415, breeze, .016, .48)
+    # 在兩句示意文字之間留出換氣的空間，音樂隨第二句回來。
+    gap = np.arange(round(1.9*SR))/SR
+    mixdown[round(13.1*SR):15*SR] *= (1-.84*np.sin(math.pi*gap/1.9)**2)[:, None]
     fade = times(.67)
     mixdown[-len(fade):] *= np.cos(fade/.67*math.pi/2)[:, None]**2
     pcm = np.rint(mixdown * (29000/np.max(np.abs(mixdown)))).astype("<i2")
@@ -810,7 +881,7 @@ def main():
         cover = folder/"tianyin-showcase-cover.png"
         board = folder/"storyboard-check.png"
         score = folder/"score.wav"
-        frame(4, True).save(cover)
+        frame(3.2, True).save(cover)
         compose(score)
         encode(video, score)
         verify(video)
