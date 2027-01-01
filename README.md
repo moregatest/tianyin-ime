@@ -1,8 +1,8 @@
 # 天音輸入法（Tianyin IME）
 
 > **大客製時代已經來臨。**  
-> 過去我們只能被動忍受大廠輸入法的「最大公約數」——台灣注音缺字、沒有四字成語簡拼、按語音就強制跳離鍵盤、大千鍵位歪斜、刪除鍵不在順手的位置。  
-> **天音輸入法**用短短不到三天的實戰證明：透過開源原生骨幹加上 AI 代理協作與實機驗證迴圈，個人專屬的原生 Android 輸入法已能做到「**說出手感痛點 → 分鐘級改碼、跑測試、上機驗收、推上雲端**」。
+> 過去我們只能被動忍受大廠輸入法的「最大公約數」——台灣注音缺字、沒有四字成語簡拼、按語音就強制跳離鍵盤、大千鍵位歪斜、刪除鍵不在順手的位置、講長話換口氣就被系統切斷。  
+> **天音輸入法**用一週 10 輪實機微調證明：透過開源原生骨幹加上 AI 代理協作與實機驗證迴圈，個人專屬的原生 Android 輸入法已能做到「**說出手感痛點 → 分鐘級改碼、跑測試、上機驗收、推上雲端**」。
 
 ---
 
@@ -51,17 +51,22 @@
 | :---: | :---: | :---: |
 | <img src="docs/m4-evidence/m4_07_zong4_fixed.png" width="240" alt="輸入ㄗㄨㄥˋ第一候選即為綜" /> | <img src="docs/m4-evidence/m4_09_zong_dual_readings.png" width="240" alt="上屏綜字同時輸入一聲ㄗㄨㄥˉ候選列也找得到綜" /> | <img src="docs/m4-evidence/m4_08_taiwan_readings_fixed.png" width="240" alt="連續打出綜合研究危險並維持不知不覺簡拼首位" /> |
 
-### 3. 不跳離鍵盤的一鍵內嵌語音
+### 3. 不跳鍵盤的一鍵連續語音 × Android 16 動態音波膠囊／原子島
 
-工具列右側常駐 🎤 麥克風鈕，點擊後**全程留在天音鍵盤不切換系統輸入法**，於 `KawaiiBarComponent` 最外層置頂顯示紅點 `● 聆聽中…` 覆蓋列（附「停止」與「取消」鍵，不被候選列或符號頁遮擋）。底層採介面隔離 `VoiceEngine`（現接 `AndroidSpeechVoiceEngine` `zh-TW`，預留日後無縫抽換離線 `SherpaOnnxVoiceEngine`），並具備輪次隔離防串音、8 秒逾時保護與四類密碼欄守門。
+工具列右側常駐 🎤 麥克風鈕，點擊後**全程留在天音鍵盤不切換系統輸入法**，並同時具備三層原生升級：
 
-| 工具列常駐麥克風鍵 | 點擊即錄、不跳離 41 鍵大千注音 |
+- **Android 16 狀態列膠囊／OriginOS 原子島**：透過 `microphone` 前景服務 `VoiceLiveUpdateService` 與 Android 16（API 36）`POST_PROMOTED_NOTIFICATIONS`、`setRequestPromotedOngoing(true)`、`setShortCriticalText`（`啟動中`／`聆聽中`／`辨識中`），由系統層原生繪製頂部黑色膠囊與原子島；左側配置 6 幀單色向量音波（`ic_voice_wave_0..5`），依說話音量 `rmsDb` 採 260ms 智慧節流即時波動。
+- **鍵盤原位 60fps 動態音波覆蓋列**：於 `KawaiiBarComponent` 最外層置頂顯示原生自繪 `VoiceWaveformView` 音波柱、即時辨識預覽與「停止」「取消」按鈕。
+- **按停止才結束的連續聽寫與高韌性防護**：單句上屏後 150ms 無縫自動續錄（含 600ms 自家上屏游標保護窗、換氣停頓靜默續接與連續無聲自動省電收起）；內建 `VoiceEngine` 介面隔離、輪次隔離、啟動期暫態 250ms 自動重試、收尾部分文字救援與四類密碼欄守門。
+
+| 工具列常駐麥克風鍵 | 頂部動態音波膠囊／原子島 × 鍵盤 60fps 音波列 |
 | :---: | :---: |
-| <img src="docs/m4-evidence/m4_01_daqian_portrait.png" width="300" alt="工具列右側常駐麥克風鍵與收起鍵盤鍵並存" /> | <img src="docs/m4-evidence/m4_04_voice_with_daqian.png" width="300" alt="41鍵大千注音上點按麥克風顯示外層紅色聆聽覆蓋列與系統綠燈" /> |
+| <img src="docs/m4-evidence/m4_01_daqian_portrait.png" width="280" alt="工具列右側常駐麥克風鍵與收起鍵盤鍵並存" /> | <img src="docs/m4-evidence/m4_23_voice_waveform_capsule.png" width="280" alt="Android 16 狀態列動態音波黑色膠囊與鍵盤上方60fps紅色音波柱上下呼應" /> |
 
-### 4. 41 鍵標準大千注音 × 4×12 嚴格直向對齊
+### 4. 中英統一右上角刪除鍵 × 41 鍵大千 4×12 嚴格直向對齊
 
-原生 Kotlin 實作 37 個注音符號＋4 個聲調鍵，依輸入法與受限欄位自動切換／安全回退（四類密碼與強制英文欄同步附加欄位限定 `CapabilityFlag.Disable` 防注音攔截），底列中文標點走 RIME 原生 `<`／`>` 鍵碼確保在 `fluency_editor` 下絕不丟失尚未上屏的組字。
+- **中文 41 鍵標準大千注音**：原生 Kotlin 實作 37 個注音符號＋4 個聲調鍵，4 排 12 欄 0 誤差直向對齊（第 1 排最右為 `⌫`，第 2–4 排右側 6 顆預設半形標點 `/` `?` `:` `!` `(` `)` 且長按提供對應全形），底列純淨中文逗號／句號走 RIME 原生 `<`／`>` 鍵碼確保在 `fluency_editor` 下絕不丟字。
+- **英文 QWERTY 同步比照右上角刪除鍵**：第 1 排 `Q–P` 右側配置 `11.0%` `⌫`，第 2–3 排右側同位配置垂直對齊的半形 `?` 與 `!`（長按提供延伸標點），底列同樣採用純淨逗號鍵帽，中英切換零肌肉記憶落差；依輸入法與受限欄位自動切換（放行 Chrome 網址列中英切換，四類密碼與強制英文欄附加 `CapabilityFlag.Disable` 防攔截）。
 
 ### 5. APK 內建台灣詞庫 × 四步開箱導引精靈
 
@@ -73,7 +78,7 @@
 
 ---
 
-## 大客製時代實錄：這幾天的 6 輪實機微調演進（2026-12-26 ～ 2026-12-28）
+## 大客製時代實錄：10 輪實機微調演進（2026-12-26 ～ 2027-01-01）
 
 最能體現「大客製時代」威力的，不是第一版做出來，而是**親自拿著手機試打、隨時講出一句直覺回饋，十幾分鐘內就完成根因排查、程式修補、單元測試、真機驗證與雲端更新**：
 
@@ -88,9 +93,9 @@
 | **微調 #7**<br>12-31 14:03（10 分鐘） | 「英文排版也要比照中文，刪除鍵也在右上；語音輸入的按鈕有時候會回報失敗」 | 英文 `TextKeyboard` 改為右上角 `⌫`＋右側垂直半形標點欄（`⌫`／`?`／`!` 同位對齊）＋底列純淨逗號並修正大小寫更新；語音強化 4 項根因（結果後即時釋放連線、補齊 `EXTRA_CALLING_PACKAGE` 與錯誤碼、啟動期暫態 250ms 自動重試、部分文字救援與 `onUpdateSelection` 保護） | `11de9cf1`／`b77e256`：29/29 單元測試全過，Pixel 6 Pro 真觸控實測英文大寫、`Hi?!` 刪字與連續語音就緒 |
 | **微調 #8**<br>01-01 12:03（5 分鐘） | 「我要在語音輸入的時候出現一樣的效果：Android 16 Live Updates（狀態列黑色膠囊／原子島）」 | 建置三層原生即時通知：`microphone` 前景服務 `VoiceLiveUpdateService` ＋ 宣告 `POST_PROMOTED_NOTIFICATIONS` ＋ `setOngoing(true)`、`setRequestPromotedOngoing(true)`、`setShortCriticalText`（`啟動中`／`聆聽中`／`辨識中`），附高頻音量去重與展開卡片停止／取消按鈕 | `1a2db301`／`70ecc7e`：30/30 單元測試全過，Pixel 6 Pro（Android 16）實測 `promotable=true`、`PROMOTED_ONGOING` 且狀態列原生呈現 `🎤 聆聽中` 黑色膠囊 |
 | **微調 #9**<br>01-01 12:18（4 分鐘） | 「他的收音時間是否有限制，我常常講到一半他就停掉」 | 查明為 Android `SpeechRecognizer` 單句端點截斷；導入連續聽寫自動續錄模式（按停止才結束，單句上屏後 150ms 無縫續錄、600ms 自家上屏游標保護窗、換氣停頓靜默續接與連續無聲自動省電收起） | `49c544f8`／`4d4e09d`：34/34 單元測試全過，Pixel 6 Pro 實測跨過系統 5 秒截斷後 156ms 自動無縫續錄且頂部黑色膠囊不閃動 |
-| **微調 #10**<br>01-01 13:16（3 分鐘） | 「把麥克風換成音波震動效果，能隨音量波起來變換」 | 狀態列膠囊／原子島左側改為 6 幀單色向量圓角音波圖示（`ic_voice_wave_0..5`）並以 260ms 智慧節流隨 `rmsDb` 音壓與雙相位流動切換；鍵盤覆蓋列同步升級 60fps 原生自繪 `VoiceWaveformView` 音波柱 | 34/34 單元測試全過，Pixel 6 Pro 實測狀態列膠囊與鍵盤覆蓋列上下同步隨音量波動（`promotable=true`） |
+| **微調 #10**<br>01-01 13:16（3 分鐘） | 「把麥克風換成音波震動效果，能隨音量波起來變換」 | 狀態列膠囊／原子島左側改為 6 幀單色向量圓角音波圖示（`ic_voice_wave_0..5`）並以 260ms 智慧節流隨 `rmsDb` 音壓與雙相位流動切換；鍵盤覆蓋列同步升級 60fps 原生自繪 `VoiceWaveformView` 音波柱 | `fad0d5bc`／`4afdeca`：34/34 單元測試全過，Pixel 6 Pro 與 OriginOS 實機驗收狀態列膠囊與鍵盤覆蓋列上下同步隨音量波動 |
 
-### 視覺進化前後對照（微調 #3 ～ #6）
+### 視覺進化前後對照（微調 #3 ～ #10）
 
 #### A. 從「12 欄對 10 欄錯位」進化到「4×12 嚴格直向對齊 ＋ V1 緊湊 21sp ＋ 底列純淨逗號」
 
@@ -106,6 +111,12 @@
 | :---: | :---: | :---: |
 | <img src="docs/m4-evidence/m4_16_daqian_top_right_bksp_tap_test.png" width="240" alt="右上角刪除鍵同時驗證已上屏刪字與組字退格" /> | <img src="docs/m4-evidence/m4_18_chrome_url_daqian.png" width="240" alt="Chrome網址列直接顯示41鍵大千注音輸入不知不覺" /> | <img src="docs/m4-evidence/m4_19_chrome_url_switch_en.png" width="240" alt="Chrome網址列上屏中文後一鍵切回英文QWERTY" /> |
 
+#### C. 英文鍵盤同步右上角刪除鍵與右側垂直標點欄（微調 #7）
+
+| 英文鍵盤大寫切換三排全更新（右上 `⌫` ＋ 右側 `?`／`!`） | 實打 `H`→`i`→`x`→右上 `⌫`→`?`→`!` 上屏 `Hi?!` |
+| :---: | :---: |
+| <img src="docs/m4-evidence/m4_20_english_top_right_bksp_caps.png" width="280" alt="英文鍵盤右上角刪除鍵與大寫三排字母完整更新" /> | <img src="docs/m4-evidence/m4_21_english_top_right_bksp_tap_test.png" width="280" alt="英文鍵盤真觸控實測右上刪除鍵刪字與右側半形標點輸出" /> |
+
 ---
 
 ## 與同文（Trime）／官方 `fcitx5-android` 定位對照
@@ -115,8 +126,8 @@
 | 安裝套件數 | 單一 APK 內含 `librime` | 2 支 APK（主程式＋RIME 外掛） | 2 支 APK（天音主程式＋官方 RIME 外掛） |
 | 台灣注音開箱 | 需自行下載方案與調校鍵盤 YAML | 預設無台灣注音，易缺 `綜 zong4` 等字 | **APK 內建 10 份詞庫＋四步導引開箱即用** |
 | 台灣雙讀音與成語簡拼 | 依使用者自選詞庫 | 無內建台灣四字成語與雙讀音補遺 | **35,303 筆萌典成語＋4,698 筆雙讀音並存** |
-| 41 鍵大千注音鍵盤 | 依社群 YAML 主題適配 | 僅 26 鍵 QWERTY 英文鍵帽 | **原生 Kotlin 4×12 嚴格直向對齊大千鍵盤** |
-| 語音輸入體驗 | `VOICE_ASSIST` 新系統易失靈 | 點麥克風會跳離鍵盤切換外部輸入法 | **不跳離鍵盤、外層紅點覆蓋列一鍵上屏** |
+| 41 鍵大千與中英鍵盤 | 依社群 YAML 主題適配 | 僅 26 鍵 QWERTY 英文鍵帽 | **原生 Kotlin 4×12 對齊大千＋中英統一右上刪除鍵** |
+| 語音輸入體驗 | `VOICE_ASSIST` 新系統易失靈 | 點麥克風會跳離鍵盤切換外部輸入法 | **不跳鍵盤連續聽寫＋Android 16 動態音波膠囊／原子島** |
 
 ---
 
@@ -124,16 +135,18 @@
 
 ```text
 tianyin-ime/
-├── README.md                  # 本文件（特色總覽與大客製演進實錄）
-├── AGENTS.md                  # 專案開發指引與實機測試硬體紅線
+├── README.md                  # 本文件（特色總覽與 10 輪大客製演進實錄）
+├── AGENTS.md                  # 專案開發指引與實機測試安全規範
+├── .env.local.example         # 本機 ADB 裝置白名單與雲端同步目錄設定範例
 ├── rime_config/               # 台灣注音方案、萌典成語／雙讀音轉檔腳本（PEP 723）與 10 份 YAML
-├── scripts/                   # 硬鎖目標機之 ADB 守門腳本、RIME 推送腳本與影片剪輯腳本
+├── scripts/                   # ADB 守門腳本、RIME 推送腳本、雲端最新 APK 同步腳本與短片剪輯腳本
 ├── fcitx5-android/            # Fork 主程式 Git 子模組（https://github.com/moregatest/fcitx5-android，零改動 C++ 核心）
 └── docs/
-    ├── wiki/                  # 專案架構文件與 7 大實機踩坑紀錄
+    ├── CHRONICLE.md           # 專案實戰結案文稿：從想法到日常主力輸入法的七天十輪紀實
+    ├── wiki/                  # 專案架構文件與 10 大實機踩坑紀錄
     ├── m1-evidence/           # M1 成語簡拼與 userdb 動態記憶實機證據
     ├── m2-evidence/           # M2 外掛載入與內嵌語音實機證據
-    ├── m4-evidence/           # M4 41 鍵大千、雙讀音、四步導引、Chrome 網址列實機證據
+    ├── m4-evidence/           # M4 大千鍵盤、雙讀音、四步導引、英文右上刪除鍵與動態音波膠囊實機證據
     ├── readme-assets/         # 裁切去隱私之純鍵盤前後進化對照圖
     └── demo/                  # 實戰展示短片、封面與分鏡抽驗圖
 ```
@@ -175,9 +188,10 @@ UV_PYTHON_PREFERENCE=only-managed uv run --script rime_config/build_taiwan_moedi
 ```
 
 ### 延伸閱讀
+- 實戰結案文稿紀實：[docs/CHRONICLE.md](docs/CHRONICLE.md)
 - 專案知識庫索引：[docs/wiki/index.md](docs/wiki/index.md)
 - 系統架構與模組細節：[docs/wiki/architecture.md](docs/wiki/architecture.md)
-- 7 大實機開發踩坑與對策：[docs/wiki/pitfalls.md](docs/wiki/pitfalls.md)
+- 10 大實機開發踩坑與對策：[docs/wiki/pitfalls.md](docs/wiki/pitfalls.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # 天音輸入法實機踩坑與對策紀錄
 
-最後查證：2026-12-27
+最後查證：2027-01-01
 
 ## 1. 官方 RIME 外掛預設不含台灣注音，且 `terra_pinyin` 缺台灣教育部正音
 - **現象**：官方 `fcitx5-android-rime` 預設僅含 `luna_pinyin` 與 `stroke`；補上 `rime-bopomofo`＋`terra_pinyin` 後，輸入 `ㄗㄨㄥˋ`（四聲）找不到「綜」，亦缺「危（`ㄨㄟˊ`）」、「究（`ㄐㄧㄡˋ`）」、「偽（`ㄨㄟˋ`）」等台灣日常讀音。
@@ -29,3 +29,15 @@
 ## 7. 26 個小寫英文字母硬體掃描碼查表為 0
 - **現象**：`ScancodeMapping` 僅收錄大寫鍵名，傳小寫字元會退回 `KEY_RESERVED`。
 - **對策**：`BopomofoDaqianLayout.scancodeLookupChar()` 查詢掃描碼時轉大寫，`FcitxKeyAction.act` 仍保持小寫給 RIME。
+
+## 8. 英文鍵盤 `updateAlphabetKeys()` 的非區域 `return` 提前跳出
+- **現象**：上游 `TextKeyboard.updateAlphabetKeys()` 內寫有 `if (it.def !is KeyDef.Appearance.AltText) return`；原本所有 `AlphabetKey` 全排在前面所以未觸發，但在第 2 排最右加入純 `Text` 標點鍵 `?` 後，遇到 `?` 會直接跳出整支函式，導致第 3 排 `Z..M` 按下 `Caps` 無法切大寫。
+- **對策**：改為 `return@forEach`，並替 `updatePunctuationKeys()` 補上空字串保護；實機截圖確認三排大寫完整切換。
+
+## 9. `SpeechRecognizer` 單句端點截斷、閒置斷線與自家上屏觸發 `onUpdateSelection`
+- **現象**：Android 系統語音服務於換氣停頓（~1.5–5 秒）即會主動切斷單次辨識；`onResults` 後若未立即釋放舊實例，下次同毫秒銷毀重建易撞到 `ERROR_RECOGNIZER_BUSY (8)`／`ERROR_SERVER_DISCONNECTED (11)`；導入連續聽寫後，自家 `commitText` 上屏又會觸發目標 App 非同步回呼 `onUpdateSelection` 誤殺續錄。
+- **對策**：`onResults` 後立即釋放舊實例、補齊 `EXTRA_CALLING_PACKAGE` 與完整錯誤碼、啟動期暫態錯誤自動 250ms 重試一次、收尾遇異常時以最後非空 `partialText` 救援上屏；預設啟用連續聽寫自動續錄（單句上屏後 150ms 續接、換氣靜默續接最多 2 輪後自動收起省電），並於 `FcitxInputMethodService` 設 600ms 自家上屏游標保護窗，只對非自家上屏且游標實質移動才中止語音。
+
+## 10. Android 16 Promoted Ongoing Notification 提升條件、前景收折與音波通知限流
+- **現象**：Android 16 狀態列膠囊／OriginOS 原子島須同時滿足 `POST_PROMOTED_NOTIFICATIONS`、`IMPORTANCE != MIN`、`setOngoing(true)`、`setRequestPromotedOngoing(true)`、`setShortCriticalText`、無自訂版面／無著色／非群組摘要才會讓 `hasPromotableCharacteristics() == true`；在自家 App 前景時系統會收折為小圖示（切外部 App 才展開完整膠囊）；另 `onRmsChanged` 每秒觸發數十次，直接 `notify()` 會觸發系統通知頻率限流。
+- **對策**：以 `microphone` 前景服務 `VoiceLiveUpdateService` 搭配靜音 `IMPORTANCE_DEFAULT` 頻道與 6 幀單色向量音波（`ic_voice_wave_0..5`），並由 `VoiceLiveUpdateDispatcher` 對音波切換實施 260ms 節流（文字／狀態變更仍 0ms 立即刷新），兼顧音量跳動感與零限流。
